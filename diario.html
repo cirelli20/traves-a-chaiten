@@ -22,7 +22,7 @@
   <div class="contenedor diario-intro"><div><p class="eyebrow">02 / CHAITÉN · LA TRAVESÍA</p><h1>Doce días de travesía</h1></div><div class="diario-intro-aside"><p>Doce jornadas que se leen avanzando por el paisaje: el fondo acompaña cada momento y las voces de los participantes aparecen en el recorrido.</p><p class="diario-intro-aviso">Maqueta editorial: fotografías y testimonios aún por incorporar. Las ilustraciones y preguntas actuales son marcadores provisorios.</p></div></div></section>
 <div aria-label="Navegación de los 12 días, visible durante toda la lectura" class="diario-navegacion" id="navegacion-dias"><div class="contenedor diario-navegacion-interior"><div class="diario-navegacion-titulo"><span>JORNADAS / SELECCIONA UN DÍA</span><span id="contador-dias">01 / 12</span></div><div aria-label="Elegir jornada" class="diario-menu-dias" id="diario-menu-dias" role="group"></div></div></div>
 <section aria-labelledby="jornada-titulo" class="diario-lectura" id="jornada"><div class="contenedor jornada-cabecera"><div><h2 id="jornada-titulo">Día 01</h2></div><div class="jornada-cabecera-lado"><p id="jornada-resumen">Relato por completar.</p><span id="fecha-dia">FECHA POR COMPLETAR</span></div></div>
-<div aria-label="Recorrido visual con comentarios que aparecen al desplazarse" class="jornada-relato" id="jornada-relato"></div>
+<div aria-label="Recorrido visual con cuadernos de campo entre fotografías" class="jornada-relato" id="jornada-relato"></div>
 <!-- El script coloca estos controles dentro de la última fotografía de cada día. -->
 <nav class="jornada-controles" aria-label="Cambiar de jornada"><button id="dia-atras" type="button">← Día anterior</button><button id="dia-adelante" type="button">Día siguiente →</button></nav>
 </section>
@@ -40,18 +40,4 @@
     <img class="pie-logo" src="assets/logo-ead.png" width="1030" height="255" alt="e[ad] Escuela de Arquitectura y Diseño, Pontificia Universidad Católica de Valparaíso" loading="lazy">
   </div>
 </footer>
-<!-- Panel de registros: se abre desde cada fotografía y no tapa la lectura cuando está cerrado. -->
-<div class="registros-superposicion" id="registros-superposicion" hidden>
-  <button type="button" class="registros-fondo" id="registros-fondo" aria-label="Cerrar registros y volver a la imagen"></button>
-  <aside class="registros-panel" role="dialog" aria-modal="true" aria-labelledby="registros-panel-titulo" tabindex="-1">
-    <div class="registros-encabezado">
-      <div>
-        <p class="registros-etiqueta" id="registros-panel-contexto">BITÁCORA / REGISTROS</p>
-        <h2 id="registros-panel-titulo">Notas y croquis</h2>
-      </div>
-      <button class="registros-cerrar" type="button" id="registros-cerrar" aria-label="Cerrar panel de registros">✕</button>
-    </div>
-    <div class="registros-lista" id="registros-lista"></div>
-  </aside>
-</div>
 </body></html>

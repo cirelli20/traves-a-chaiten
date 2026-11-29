@@ -1570,7 +1570,7 @@ window.DATOS_TRAVESIA = {
   }
   function imagenesDia(dia){
     const originales=Array.isArray(dia.imagenes)&&dia.imagenes.length?dia.imagenes:[dia.imagen,dia.imagen,dia.imagen,dia.imagen];
-    return originales.map(item=>escenaInfo(item,dia.imagen||'assets/dias/dia-01.svg'));
+    return originales.map(item=>escenaInfo(item,dia.imagen||'assets/dias/D1FOTO1.webp'));
   }
   function repartirNotas(notas,totalImagenes){
     const asignadas=Array.from({length:totalImagenes},()=>[]);
@@ -1583,91 +1583,92 @@ window.DATOS_TRAVESIA = {
     return asignadas;
   }
   function tarjeta({c,k},diaNumero,orden){
-    // Variante gráfica: solo croquis y pie, sin cita, autor, categoría ni desplegable.
-    // Se revela durante el scroll igual que las notas de texto.
+    // Los croquis quedan en su tira de dibujos, sin ningún control de expansión.
     if(c.tipo==='croquis' && c.imagenNota){
       return `<article class="voz-burbuja voz-croquis" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><figure class="voz-croquis-figura"><img loading="lazy" src="${esc(c.imagenNota)}" alt="${esc(c.altNota||'Croquis de la jornada')}">${c.pieNota?`<figcaption>${esc(c.pieNota)}</figcaption>`:''}</figure></article>`;
     }
-    // Tarjetas editoriales con título, frase de entrada y relato completo desplegable.
+    // El horizonte contiene los textos completos; no hay Leer más ni detalle oculto.
+    const detalles=Array.isArray(c.detalle)?c.detalle.filter(Boolean):(c.detalle?[c.detalle]:[]);
+    const relatoCompleto=detalles.length?`<div class="voz-relato-completo">${detalles.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`:'';
     if(c.tipo==='editorial'){
-      const id=`detalle-${diaNumero}-${k}`;
-      const cuerpo=Array.isArray(c.detalle)?c.detalle.filter(Boolean):(c.detalle?[c.detalle]:[]);
-      const extra=cuerpo.length?`<button class="voz-desplegar" type="button" aria-expanded="false" aria-controls="${id}"><span class="voz-boton-texto">Leer más</span><span class="voz-boton-simbolo" aria-hidden="true">+</span></button><div class="voz-detalle" id="${id}" hidden>${cuerpo.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`:'';
       const cita=c.cita?`<blockquote class="voz-editorial-cita">«${esc(c.cita)}»</blockquote>${c.autorCita?`<p class="voz-editorial-atribucion">${esc(c.autorCita)}</p>`:''}`:'';
-      return `<article class="voz-burbuja voz-editorial" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><p class="voz-categoria">${esc(c.categoria||'REGISTRO')}</p><h3 class="voz-editorial-titulo">${esc(c.tituloNota||'Registro de la jornada')}</h3>${c.subtituloNota?`<p class="voz-editorial-entradilla">${esc(c.subtituloNota)}</p>`:''}${c.textoVisible?`<p class="voz-editorial-texto">${esc(c.textoVisible)}</p>`:''}${cita}${extra}</article>`;
+      return `<article class="voz-burbuja voz-editorial" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><p class="voz-categoria">${esc(c.categoria||'REGISTRO')}</p><h3 class="voz-editorial-titulo">${esc(c.tituloNota||'Registro de la jornada')}</h3>${c.subtituloNota?`<p class="voz-editorial-entradilla">${esc(c.subtituloNota)}</p>`:''}${c.textoVisible?`<p class="voz-editorial-texto">${esc(c.textoVisible)}</p>`:''}${cita}${relatoCompleto}</article>`;
     }
     const color=['','roja','crema','oscura'][k%4];
     const etiqueta=c.categoria||'REGISTRO PENDIENTE';
-    const detalle=Array.isArray(c.detalle)?c.detalle.filter(Boolean):(c.detalle?[c.detalle]:[]);
-    const id=`detalle-${diaNumero}-${k}`;
     const imagenNota=c.imagenNota?`<figure class="voz-imagen-nota"><img loading="lazy" src="${esc(c.imagenNota)}" alt="${esc(c.altNota||'Croquis o registro visual de la jornada')}">${c.pieNota?`<figcaption>${esc(c.pieNota)}</figcaption>`:''}</figure>`:'';
-    const extra=detalle.length?`<button class="voz-desplegar" type="button" aria-expanded="false" aria-controls="${id}"><span class="voz-boton-texto">Leer más</span><span class="voz-boton-simbolo" aria-hidden="true">+</span></button><div class="voz-detalle" id="${id}" hidden><span class="voz-detalle-titulo">AMPLIAR EL REGISTRO</span>${detalle.map(t=>`<p>${esc(t)}</p>`).join('')}${c.imagenDetalle?`<figure><img loading="lazy" src="${esc(c.imagenDetalle)}" alt="${esc(c.altDetalle||'Registro adicional de la jornada')}">${c.pieDetalle?`<figcaption>${esc(c.pieDetalle)}</figcaption>`:''}</figure>`:''}</div>`:'';
-    return `<article class="voz-burbuja ${color}${c.imagenNota?' voz-con-imagen':''}" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><p class="voz-categoria">${esc(etiqueta)}</p><blockquote>“${esc(c.texto||'Testimonio por incorporar')}”</blockquote>${imagenNota}<div class="voz-autor">${c.autor?`<strong>${esc(c.autor)}</strong>`:''}<span>VOZ ${esc(c.numeroVoz||String(k+1).padStart(2,'0'))}</span></div>${extra}</article>`;
+    const imagenDetalle=c.imagenDetalle?`<figure class="voz-imagen-detalle"><img loading="lazy" src="${esc(c.imagenDetalle)}" alt="${esc(c.altDetalle||'Registro adicional de la jornada')}">${c.pieDetalle?`<figcaption>${esc(c.pieDetalle)}</figcaption>`:''}</figure>`:'';
+    return `<article class="voz-burbuja ${color}${c.imagenNota?' voz-con-imagen':''}" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><p class="voz-categoria">${esc(etiqueta)}</p><blockquote>“${esc(c.texto||'Testimonio por incorporar')}”</blockquote>${relatoCompleto}${imagenNota}${imagenDetalle}<div class="voz-autor">${c.autor?`<strong>${esc(c.autor)}</strong>`:''}<span>VOZ ${esc(c.numeroVoz||String(k+1).padStart(2,'0'))}</span></div></article>`;
   }
-  function contenidoEscena(asignadas,j,diaNumero){
-    if(!asignadas.length)return ['04','06','07','09','10','11'].includes(diaNumero)?'':'<span class="escena-sin-voces" data-revelar="1">Espacio para agregar comentarios sobre esta imagen.</span>';
-    const grupos=[];
-    // Se revelan en tramos diferentes del scroll. Cada pareja está en pantalla a la vez.
-    for(let k=0;k<asignadas.length;k+=2){
-      const par=asignadas.slice(k,k+2),g=grupos.length;
-      const lado=['centro','derecha','izquierda','centro'][(j+g)%4];
-      grupos.push(`<div class="voz-grupo" data-lado="${lado}" data-cantidad="${par.length}" aria-label="${par.length===2?'Dos comentarios de esta escena':'Comentario de esta escena'}">${par.map((nota,i)=>tarjeta(nota,diaNumero,i)).join('')}</div>`);
-    }
-    return grupos.join('');
+  /* Horizonte desplegable: situado ENTRE fotografías, nunca encima de ellas.
+     Cada tramo conserva las notas y los croquis asociados a su escena. */
+  function crearHorizonte(diaNumero,indice,asignadas,totalFotos){
+    if(!asignadas.length)return '';
+    const escritos=asignadas.filter(({c})=>c.tipo!=='croquis');
+    const dibujos=asignadas.filter(({c})=>c.tipo==='croquis'&&c.imagenNota);
+    const id=`horizonte-${diaNumero}-${indice+1}`;
+    const numero=String(indice+1).padStart(2,'0');
+    const tituloContenido=escritos.length&&dibujos.length?'Apuntes y croquis':escritos.length?'Apuntes de campo':'Croquis de campo';
+    const notasHTML=escritos.length?`<section class="horizonte-seccion horizonte-apuntes" aria-label="Apuntes de la jornada"><div class="horizonte-notas-grid integrado-fondo">${escritos.map((nota,i)=>tarjeta(nota,diaNumero,i)).join('')}</div></section>`:'';
+    const croquisHTML=dibujos.length?`<section class="horizonte-seccion horizonte-croquis"><div class="horizonte-seccion-titulo"><h4>Croquis</h4><span>${dibujos.length} ${dibujos.length===1?'dibujo':'dibujos'}</span></div><div class="horizonte-croquis-tira" tabindex="0" aria-label="Croquis del día ${esc(diaNumero)} después de la imagen ${indice+1}">${dibujos.map(({c})=>`<figure class="horizonte-croquis-ficha"><a href="${esc(c.imagenNota)}" target="_blank" rel="noopener noreferrer" title="Abrir croquis completo"><img loading="lazy" src="${esc(c.imagenNota)}" alt="${esc(c.altNota||'Croquis de la jornada')}"></a>${c.pieNota?`<figcaption>${esc(c.pieNota)}</figcaption>`:''}</figure>`).join('')}</div></section>`:'';
+    return `<div class="horizonte-tramo" data-tramo="${indice+1}">
+      <button type="button" class="horizonte-activador" aria-controls="${id}" aria-expanded="false" aria-label="Abrir registros de la imagen ${indice+1} de la jornada ${diaNumero}">
+        <span class="horizonte-tramo-num">${esc(diaNumero)} / ${numero}</span>
+        <span class="horizonte-tramo-accion"><span class="horizonte-tramo-icono" aria-hidden="true">▤</span><span class="horizonte-tramo-texto">Abrir registros</span><span class="horizonte-tramo-cantidad">${asignadas.length}</span><span class="horizonte-tramo-signo" aria-hidden="true">+</span></span>
+        <span class="horizonte-tramo-pista">${indice+1<totalFotos?'Entre fotografías':'Últimos registros'}</span>
+      </button>
+      <section class="horizonte-registros" id="${id}" aria-label="${tituloContenido} del día ${diaNumero}, imagen ${numero}" hidden>
+        <div class="horizonte-registros-encabezado"><p>BITÁCORA / DÍA ${esc(diaNumero)} · REGISTRO ${numero} DE ${String(totalFotos).padStart(2,'0')}</p><h3>${tituloContenido}</h3></div>
+        <div class="horizonte-registros-cuerpo${escritos.length&&dibujos.length?' tiene-ambos':''}">${notasHTML}${croquisHTML}</div>
+        <div class="horizonte-registros-final"><button class="horizonte-cerrar" type="button" data-horizonte="${id}">Cerrar registros <span aria-hidden="true">−</span></button></div>
+      </section>
+    </div>`;
   }
-  // Los registros ya no flotan sobre las fotografías: se leen en un panel lateral.
-  const superposicion=$('#registros-superposicion');
-  const listaRegistros=$('#registros-lista');
-  const contextoRegistros=$('#registros-panel-contexto');
-  const cerrarRegistrosBoton=$('#registros-cerrar');
-  const dialogoRegistros=superposicion.querySelector('.registros-panel');
-  let notasPorFoto=[],fotosActuales=[],diaNumeroActual='01',activadorAnterior=null;
-  let overflowAnterior='';
-  function cerrarRegistros(restaurarFoco=true){
-    if(superposicion.hidden)return;
-    superposicion.hidden=true;
-    document.body.style.overflow=overflowAnterior;
-    listaRegistros.innerHTML='';
-    if(restaurarFoco && activadorAnterior && document.contains(activadorAnterior))activadorAnterior.focus({preventScroll:true});
-    activadorAnterior=null;
-  }
-  function abrirRegistros(indice,activador){
-    const asignadas=notasPorFoto[indice]||[];
-    if(!asignadas.length)return;
-    activadorAnterior=activador;
-    const foto=fotosActuales[indice];
-    contextoRegistros.textContent=`DÍA ${diaNumeroActual} · IMAGEN ${String(indice+1).padStart(2,'0')} / ${String(fotosActuales.length).padStart(2,'0')}`;
-    listaRegistros.innerHTML=contenidoEscena(asignadas,indice,diaNumeroActual);
-    listaRegistros.querySelectorAll('[data-revelar]').forEach(el=>el.classList.add('es-visible'));
-    overflowAnterior=document.body.style.overflow;
-    document.body.style.overflow='hidden';
-    superposicion.hidden=false;
-    dialogoRegistros.scrollTop=0;
-    listaRegistros.scrollTop=0;
-    cerrarRegistrosBoton.focus();
+  function cerrarHorizontes(excepto){
+    relato.querySelectorAll('.horizonte-registros:not([hidden])').forEach(panel=>{
+      if(panel.id===excepto)return;
+      panel.hidden=true;
+      const boton=relato.querySelector(`.horizonte-activador[aria-controls="${panel.id}"]`);
+      if(boton){boton.setAttribute('aria-expanded','false');boton.querySelector('.horizonte-tramo-signo').textContent='+';}
+    });
   }
   relato.addEventListener('click',ev=>{
-    const activar=ev.target.closest('.escena-abrir-registros');
-    if(!activar)return;
-    const indice=Number(activar.dataset.escena);
-    if(Number.isInteger(indice))abrirRegistros(indice,activar);
-  });
-  $('#registros-fondo').addEventListener('click',()=>cerrarRegistros());
-  cerrarRegistrosBoton.addEventListener('click',()=>cerrarRegistros());
-  document.addEventListener('keydown',e=>{
-    if(superposicion.hidden)return;
-    if(e.key==='Escape'){e.preventDefault();cerrarRegistros();return;}
-    if(e.key!=='Tab')return;
-    const foco=[...dialogoRegistros.querySelectorAll('button:not([disabled]),a[href],input,select,textarea,[tabindex]:not([tabindex="-1"])')].filter(el=>el.getClientRects().length);
-    if(!foco.length)return;
-    const primero=foco[0],ultimo=foco[foco.length-1];
-    if(e.shiftKey&&document.activeElement===primero){e.preventDefault();ultimo.focus();}
-    else if(!e.shiftKey&&document.activeElement===ultimo){e.preventDefault();primero.focus();}
+    const abrir=ev.target.closest('.horizonte-activador');
+    if(abrir){
+      const id=abrir.getAttribute('aria-controls');
+      const panel=id?document.getElementById(id):null;
+      if(!panel)return;
+      const seAbre=panel.hidden;
+      cerrarHorizontes(seAbre?id:undefined);
+      panel.hidden=!seAbre;
+      abrir.setAttribute('aria-expanded',String(seAbre));
+      abrir.querySelector('.horizonte-tramo-signo').textContent=seAbre?'−':'+';
+      if(seAbre){
+        requestAnimationFrame(()=>abrir.closest('.horizonte-tramo').scrollIntoView({behavior:reducido.matches?'instant':'smooth',block:'start'}));
+      }
+      programarFotos(true);
+      return;
+    }
+    const cerrar=ev.target.closest('.horizonte-cerrar');
+    if(cerrar){
+      const panel=document.getElementById(cerrar.dataset.horizonte);
+      if(!panel)return;
+      panel.hidden=true;
+      const boton=relato.querySelector(`.horizonte-activador[aria-controls="${panel.id}"]`);
+      if(boton){
+        boton.setAttribute('aria-expanded','false');
+        boton.querySelector('.horizonte-tramo-signo').textContent='+';
+        boton.focus({preventScroll:true});
+        requestAnimationFrame(()=>boton.closest('.horizonte-tramo').scrollIntoView({behavior:reducido.matches?'instant':'smooth',block:'start'}));
+      }
+      programarFotos(true);
+      return;
+    }
   });
   function mostrar(i,desplazar){
     if(i<0||i>=datos.dias.length)return;
     const enfocarTitulo = controles.contains(document.activeElement);
-    cerrarRegistros(false);
+    cerrarHorizontes();
     activo=i;const dia=datos.dias[i];
     [...menu.children].forEach((btn,index)=>{
       btn.setAttribute('aria-pressed',String(i===index));
@@ -1681,13 +1682,12 @@ window.DATOS_TRAVESIA = {
     const fotos=imagenesDia(dia);
     const notas=Array.isArray(dia.comentarios)?dia.comentarios:[];
     const distribucion=repartirNotas(notas,fotos.length);
-    notasPorFoto=distribucion;
-    fotosActuales=fotos;
-    diaNumeroActual=dia.numero;
-    relato.innerHTML=fotos.map((foto,j)=>`<section class="escena-diario" aria-label="Imagen ${j+1} de la jornada ${esc(dia.numero)}">
-      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}"><div class="escena-rotulo"><span>CHAITÉN · DÍA ${esc(dia.numero)}</span><span>${esc(foto.pie)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>${distribucion[j].length?`<button type="button" class="escena-abrir-registros" data-escena="${j}" aria-haspopup="dialog" aria-controls="registros-superposicion" aria-label="Abrir ${distribucion[j].length} registros de la imagen ${j+1} del día ${esc(dia.numero)}"><span aria-hidden="true" class="registros-icono">▤</span><span>Ver registros</span><span class="registros-cantidad">${distribucion[j].length}</span></button>`:''}</div>
-    </section>`).join('');
-    relato.querySelector('.escena-diario:last-child').append(controles);
+    relato.innerHTML=fotos.map((foto,j)=>{
+      return `<section class="escena-diario" aria-label="Imagen ${j+1} de la jornada ${esc(dia.numero)}">
+      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}"><div class="escena-rotulo"><span>CHAITÉN · DÍA ${esc(dia.numero)}</span><span>${esc(foto.pie)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div></div>
+    </section>${crearHorizonte(dia.numero,j,distribucion[j],fotos.length)}`;
+    }).join('');
+    [...relato.querySelectorAll('.escena-diario')].at(-1)?.append(controles);
     if (enfocarTitulo) {
       const titulo = document.getElementById('jornada-titulo');
       titulo.tabIndex = -1;
@@ -1711,17 +1711,6 @@ window.DATOS_TRAVESIA = {
       window.scrollTo({top:Math.max(0,to-header-barra-10),behavior:reducido.matches?'instant':'smooth'});
     }
   }
-  // Los desplegables siguen funcionando dentro del panel de registros.
-  listaRegistros.addEventListener('click',ev=>{
-    const btn=ev.target.closest('.voz-desplegar');if(!btn)return;
-    const detalle=listaRegistros.querySelector('#'+btn.getAttribute('aria-controls'));
-    if(!detalle)return;
-    const abrir=btn.getAttribute('aria-expanded')!=='true';
-    btn.setAttribute('aria-expanded',String(abrir));detalle.hidden=!abrir;
-    btn.querySelector('.voz-boton-texto').textContent=abrir?'Cerrar detalle':'Leer más';
-    btn.querySelector('.voz-boton-simbolo').textContent=abrir?'−':'+';
-    btn.closest('.voz-burbuja').classList.toggle('esta-abierta',abrir);
-  });
   mostrar(activo,false);
 })();
 
