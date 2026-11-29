@@ -1231,37 +1231,65 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   .pagina-home .mapa-boton-chaiten { width: 88px; }
 }
 
-/* ===== REGISTROS: HORIZONTE DESPLEGABLE ENTRE FOTOGRAFÍAS ===== */
-/* El botón y el panel son hermanos de las escenas, nunca flotan sobre la foto. */
+/* ===== REGISTROS: BANDA TRANSLÚCIDA SOBRE LA FOTO Y APERTURA SUAVE ===== */
 .pagina-diario .escena-fondo{z-index:1}
+/* La franja se apoya en los últimos píxeles de la foto, sin añadir una banda opaca. */
 .horizonte-tramo{
-  width:100%;position:relative;background:#eee9df;color:#2b2722;
-  border-top:1px solid #c9bdaa;border-bottom:1px solid #c9bdaa;
+  width:100%;position:relative;z-index:5;
+  background:#eee7db;color:#2b2722;
   scroll-margin-top:calc(var(--header) + var(--diario-barra) + 12px);
 }
 .horizonte-activador{
+  position:absolute;left:0;bottom:100%;z-index:6;
   display:grid;grid-template-columns:minmax(95px,1fr) auto minmax(95px,1fr);
-  align-items:center;gap:14px;width:100%;min-height:94px;padding:18px clamp(22px,5.7vw,110px);
-  border:0;background:#f2eee6;color:#302b27;cursor:pointer;
+  align-items:center;gap:14px;width:100%;min-height:76px;
+  padding:14px clamp(22px,5.7vw,110px);
+  border:0;border-top:1px solid rgba(255,255,255,.36);
+  color:#29241e;cursor:pointer;
+  background:rgba(247,243,236,.60);
+  -webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
   font:600 .72rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;
-  transition:background .22s ease;
+  box-shadow:0 -8px 24px rgba(26,24,20,.08);
+  transition:background .3s ease,backdrop-filter .3s ease,box-shadow .3s ease;
 }
-.horizonte-activador:hover,.horizonte-activador:focus-visible{background:#e9dfcf;outline-offset:-4px}
-.horizonte-activador[aria-expanded=true]{background:#e8dccb}
+.horizonte-activador:hover,.horizonte-activador:focus-visible{
+  background:rgba(247,243,236,.76);outline:2px solid var(--carmin);outline-offset:-3px;
+}
+.horizonte-activador[aria-expanded=true]{background:rgba(247,243,236,.73)}
+.escena-diario.con-registros .escena-contadores{bottom:calc(76px + 19px)}
 .horizonte-tramo-num{text-align:left;color:#a43b23;white-space:nowrap}
 .horizonte-tramo-accion{display:flex;align-items:center;justify-content:center;gap:12px;white-space:nowrap;letter-spacing:.075em;font-size:.89rem;text-transform:none}
 .horizonte-tramo-icono{font-size:1.25rem;line-height:1;color:#a6331d}
 .horizonte-tramo-cantidad{padding:4px 8px;background:#a83019;color:#fff;border-radius:2px;font-size:.7rem}
 .horizonte-tramo-signo{color:#a83019;font-size:1.6rem;font-weight:400;line-height:1}
-.horizonte-tramo-pista{text-align:right;color:#7a7063;white-space:nowrap}
-.horizonte-registros[hidden]{display:none!important}
+.horizonte-tramo-pista{text-align:right;color:#62584c;white-space:nowrap}
+/* De 0fr a 1fr: el horizonte se abre de forma continua, sin saltos de altura. */
 .horizonte-registros{
-  width:100%;margin:0;padding:clamp(28px,4vw,62px) clamp(22px,5.7vw,110px) clamp(32px,4vw,60px);
+  display:grid;grid-template-rows:0fr;
+  width:100%;margin:0;padding:0;
+  opacity:0;visibility:hidden;pointer-events:none;
   background:#eee7db;color:#29241e;
   background-image:repeating-linear-gradient(0deg,transparent 0,transparent 39px,rgba(134,103,70,.03) 40px);
-  animation:horizonte-abrir .34s cubic-bezier(.2,.6,.3,1) both;
+  /* Transición uniforme: cambia realmente la altura sin animar el scroll de la página. */
+  transition:grid-template-rows .92s cubic-bezier(.42,0,.24,1),opacity .32s ease,visibility 0s linear .92s;
 }
-@keyframes horizonte-abrir{from{opacity:.35;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+.horizonte-registros-interior{min-height:0;overflow:hidden}
+.horizonte-registros-papel{
+  padding:clamp(28px,4vw,62px) clamp(22px,5.7vw,110px) clamp(32px,4vw,60px);
+  transform:translateY(-9px);
+  opacity:0;
+  transition:transform .72s cubic-bezier(.42,0,.24,1),opacity .34s ease;
+}
+.horizonte-tramo.esta-abierto .horizonte-registros{
+  grid-template-rows:1fr;
+  opacity:1;visibility:visible;pointer-events:auto;
+  transition:grid-template-rows 1.05s cubic-bezier(.42,0,.24,1),opacity .55s ease .10s,visibility 0s;
+}
+.horizonte-tramo.esta-abierto .horizonte-registros-papel{
+  transform:translateY(0);
+  opacity:1;
+  transition:transform .8s cubic-bezier(.42,0,.24,1),opacity .5s ease .18s;
+}
 .horizonte-registros-encabezado{display:flex;align-items:end;justify-content:space-between;gap:25px;padding-bottom:24px;margin-bottom:30px;border-bottom:1px solid #c8b9a5}
 .horizonte-registros-encabezado p{margin:0;order:2;font:700 .64rem/1.6 var(--sans);letter-spacing:.12em;color:#a8321b;text-align:right}
 .horizonte-registros-encabezado h3{margin:0;font:600 clamp(1.7rem,2.5vw,2.75rem)/1.12 var(--sans);letter-spacing:-.03em}
@@ -1340,19 +1368,20 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   .horizonte-croquis-tira{grid-auto-columns:minmax(245px,45vw)}
 }
 @media(max-width:700px){
-  .horizonte-activador{min-height:78px;grid-template-columns:1fr auto;gap:8px;padding:15px 18px}
+  .horizonte-activador{min-height:68px;grid-template-columns:1fr auto;gap:8px;padding:12px 18px}
+  .escena-diario.con-registros .escena-contadores{bottom:calc(68px + 14px)}
   .horizonte-tramo-num{font-size:.64rem}
   .horizonte-tramo-accion{justify-content:flex-end;font-size:.79rem;gap:8px}
   .horizonte-tramo-pista{display:none}
   .horizonte-tramo-icono{font-size:1rem}
-  .horizonte-registros{padding:27px 18px 35px}
+  .horizonte-registros-papel{padding:27px 18px 35px}
   .horizonte-registros-encabezado{display:block;padding-bottom:18px;margin-bottom:24px}
   .horizonte-registros-encabezado p{font-size:.6rem;text-align:left;margin-bottom:9px}
   .horizonte-registros-encabezado h3{font-size:1.8rem}
   .horizonte-notas-grid.integrado-fondo{gap:27px}
   .horizonte-croquis-tira{grid-auto-columns:minmax(225px,78vw);gap:12px}
 }
-@media(prefers-reduced-motion:reduce){.horizonte-registros{animation:none}}
+@media(prefers-reduced-motion:reduce){.horizonte-registros,.horizonte-registros-papel,.horizonte-activador{transition:none!important}}
 
 
 /* Apuntes completos en los horizontes: sin controles de Leer más */

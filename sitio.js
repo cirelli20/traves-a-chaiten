@@ -1600,8 +1600,8 @@ window.DATOS_TRAVESIA = {
     const imagenDetalle=c.imagenDetalle?`<figure class="voz-imagen-detalle"><img loading="lazy" src="${esc(c.imagenDetalle)}" alt="${esc(c.altDetalle||'Registro adicional de la jornada')}">${c.pieDetalle?`<figcaption>${esc(c.pieDetalle)}</figcaption>`:''}</figure>`:'';
     return `<article class="voz-burbuja ${color}${c.imagenNota?' voz-con-imagen':''}" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><p class="voz-categoria">${esc(etiqueta)}</p><blockquote>“${esc(c.texto||'Testimonio por incorporar')}”</blockquote>${relatoCompleto}${imagenNota}${imagenDetalle}<div class="voz-autor">${c.autor?`<strong>${esc(c.autor)}</strong>`:''}<span>VOZ ${esc(c.numeroVoz||String(k+1).padStart(2,'0'))}</span></div></article>`;
   }
-  /* Horizonte desplegable: situado ENTRE fotografías, nunca encima de ellas.
-     Cada tramo conserva las notas y los croquis asociados a su escena. */
+  /* Cada horizonte conserva los registros entre escenas, mientras su activador
+     translúcido se superpone al borde inferior de la fotografía anterior. */
   function crearHorizonte(diaNumero,indice,asignadas,totalFotos){
     if(!asignadas.length)return '';
     const escritos=asignadas.filter(({c})=>c.tipo!=='croquis');
@@ -1617,52 +1617,70 @@ window.DATOS_TRAVESIA = {
         <span class="horizonte-tramo-accion"><span class="horizonte-tramo-icono" aria-hidden="true">▤</span><span class="horizonte-tramo-texto">Abrir registros</span><span class="horizonte-tramo-cantidad">${asignadas.length}</span><span class="horizonte-tramo-signo" aria-hidden="true">+</span></span>
         <span class="horizonte-tramo-pista">${indice+1<totalFotos?'Entre fotografías':'Últimos registros'}</span>
       </button>
-      <section class="horizonte-registros" id="${id}" aria-label="${tituloContenido} del día ${diaNumero}, imagen ${numero}" hidden>
-        <div class="horizonte-registros-encabezado"><p>BITÁCORA / DÍA ${esc(diaNumero)} · REGISTRO ${numero} DE ${String(totalFotos).padStart(2,'0')}</p><h3>${tituloContenido}</h3></div>
-        <div class="horizonte-registros-cuerpo${escritos.length&&dibujos.length?' tiene-ambos':''}">${notasHTML}${croquisHTML}</div>
-        <div class="horizonte-registros-final"><button class="horizonte-cerrar" type="button" data-horizonte="${id}">Cerrar registros <span aria-hidden="true">−</span></button></div>
+      <section class="horizonte-registros" id="${id}" aria-label="${tituloContenido} del día ${diaNumero}, imagen ${numero}" aria-hidden="true" inert>
+        <div class="horizonte-registros-interior">
+          <div class="horizonte-registros-papel">
+            <div class="horizonte-registros-encabezado"><p>BITÁCORA / DÍA ${esc(diaNumero)} · REGISTRO ${numero} DE ${String(totalFotos).padStart(2,'0')}</p><h3>${tituloContenido}</h3></div>
+            <div class="horizonte-registros-cuerpo${escritos.length&&dibujos.length?' tiene-ambos':''}">${notasHTML}${croquisHTML}</div>
+            <div class="horizonte-registros-final"><button class="horizonte-cerrar" type="button" data-horizonte="${id}">Cerrar registros <span aria-hidden="true">−</span></button></div>
+          </div>
+        </div>
       </section>
     </div>`;
   }
+  // Se anima la altura real del horizonte con una fila de cuadrícula,
+  // dejando el botón sobre la fotografía y los registros debajo de ella.
+  function establecerHorizonte(panel,abierto){
+    if(!panel)return;
+    const tramo=panel.closest('.horizonte-tramo');
+    tramo?.classList.toggle('esta-abierto',abierto);
+    panel.inert=!abierto;
+    panel.setAttribute('aria-hidden',String(!abierto));
+    const boton=tramo?.querySelector('.horizonte-activador');
+    if(boton){
+      boton.setAttribute('aria-expanded',String(abierto));
+      boton.setAttribute('aria-label',`${abierto?'Cerrar':'Abrir'} registros de esta fotografía`);
+      const texto=boton.querySelector('.horizonte-tramo-texto');
+      if(texto)texto.textContent=abierto?'Cerrar registros':'Abrir registros';
+      const signo=boton.querySelector('.horizonte-tramo-signo');
+      if(signo)signo.textContent=abierto?'−':'+';
+    }
+  }
   function cerrarHorizontes(excepto){
-    relato.querySelectorAll('.horizonte-registros:not([hidden])').forEach(panel=>{
-      if(panel.id===excepto)return;
-      panel.hidden=true;
-      const boton=relato.querySelector(`.horizonte-activador[aria-controls="${panel.id}"]`);
-      if(boton){boton.setAttribute('aria-expanded','false');boton.querySelector('.horizonte-tramo-signo').textContent='+';}
+    relato.querySelectorAll('.horizonte-tramo.esta-abierto .horizonte-registros').forEach(panel=>{
+      if(panel.id!==excepto)establecerHorizonte(panel,false);
     });
   }
+  // Tras terminar la expansión, se actualizan las mediciones fotográficas
+  // una sola vez, en lugar de forzar una nueva medición durante la animación.
+  relato.addEventListener('transitionend',ev=>{
+    if(ev.target.classList?.contains('horizonte-registros') && ev.propertyName==='grid-template-rows')
+      programarFotos(true);
+  });
   relato.addEventListener('click',ev=>{
     const abrir=ev.target.closest('.horizonte-activador');
     if(abrir){
       const id=abrir.getAttribute('aria-controls');
       const panel=id?document.getElementById(id):null;
       if(!panel)return;
-      const seAbre=panel.hidden;
+      const seAbre=abrir.getAttribute('aria-expanded')!=='true';
       cerrarHorizontes(seAbre?id:undefined);
-      panel.hidden=!seAbre;
-      abrir.setAttribute('aria-expanded',String(seAbre));
-      abrir.querySelector('.horizonte-tramo-signo').textContent=seAbre?'−':'+';
-      if(seAbre){
-        requestAnimationFrame(()=>abrir.closest('.horizonte-tramo').scrollIntoView({behavior:reducido.matches?'instant':'smooth',block:'start'}));
-      }
-      programarFotos(true);
+      establecerHorizonte(panel,seAbre);
+      // No desplazar la página automáticamente al abrir: el movimiento simultáneo
+      // del scroll y de la altura del horizonte provocaba tirones sobre la foto.
+      // La persona puede continuar desplazándose naturalmente para leer el contenido.
+      programarFotos();
       return;
     }
     const cerrar=ev.target.closest('.horizonte-cerrar');
     if(cerrar){
       const panel=document.getElementById(cerrar.dataset.horizonte);
       if(!panel)return;
-      panel.hidden=true;
-      const boton=relato.querySelector(`.horizonte-activador[aria-controls="${panel.id}"]`);
-      if(boton){
-        boton.setAttribute('aria-expanded','false');
-        boton.querySelector('.horizonte-tramo-signo').textContent='+';
-        boton.focus({preventScroll:true});
-        requestAnimationFrame(()=>boton.closest('.horizonte-tramo').scrollIntoView({behavior:reducido.matches?'instant':'smooth',block:'start'}));
-      }
-      programarFotos(true);
-      return;
+      const tramo=panel.closest('.horizonte-tramo');
+      establecerHorizonte(panel,false);
+      const boton=tramo?.querySelector('.horizonte-activador');
+      if(boton)boton.focus({preventScroll:true});
+      programarFotos();
     }
   });
   function mostrar(i,desplazar){
@@ -1683,7 +1701,7 @@ window.DATOS_TRAVESIA = {
     const notas=Array.isArray(dia.comentarios)?dia.comentarios:[];
     const distribucion=repartirNotas(notas,fotos.length);
     relato.innerHTML=fotos.map((foto,j)=>{
-      return `<section class="escena-diario" aria-label="Imagen ${j+1} de la jornada ${esc(dia.numero)}">
+      return `<section class="escena-diario${distribucion[j].length?' con-registros':''}" aria-label="Imagen ${j+1} de la jornada ${esc(dia.numero)}">
       <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}"><div class="escena-rotulo"><span>CHAITÉN · DÍA ${esc(dia.numero)}</span><span>${esc(foto.pie)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div></div>
     </section>${crearHorizonte(dia.numero,j,distribucion[j],fotos.length)}`;
     }).join('');
