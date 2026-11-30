@@ -4,10 +4,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-01",
       "numero": "01",
       "etiqueta": "Día 01",
-      "titulo": "El inicio del viaje.",
+      "titulo": "El inicio del viaje",
       "fecha": "12 de noviembre de 2026",
-      "subtitulo": "La travesía a Chaitén comenzó en Viña del Mar con los preparativos para la partida. Antes de salir, el taller se reunió en torno a las bitácoras, cada participante pintó su portada y se leyó un fragmento de Amereida. Luego, el grupo emprendió el viaje hacia el sur. El recorrido pasó por Casablanca, San Antonio y las cercanías del lago Rapel, y continuó por San Fernando hasta la primera parada en Talca. Desde allí, el grupo siguió por tierra hasta Puerto Montt, donde se embarcó cerca de las diez de la noche para continuar por mar hacia Chaitén.",
-      "pregunta": "¿Cómo comenzó la travesía?",
+      "subtitulo": "La travesía a Chaitén comenzó en Viña del Mar con los preparativos para la partida. El taller se reunió en torno a las bitácoras que acompañarían a sus integrantes durante el viaje. Luego emprendió el recorrido hacia el sur, primero por tierra hasta Puerto Montt y, al caer la noche, por mar hacia Chaitén.",
+      "pregunta": "",
       "imagen": "assets/dias/D1FOTO1.webp",
       "imagenes": [
         {
@@ -34,19 +34,30 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
+
+          "tituloNota": "El recorrido",
+          "detalle": [
+            "Desde Viña del Mar, el grupo pasó por Casablanca y San Antonio antes de acercarse al lago Rapel, a la altura de Las Cabras. El recorrido siguió por San Fernando hasta Talca, donde hicieron la primera parada. Desde allí continuaron hacia Puerto Montt. Cerca de las diez de la noche se embarcaron para recorrer por mar el tramo que los separaba de Chaitén."
+          ],
+          "escena": 2
+        },
+        {
+          "tipo": "editorial",
+
           "tituloNota": "Las bitácoras",
-          "subtituloNota": "Un mismo dibujo, una portada propia.",
-          "detalle": "Para confeccionar las bitácoras, el grupo de ámbito preparó portadas con un diseño del volcán de Chaitén realizado mediante corte láser. Durante el acto, las dispusieron en fila sobre el suelo y se reunieron a su alrededor. Cada participante pintó la suya con pinturas en spray de tonos azules y verdes.",
+          "detalle": [
+            "Para confeccionar las bitácoras, el grupo de ámbito preparó portadas con un diseño del volcán de Chaitén realizado mediante corte láser. Durante el acto, las dispusieron en fila sobre el suelo y se reunieron a su alrededor. Cada participante pintó la suya con pinturas en spray de tonos azules y verdes."
+          ],
           "escena": 1
         },
         {
           "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El recorrido",
-          "subtituloNota": "De Viña del Mar a Puerto Montt.",
-          "detalle": "Desde Viña del Mar, el grupo pasó por Casablanca y San Antonio. El viaje continuó por las cercanías del lago Rapel, a la altura de Las Cabras, y siguió por San Fernando hasta Talca, donde hicieron la primera parada. Desde allí continuaron hasta Puerto Montt. Cerca de las diez de la noche se embarcaron rumbo a Chaitén.",
-          "escena": 2
+
+          "tituloNota": "Un nombre a quien buscar",
+          "detalle": [
+            "Entre las bitácoras había sobres mezclados, cada una con una tarjeta que llevaba el nombre de uno de los participantes de la Travesía. Cada uno escogió un sobre, leyó el nombre y buscó a esa persona entre sus compañeros para entregarle la tarjeta. El acto incluyó la lectura de un fragmento de Amereida. Finalmente, cada cual se llevó su bitácora junto con el soporte que el taller había preparado."
+          ],
+          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -54,14 +65,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 01.",
           "pieNota": "Croquis · Día 01",
           "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "El encuentro",
-          "subtituloNota": "Un nombre a quien buscar.",
-          "detalle": "Entre las bitácoras había sobres mezclados, cada uno con una tarjeta que llevaba el nombre de uno de los participantes de la Travesía. Cada uno escogió un sobre, leyó el nombre y buscó a esa persona entre sus compañeros para entregarle la tarjeta. El acto incluyó la lectura de un fragmento de Amereida. Finalmente, cada cual se llevó su bitácora junto con el soporte que el taller había preparado.",
-          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -90,10 +93,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-02",
       "numero": "02",
       "etiqueta": "Día 02",
-      "titulo": "La llegada a Chaitén",
+      "titulo": "El primer encuentro con la extensión",
       "fecha": "13 de noviembre de 2026",
-      "subtitulo": "La jornada estuvo dedicada al traslado y a la llegada a Chaitén. Tras una parada en Ayacara cerca de las 6 de la mañana, el grupo continuó hasta su destino, adonde llegó a las 10. Se armaron las carpas, se comió la fajita y, durante la tarde, los participantes salieron a observar el lugar por donde quisieran.",
-      "pregunta": "¿Cómo comenzó el reconocimiento de Chaitén?",
+      "subtitulo": "La llegada a Chaitén permitió confrontar aquello que se había imaginado antes de partir con las condiciones del territorio. El reconocimiento del bosque, sus pendientes y sus aberturas comenzó a orientar las primeras decisiones respecto al emplazamiento y la construcción de la obra.",
+      "pregunta": "",
       "imagen": "assets/dias/D2FOTO1.webp",
       "imagenes": [
         {
@@ -125,26 +128,54 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La observación",
-          "subtituloNota": "Mirar sin una dirección fija.",
-          "textoVisible": "Después de instalarnos, salimos a observar. Cada uno podía ir donde quisiera.",
+
+          "tituloNota": "El traslado y la llegada",
+          "detalle": [
+            "Tras una parada en Ayacara cerca de las 6 de la mañana, el grupo continuó hasta Chaitén, donde llegó a las 10 am. Lo primero al llegar fue armar las carpas para instalar el campamento y almorzar, dando inicio a la vida compartida en el lugar."
+          ],
           "escena": 1
         },
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La obra",
-          "textoVisible": "Los primeros pasos hacia la obra fueron llegar a Chaitén y comenzar a conocer el lugar donde se iba a trabajar.",
-          "escena": 1
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "EL DESARROLLO DE LAS FAENAS",
-          "tituloNota": "La organización",
-          "subtituloNota": "Primero el campamento, luego la mirada.",
-          "textoVisible": "Al llegar armamos las carpas, comimos y recién en la tarde salimos a recorrer y observar.",
+
+          "tituloNota": "De lo imaginado a lo encontrado",
+          "detalle": [
+            "Durante la tarde se realizó una salida libre de observación por Chaitén. Sin un itinerario establecido, los participantes pudieron recorrer, detenerse y reconocer el territorio desde sus propias miradas.",
+            "Mientras, los profesores se encargaron de hacer el recorrido del sendero dónde se pensaba realizar la obra. El encuentro con el bosque, sus pendientes y la longitud del sendero comenzó a transformar las primeras intenciones de lo que se haría en los próximos días."
+          ],
           "escena": 2
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Una abertura entre los árboles",
+          "detalle": [
+            "Durante el recorrido se reconoció un espacio intermedio entre el campamento y el mirador ubicado en la parte alta del cerro. Allí, la disposición de los árboles y una abertura del bosque conducían la mirada hacia el cielo, encontrando una correspondencia con las palabras de Carlos Covarrubias.",
+            "La elección del emplazamiento comenzó a surgir desde aquello que el propio lugar ofrecía y desde la invitación poética a levantar la mirada."
+          ],
+          "escena": 3,
+          "cita": "Y que salir de travesía es salir a ejercer el don de lo abierto",
+          "autorCita": "Carlos Covarrubias"
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Las condiciones de la extensión",
+          "detalle": [
+            "La intención inicial de intervenir en la parte más alta del sendero debió reconsiderarse ante las condiciones del territorio. La distancia, la inclinación del terreno y el esfuerzo que implicaría trasladar diariamente las herramientas y las maderas hicieron necesario replantear el lugar de construcción.",
+            "De este modo, la ubicación de la obra comenzó a definirse mediante el encuentro entre la intención poética y las posibilidades materiales de la obra."
+          ],
+          "escena": 4
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Abrir lugar entre varios",
+          "detalle": [
+            "Durante la tarde, un grupo de estudiantes ascendió por el sendero para realizar las primeras labores de despeje. La presencia de troncos caídos, arbustos y vegetación dificultaba los desplazamientos y la disposición de las futuras estructuras.",
+            "Algunos troncos, por sus dimensiones, solo podían ser desplazados mediante el esfuerzo de varios participantes. Antes de levantar la obra, fue necesario abrir colectivamente un espacio donde fuera posible caminar y construir. El reconocimiento del territorio comenzaba también desde el hacer."
+          ],
+          "escena": 5
         },
         {
           "tipo": "croquis",
@@ -152,30 +183,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 02.",
           "pieNota": "Croquis · Día 02",
           "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "La llegada a Chaitén",
-          "subtituloNota": "De Ayacara al lugar de la obra.",
-          "textoVisible": "Paramos en Ayacara cerca de las 6 de la mañana y seguimos hasta Chaitén, donde llegamos a las 10. Desde ahí comenzó el reconocimiento del lugar.",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "Vida cotidiana",
-          "subtituloNota": "La primera comida en Chaitén.",
-          "textoVisible": "Al llegar comimos la fajita.",
-          "escena": 4
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El campamento",
-          "subtituloNota": "Las primeras carpas.",
-          "textoVisible": "Lo primero que hicimos al llegar fue armar las carpas.",
-          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -190,10 +197,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-03",
       "numero": "03",
       "etiqueta": "Día 03",
-      "titulo": "El primer encuentro con la extensión",
+      "titulo": "Día 03",
       "fecha": "14 de noviembre de 2026",
-      "subtitulo": "La jornada estuvo dedicada al reconocimiento de Chaitén y sus alrededores. Mediante recorridos libres de observación, los participantes pudieron explorar distintos sectores del territorio, aproximándose a las características del lugar que acogería las siguientes jornadas de travesía.",
-      "pregunta": "¿Qué comienza a revelarse al observar el territorio?",
+      "subtitulo": "",
+      "pregunta": "",
       "imagen": "assets/dias/D3FOTO1.webp",
       "imagenes": [
         {
@@ -220,19 +227,24 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La observación",
-          "subtituloNota": "De lo imaginado a lo encontrado.",
-          "detalle": "Los recorridos libres permitieron una primera aproximación al entorno de Chaitén. Antes de concentrarse en las faenas de construcción, la jornada abrió un tiempo para observar el lugar, reconocer sus espacios y atender a las distintas condiciones que lo conforman.",
-          "escena": 1
+
+          "tituloNota": "Observar y mirar hacia arriba",
+          "detalle": [
+            "Tras el almuerzo, los participantes salieron a recorrer libremente el entorno, vinculando la observación con las palabras de Carlos acerca de levantar la mirada hacia lo alto y reconocer el cielo de la travesía como abertura.",
+            "Esta manera de observar el bosque se relacionó con la elección del lugar de la obra, situado a media altura del sendero, donde la pendiente invitaba a detenerse y la mirada podía extenderse hacia las copas de los árboles."
+          ],
+          "escena": 2
         },
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "El lugar y la obra",
-          "subtituloNota": "Entre los árboles se abre un recorrido.",
-          "detalle": "Dentro del campamento se encuentra un sendero que asciende entre los árboles hasta un mirador con un columpio. Este recorrido constituye el lugar considerado para la obra de travesía, cuya propuesta contempla incorporar puntos de detención y observación a lo largo del camino.",
-          "escena": 2
+
+          "tituloNota": "Primeros pasos en la obra y el taller",
+          "detalle": [
+            "Ante la espera de los materiales solicitados a la ferretería, las primeras faenas se destinaron a la construcción de mesas y bancas para los almuerzos compartidos. Paralelamente, desde Diseño comenzaron a plantearse las primeras propuestas de señalética que acompañarían el sendero.",
+            "Tras el almuerzo, y a petición de Aride, un grupo de estudiantes subió al lugar de la obra para realizar un primer despeje del terreno donde se proyectaban tres terrazas. El bosque, cubierto de arbustos y troncos caídos, dificultaba tanto el trabajo como el desplazamiento. Uno de los troncos, de grandes dimensiones, convocó el esfuerzo de varios estudiantes para poder moverlo.",
+            "La pendiente y las condiciones de las escaleras exigieron especial cuidado durante la faena. Entre caídas, tropiezos y esfuerzos compartidos, este primer reconocimiento permitió descubrir las dificultades que implicaría construir en aquel lugar."
+          ],
+          "escena": 3
         },
         {
           "tipo": "croquis",
@@ -240,32 +252,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 03.",
           "pieNota": "Croquis · Día 03",
           "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El recorrido",
-          "subtituloNota": "Mirar aquello que nos rodea.",
-          "detalle": "La salida libre de observación permitió recorrer distintos sectores de Chaitén sin un itinerario único. Cada participante pudo detenerse en los aspectos del entorno que llamaron su atención, dando lugar a distintas miradas sobre un mismo territorio.",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El poema",
-          "subtituloNota": "La disposición hacia lo abierto.",
-          "detalle": "La llegada a Chaitén supone un encuentro entre aquello que se imaginó antes de partir y lo que comienza a descubrirse en el lugar. Las palabras de Carlos acompañan este primer acercamiento al territorio, invitando a reconocer en la observación una abertura hacia lo no previsto.",
-          "cita": "Y que salir de travesía es salir a ejercer el don de lo abierto",
-          "autorCita": "Carlos",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "El campamento",
-          "subtituloNota": "Del viaje a la permanencia.",
-          "detalle": "Tras las primeras jornadas de traslado e instalación, el campamento comienza a constituirse como el espacio cotidiano de la travesía. Los tiempos de desplazamiento dan paso a la permanencia en un lugar común, donde se desarrollarán las actividades y la convivencia del grupo.",
-          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -287,10 +273,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-04",
       "numero": "04",
       "etiqueta": "Día 04",
-      "titulo": "Entre la observación y el primer despeje",
+      "titulo": "Abrirse paso en la extensión",
       "fecha": "15 de noviembre de 2026",
-      "subtitulo": "La cuarta jornada tuvo como foco una salida libre de observación, lo cual permitió recorrer y detenerse en la observación de distintos aspectos del entorno de Chaitén. Luego de volver al camping las actividades se distribuyeron entre quienes se quedaron y un grupo reducido que fue al lugar de la obra para realizar limpieza del terreno. De este modo, la jornada reunió momentos de observación del territorio y trabajo en el espacio destinado a la intervención.",
-      "pregunta": "¿Cómo se dispuso el lugar y qué permitió la observación del territorio?",
+      "subtitulo": "La cuarta jornada transcurrió entre los recorridos libres por Chaitén y las primeras aproximaciones al lugar de la obra. Mientras algunos estudiantes se dedicaron a recorrer los alrededores, otros continuaron preparando el terreno. La observación y el trabajo fueron dos maneras de comenzar a reconocer el territorio que acogía la travesía.",
+      "pregunta": "",
       "imagen": "assets/dias/D4FOTO1.webp",
       "imagenes": [
         {
@@ -332,11 +318,32 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "Preparación del lugar",
-          "subtituloNota": "Un terreno por disponer",
-          "textoVisible": "Durante la jornada, un grupo reducido se dirigió hasta el lugar destinado a la obra para realizar labores de limpieza del terreno. Estas tareas formaron parte de la preparación del espacio donde se desarrollaría la intervención.",
+
+          "tituloNota": "Un tiempo para detenerse",
+          "detalle": [
+            "Antes de que las jornadas se concentraran en la construcción de la obra, el domingo abrió un tiempo para recorrer libremente Chaitén. Sin una faena constructiva determinada, los estudiantes pudieron detenerse en distintos aspectos del entorno y comenzar a construir una mirada propia sobre el lugar que habitarían durante los días siguientes."
+          ],
           "escena": 1
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Abrirse paso entre los árboles",
+          "detalle": [
+            "Al regresar al campamento, un grupo reducido de estudiantes se dirigió hacia el sendero para continuar el despeje iniciado durante la jornada anterior. Entre troncos caídos, arbustos y desniveles, la preparación del terreno exigió reconocer las particularidades del bosque y las dificultades que presentaba para el desplazamiento.",
+            "Antes de construir las terrazas proyectadas, fue necesario abrir espacio entre aquello que ya habitaba el lugar."
+          ],
+          "escena": 4
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Del dibujo a la extensión",
+          "detalle": [
+            "Mientras avanzaba el despeje del terreno, los profesores comenzaron el trazado de la obra. Aquello que hasta entonces había formado parte de dibujos y conversaciones comenzó a situarse entre los árboles, encontrándose con las dimensiones y condiciones reales del bosque.",
+            "La obra comenzaba a tomar lugar en la extensión, antes incluso de que llegaran los materiales para su construcción."
+          ],
+          "escena": 7
         },
         {
           "tipo": "croquis",
@@ -344,15 +351,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 04.",
           "pieNota": "Croquis · Día 04",
           "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "Recorrido y observación",
-          "subtituloNota": "Detenerse en lo que ofrece el lugar",
-          "textoVisible": "La jornada contempló una salida libre de observación por Chaitén, en la que los participantes pudieron recorrer el entorno antes de regresar al campamento y continuar con las actividades del día.",
-          "detalle": "A diferencia de las faenas desarrolladas en la obra, este momento estuvo destinado a la observación del territorio. La salida permitió disponer de un tiempo de recorrido sin una actividad constructiva específica, dando lugar al encuentro con distintos aspectos del entorno.",
-          "escena": 4
         }
       ]
     },
@@ -360,90 +358,78 @@ window.DATOS_TRAVESIA = {
       "id": "dia-05",
       "numero": "05",
       "etiqueta": "Día 05",
-      "titulo": "Día 05",
+      "titulo": "Lo que acontece entre muchos",
       "fecha": "16 de noviembre de 2026",
-      "subtitulo": "Relato, fecha, imagen y nombre de la jornada por completar.",
-      "pregunta": "¿Qué conversaciones fueron importantes?",
+      "subtitulo": "Tras las primeras jornadas de reconocimiento y despeje, el lunes comenzó con la compra de materiales y la distribución de las faenas. Mientras algunos trabajaban en el campamento y otros continuaban preparando el terreno, las primeras piezas comenzaron a tomar forma. Las condiciones del lugar y la disponibilidad de materiales dieron paso a un hacer que requirió del encuentro y la colaboración entre estudiantes de ambas disciplinas.",
+      "pregunta": "",
       "imagen": "assets/dias/D5FOTO1.webp",
       "imagenes": [
         {
           "src": "assets/dias/D5FOTO1.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         },
         {
           "src": "assets/dias/D5FOTO2.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         },
         {
           "src": "assets/dias/D5FOTO3.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         },
         {
           "src": "assets/dias/D5FOTO4.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         },
         {
           "src": "assets/dias/D5FOTO5.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         }
       ],
       "comentarios": [
         {
-          "tipo": "mirada",
-          "categoria": "MIRADAS",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué conversaciones fueron importantes?",
-          "detalle": "Contenido por incorporar: ampliar esta observación con el relato del participante, croquis, fotografías o antecedentes de la jornada. Este texto es una indicación editorial, no un testimonio."
+          "tipo": "editorial",
+
+          "tituloNota": "Comenzar con lo que se tiene",
+          "detalle": [
+            "Mientras se esperaba la madera definitiva, estudiantes de Diseño comenzaron a trabajar con retazos de madera que encontraron disponibles en el lugar. Entre dibujos, medidas y primeros cortes, se analiza la figura del pájaro carpintero, buscando recuperar sus proporciones a escala real y trabajando desde el vacío y el lleno. Se proponen las primeras maquetas de lo que sería parte de los pilares finales."
+          ],
+          "escena": 1
         },
         {
-          "tipo": "obra",
-          "categoria": "LA OBRA",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué se trabajó en la obra y quiénes estuvieron a cargo?"
+          "tipo": "editorial",
+
+          "tituloNota": "Una pieza entre muchas manos",
+          "detalle": [
+            "Mientras continuaba el trazado y la preparación del terreno, un grupo de estudiantes se dedicó al corte y ensamblaje de los listones que conformarían una de las grandes vigas de la estructura en la obra.",
+            "Entre todos los que cortaban, sostenían y clavaban, la pieza fue adquiriendo sus dimensiones definitivas. Sin embargo, una vez terminado el armado, surgió una nueva dificultad: cómo llevar una estructura de semejante tamaño hasta el lugar que debía ocupar entre los árboles."
+          ],
+          "escena": 2
         },
         {
-          "tipo": "organizacion",
-          "categoria": "LA ORGANIZACIÓN",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué dibujos o fotos quedaron del día?",
-          "detalle": "Contenido por incorporar: ampliar esta observación con el relato del participante, croquis, fotografías o antecedentes de la jornada. Este texto es una indicación editorial, no un testimonio."
+          "tipo": "editorial",
+
+          "tituloNota": "Sostener entre muchos",
+          "detalle": [
+            "El peso y las dimensiones de la viga hicieron necesario reunir a estudiantes de Arquitectura y Diseño para trasladarla cerro arriba. El ascenso por el sendero estuvo acompañado de pausas, tropiezos y cambios en la manera de sostener la pieza, ajustando los movimientos a las pendientes y estrecheces del camino.",
+            "Al alcanzar las escaleras, donde solo uno de los costados contaba con una baranda, fue necesario modificar nuevamente la forma de cargarla. Desde arriba, otros compañeros comenzaron a recibir y empujar la viga, hasta conseguir posicionarla en el espacio previsto entre los árboles.",
+            "El avance de una sola pieza dependía del esfuerzo y la coordinación de muchas personas."
+          ],
+          "escena": 4
         },
         {
-          "tipo": "convivencia",
-          "categoria": "VIDA COTIDIANA",
-          "autor": "Participante por identificar",
-          "texto": "¿Cómo fue la convivencia, la alimentación y el campamento?"
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "REGISTRO GRÁFICO",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué fotografía o croquis ayuda a comprender este momento?",
-          "detalle": "Aquí podrá incluirse el dibujo o la fotografía, su autoría y una explicación de lo que se intentaba observar. Registro pendiente de documentar."
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "VIAJE Y RUTA",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué se observó durante el desplazamiento de hoy?"
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "HERRAMIENTAS",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué materiales o herramientas se compartieron en esta jornada?"
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "ENCUENTROS",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué conversación abrió una pregunta nueva para el grupo?",
-          "detalle": "Por incorporar: transcripción o síntesis de la conversación, personas participantes y momento de la jornada. Registro pendiente de documentar."
+          "tipo": "editorial",
+
+          "tituloNota": "Lo que el lugar enseña",
+          "detalle": [
+            "La dificultad del traslado llevó a reconsiderar la manera de preparar las siguientes vigas. A diferencia de la primera, estas comenzaron a trabajarse por separado, de modo que sus piezas pudieran ser trasladadas por menos personas.",
+            "La experiencia del ascenso reveló condiciones que solo pudieron reconocerse durante el hacer. El bosque no era únicamente el lugar que acogía la obra, sino que también participaba de las decisiones que daban forma a su construcción."
+          ],
+          "escena": 5
         },
         {
           "tipo": "croquis",
@@ -474,8 +460,8 @@ window.DATOS_TRAVESIA = {
       "etiqueta": "Día 06",
       "titulo": "Primeras abstracciones y poses del carpintero negro",
       "fecha": "17 de noviembre de 2026",
-      "subtitulo": "Día de pruebas en el taller de Diseño. El foco estuvo en buscar cómo llevar la figura del carpintero negro a la madera, probando distintas formas de darle volumen, gesto y movimiento antes de empezar a construir las piezas definitivas.",
-      "pregunta": "¿Qué cambió respecto del día anterior?",
+      "subtitulo": "",
+      "pregunta": "",
       "imagen": "assets/dias/D6FOTO1.webp",
       "imagenes": [
         {
@@ -496,21 +482,41 @@ window.DATOS_TRAVESIA = {
       ],
       "comentarios": [
         {
-          "tipo": "voz",
-          "categoria": "MIRADAS",
-          "numeroVoz": "01",
-          "texto": "Hoy estuvimos en plena etapa de definición de todo: pose, escala y piezas para trabajar la figura del pájaro carpintero negro en madera. Fue una jornada de probar y decidir cómo abstraer su forma antes de pasar a la producción definitiva.",
-          "autor": "Amanda (Diseño)",
+          "tipo": "editorial",
+
+          "tituloNota": "La obra comienza a levantarse",
+          "detalle": [
+            "Tras un trazado iniciado el domingo y las primeras faenas del lunes, el martes la madera ya estaba en el lugar y el trabajo se volcó cerro arriba. Entre los árboles continuó el montaje de las primeras vigas, que darían forma a un camino de dos pasarelas. La obra empezaba a dejar de ser un trazo para volverse recorrido."
+          ],
           "escena": 1
         },
         {
-          "tipo": "voz",
-          "categoria": "LA OBRA",
-          "numeroVoz": "02",
-          "texto": "Trabajamos en la abstracción del pájaro carpintero negro con dos propuestas, una que opera desde el lleno y otra desde el vacío.",
-          "autor": "Amanda (Diseño)",
-          "detalle": "Para darle movimiento al conjunto, estamos definiendo tres poses distintas: el pájaro parado, otro con la cabeza hacia arriba y un tercero volando, si es que logramos resolverlo constructivamente.",
+          "tipo": "editorial",
+
+          "tituloNota": "Un lugar para mirar hacia arriba",
+          "detalle": [
+            "El sitio había sido elegido a media altura del sendero, donde la pendiente invitaba a detenerse y el bosque se despejaba hacia el cielo. Allí resonaban las dos miradas del poema de Carlos, hacia arriba y hacia abajo. Era, además, el lugar del carpintero negro, que daba nombre al sendero."
+          ],
           "escena": 2
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Dibujar para comprender",
+          "detalle": [
+            "En Diseño, la jornada fue de pruebas. Las primeras maquetas, hechas con madera encontrada, habían abierto la pregunta por la medida del ave sorprendentemente grande. Se dibujó al carpintero macho en distintas posturas, se geometrizó su figura y se llevó a escala real, como base para las demás matrices. La hembra surgió de ese mismo cuerpo, adelgazado para distinguirla.",
+            "La abstracción se abrió en dos propuestas: una que operaba desde el lleno y otra desde el vacío. Para dar movimiento al conjunto se estudiaron tres poses: el pájaro parado, con la cabeza hacia arriba y, si lograba resolverse constructivamente, en vuelo."
+          ],
+          "escena": 2
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Un hacer repartido",
+          "detalle": [
+            "Para avanzar, la faena se dividió en tres grupos: abstracción formal, maqueta y pintura. En el despiece y el maquetado, la madera fue el material con que se pusieron a prueba escalas y gestos, antes de construir las piezas definitivas."
+          ],
+          "escena": 3
         },
         {
           "tipo": "croquis",
@@ -518,22 +524,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 06.",
           "pieNota": "Croquis · Día 06",
           "escena": 2
-        },
-        {
-          "tipo": "voz",
-          "categoria": "LA ORGANIZACIÓN",
-          "numeroVoz": "03",
-          "texto": "Para abordar las distintas etapas del trabajo en madera nos dividimos en tres grupos dentro de la faena, uno dedicado a la abstracción formal, otro a la realización de la maqueta y un tercero encargado de la pintura.",
-          "autor": "Amanda (Diseño)",
-          "escena": 3
-        },
-        {
-          "tipo": "voz",
-          "categoria": "HERRAMIENTAS",
-          "numeroVoz": "06",
-          "texto": "El material base de toda la exploración de hoy fue la madera, trabajando en el despiece y el maquetado inicial para probar las distintas escalas y poses del carpintero.",
-          "autor": "Amanda (Diseño)",
-          "escena": 3
         },
         {
           "tipo": "croquis",
@@ -548,10 +538,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-07",
       "numero": "07",
       "etiqueta": "Día 07",
-      "titulo": "Entre el corte de madera y la primera plataforma",
+      "titulo": "La primera plataforma toma forma",
       "fecha": "18 de noviembre de 2026",
-      "subtitulo": "La faena del 18 de noviembre se distribuyó entre el corte y traslado de materiales hacia la obra, el armado de la primera plataforma y el inicio de las fundaciones de las siguientes.",
-      "pregunta": "¿Qué tareas se repartieron?",
+      "subtitulo": "Sobre las vigas que habían comenzado a levantarse entre los árboles, el miércoles se colocó el piso de la primera plataforma de la obra. La faena se repartió entre el campamento, donde se cortaba la madera, y el sendero, donde el taller armaba la estructura y preparaba sus siguientes tramos. En paralelo, los estudiantes de Diseño llevaron a la madera las formas del carpintero negro que habían estudiado el día anterior.",
+      "pregunta": "",
       "imagen": "assets/dias/D7FOTO1.webp",
       "imagenes": [
         {
@@ -582,11 +572,34 @@ window.DATOS_TRAVESIA = {
       ],
       "comentarios": [
         {
-          "tipo": "voz",
-          "categoria": "LAS FAENAS",
-          "numeroVoz": "01",
-          "texto": "El 18 se dividió en secciones la faena, yo estuve en el cortado usando la sierra circular y subir los materiales a la obra, eso la mayoría del tiempo aunque también ayudaba arriba a veces.",
+          "tipo": "editorial",
+
+          "tituloNota": "Del corte al sendero",
+          "detalle": [
+            "En la parte baja del campamento, junto al comedor, el grupo de corte preparaba los listones con la sierra circular. Cada pieza debía recorrer el sendero hasta el lugar de la obra, a media altura del cerro.",
+            "Arriba, el taller incorporó las barandas que había preparado en las jornadas anteriores y colocó las tablas del piso de la primera plataforma. Hasta entonces, las vigas señalaban por dónde pasaría el recorrido. Con las tablas en su lugar, ya se podía reconocer su ancho y la manera en que se internaba entre los árboles.",
+            "Más arriba comenzaron las fundaciones de las siguientes plataformas. También se definió la primera escalera que conectaría dos niveles de la obra. Su posición respondía a la pendiente del cerro y a la diferencia de altura entre una plataforma y la siguiente."
+          ],
           "escena": 1
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Del dibujo a la tabla",
+          "detalle": [
+            "En Diseño, las tablas ya estaban cortadas a la medida y listas para recibir las plantillas del carpintero negro. Los estudiantes traspasaron a la madera los contornos que habían geometrizado a escala real. Esas líneas guiaban el corte tanto de la silueta del ave como del vacío que permitía reconocerla entre los listones.",
+            "Mientras un grupo avanzaba en el corte, otro seguía afinando los detalles de su modelo. Uno de los gestos que estudiaban era el picoteo: al variar el ángulo de la cabeza, la figura del macho podía aparecer acercándose al tronco o apartándose de él."
+          ],
+          "escena": 3
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Hasta donde permitió la lluvia",
+          "detalle": [
+            "En los tramos superiores, el grupo despejó el terreno para el cuarto módulo y ajustó las fundaciones del tercero a causa de las lluvias. El barro volvía resbaladizos los pasos entre una plataforma y otra, especialmente donde había que afirmarse en la pendiente para trabajar. Cuando el terreno dejó de ofrecer un apoyo seguro, los profesores decidieron suspender las faenas en el cerro por el resto del día."
+          ],
+          "escena": 5
         },
         {
           "tipo": "croquis",
@@ -594,13 +607,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 07.",
           "pieNota": "Croquis · Día 07",
           "escena": 2
-        },
-        {
-          "tipo": "voz",
-          "categoria": "LA OBRA",
-          "numeroVoz": "02",
-          "texto": "Arriba, en cambio, fue el armado de la primera plataforma usando las barandas que hicimos anteriormente, se colocó el piso de la primera plataforma y se empezó a realizar las fundaciones de las siguientes plataformas.",
-          "escena": 3
         },
         {
           "tipo": "croquis",
@@ -622,85 +628,53 @@ window.DATOS_TRAVESIA = {
       "id": "dia-08",
       "numero": "08",
       "etiqueta": "Día 08",
-      "titulo": "Día 08",
+      "titulo": "Entre la lluvia y el terreno resbaladizo",
       "fecha": "19 de noviembre de 2026",
-      "subtitulo": "Relato, fecha, imagen y nombre de la jornada por completar.",
-      "pregunta": "¿Qué se descubrió al observar?",
+      "subtitulo": "La fuerte lluvia marcó la jornada. Durante la mañana se intentó avanzar en la obra, pero el barro y el riesgo de caídas llevaron a suspender la faena. La tarde dio paso a la convivencia en el campamento.",
+      "pregunta": "",
       "imagen": "assets/dias/D8FOTO1.webp",
       "imagenes": [
         {
           "src": "assets/dias/D8FOTO1.webp",
           "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
         },
         {
           "src": "assets/dias/D8FOTO2.webp",
           "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
         },
         {
           "src": "assets/dias/D8FOTO3.webp",
           "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
         },
         {
           "src": "assets/dias/D8FOTO4.webp",
           "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "IMAGEN PROVISORIA / SUSTITUIR"
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
         }
       ],
       "comentarios": [
         {
-          "tipo": "mirada",
-          "categoria": "MIRADAS",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué se descubrió al observar?",
-          "detalle": "Contenido por incorporar: ampliar esta observación con el relato del participante, croquis, fotografías o antecedentes de la jornada. Este texto es una indicación editorial, no un testimonio."
+          "tipo": "editorial",
+
+          "tituloNota": "Subir bajo la lluvia",
+          "detalle": [
+            "Por la mañana, después del desayuno, subieron a la obra con ropa para la lluvia. El barro dificultaba los desplazamientos y hacía fácil resbalar. En la parte alta, la lluvia se sentía con más fuerza que abajo, en el comedor.",
+            "Durante la mañana se rehicieron fundaciones que necesitaban más profundidad, mientras otro grupo despejaba el terreno para el siguiente tramo y sacaba raíces. El agua y el barro complicaban el trabajo."
+          ],
+          "escena": 1
         },
         {
-          "tipo": "obra",
-          "categoria": "LA OBRA",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué se trabajó en la obra y quiénes estuvieron a cargo?"
-        },
-        {
-          "tipo": "organizacion",
-          "categoria": "LA ORGANIZACIÓN",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué hicieron los equipos y cómo convivieron?",
-          "detalle": "Contenido por incorporar: ampliar esta observación con el relato del participante, croquis, fotografías o antecedentes de la jornada. Este texto es una indicación editorial, no un testimonio."
-        },
-        {
-          "tipo": "convivencia",
-          "categoria": "VIDA COTIDIANA",
-          "autor": "Participante por identificar",
-          "texto": "¿Cómo fue la convivencia, la alimentación y el campamento?"
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "ENCUENTROS",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué conversación abrió una pregunta nueva para el grupo?",
-          "detalle": "Por incorporar: transcripción o síntesis de la conversación, personas participantes y momento de la jornada. Registro pendiente de documentar."
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "EL CAMPAMENTO",
-          "autor": "Participante por identificar",
-          "texto": "¿Cómo se prepararon las comidas y se repartieron las tareas cotidianas?"
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "REGISTRO GRÁFICO",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué fotografía o croquis ayuda a comprender este momento?"
-        },
-        {
-          "tipo": "pendiente",
-          "categoria": "VIAJE Y RUTA",
-          "autor": "Participante por identificar",
-          "texto": "¿Qué se observó durante el desplazamiento de hoy?",
-          "detalle": "Registrar aquí una anécdota o una descripción del trayecto, junto con la fotografía o el croquis que corresponda. Registro pendiente de documentar."
+          "tipo": "editorial",
+
+          "tituloNota": "La jornada bajo otro encuentro",
+          "detalle": [
+            "Aunque en la parte alta no se pudo avanzar mucho, Diseño continuó el trabajo en los pájaros carpinteros.",
+            "Por la tarde, con la faena suspendida, muchos se quedaron en el comedor. Entre cartas, conversaciones, la guitarra de Cristóbal Guerra y un mini karaoke improvisado, estudiantes de Diseño, Arquitectura e intercambio pudieron conocerse más."
+          ],
+          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -808,8 +782,8 @@ window.DATOS_TRAVESIA = {
       "etiqueta": "Día 09",
       "titulo": "Apretar el ritmo entre plataformas, bancas y carpinteros",
       "fecha": "20 de noviembre de 2026",
-      "subtitulo": "Tras los días de lluvia que obligaron a cambiar el ritmo de las faenas, por fin salió el sol y la faena retomó todo su impulso. Los grupos de trabajo se desplegaron en distintos lugares entre el campamento y el bosque, levantando estructuras principales y empezando a dar forma a los detalles finales de la obra.",
-      "pregunta": "¿Qué acontecimiento se quiere recordar?",
+      "subtitulo": "",
+      "pregunta": "",
       "imagen": "assets/dias/D9FOTO1.webp",
       "imagenes": [
         {
@@ -845,25 +819,34 @@ window.DATOS_TRAVESIA = {
       ],
       "comentarios": [
         {
-          "tipo": "voz",
-          "categoria": "MIRADAS",
-          "numeroVoz": "01",
-          "texto": "Hoy tocó apurarse porque quedan pocos días y por fin salió el sol después de harta lluvia que nos obligaba a pausar el trabajo en el terreno.",
-          "autor": "Amanda (Diseño) y Catarína (Arquitectura)",
-          "detalle": "Aprovechamos el buen tiempo al máximo para avanzar tanto arriba en el bosque como en el taller azul, integrando las escaleras, las plataformas del mirador y los detalles escultóricos de los pájaros carpinteros.",
+          "tipo": "editorial",
+
+          "tituloNota": "Volvió el sol y la obra creció",
+          "detalle": [
+            "Tras los días de lluvia, que obligaron a cambiar el ritmo de las faenas, por fin salió el sol. Quedaban pocos días y se anunciaba más lluvia, por lo que había que apresurar las faenas de la obra. Entre el campamento y el bosque, los grupos se desplegaron para levantar las estructuras y comenzar a dar forma a los detalles finales.",
+            "Arquitectura se repartió en cuatro grupos. Uno permaneció abajo, cortando a mano vigas y maderas, pues se trabajaba sin electricidad. Los otros tres subieron: uno avanzó el primer tramo de escaleras, otro puso el suelo de la segunda tarima y el tercero instaló estacas y vigas de la tercera plataforma. Sobre la marcha, junto a los profesores, se decidió sumar una cuarta."
+          ],
           "escena": 1
         },
         {
-          "tipo": "voz",
-          "categoria": "LA OBRA",
-          "numeroVoz": "02",
-          "texto": "En Arquitectura nos dividimos en cuatro grupos, uno abajo prefabricando y cortando vigas y maderas a mano (ya que trabajamos sin electricidad), y tres arriba en el bosque.",
-          "autor": "Equipo de Arquitectura y Diseño",
+          "tipo": "editorial",
+
+          "tituloNota": "Los pilares toman color",
           "detalle": [
-            "Uno avanzó con el primer tramo de escaleras, otro puso el suelo de la segunda tarima y el tercero instaló estacas y vigas de la tercera plataforma, sumando además una cuarta plataforma decidida sobre la marcha. En paralelo, Diseño trabajó con Arturo Chicano en los niveles de la banca larga que remata en la cima, en la caja de texto para el poema de Carlos y en el ensamblaje y pintado (base blanca, rojo y negro) de los pájaros carpinteros en sus pilares en \"T\".",
-            "Para los pájaros carpinteros (macho y hembra) se dibujaron distintas poses a escala real: normal, erguido y picoteando, que luego se geometrizaron en matrices para calarlas y montarlas sobre listones en \"T\" que irán enterrados. La banca final tendrá desfases de 1,60 m con cuñas reposadoras donde se posarán los pájaros y se inscribirá el poema."
+            "Un vecino del camping ofreció su taller como espacio de trabajo junto con sus herramientas, la caladora de pedestal permitió dar contorno fino a las matrices. También prestó una fresadora, que aún no se había usado. Los carpinteros, en pose normal, erguida y picoteando, y una hembra, se ensamblaron en listones en forma de “T” destinados a enterrarse. Otro grupo trabajaba al macho y la hembra en un solo ensamble.",
+            "Llegó la faena de pintura. Sobre una base blanca se aplicó el rojo, y junto al negro se cubrieron los cantos interiores y exteriores de los pájaros para generar una continuidad, como secuencia entre los pilares. Arquitectura se sumó a pintar y a ubicar dos carpinteros en el muelle de más abajo."
           ],
-          "escena": 2
+          "escena": 3
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "Rematar el recorrido",
+          "detalle": [
+            "Arriba, Diseño levantaba con Arturo Chicano los niveles de una banca larga. La idea era que los pilares de los pájaros quedaran acompañando la banca y que el eje creciera hasta rematar en lo alto. Con desfases de 1,60 m y cuñas reposadoras, la banca recibiría a los carpinteros y, en su respaldo, el poema de Carlos.",
+            "Mientras se clavaban los últimos pisos en el sector de la banca y se rebajaba con serrucho la madera sobrante, la escalera pedía otro cuidado. Cubierta de barro tras las lluvias, fue limpiada con palas los aproximadamente 41 peldaños, barrida con un trozo de listón. Cuidar el recorrido era también parte de construir la obra."
+          ],
+          "escena": 6
         },
         {
           "tipo": "croquis",
@@ -873,53 +856,11 @@ window.DATOS_TRAVESIA = {
           "escena": 2
         },
         {
-          "tipo": "voz",
-          "categoria": "LA ORGANIZACIÓN",
-          "numeroVoz": "03",
-          "texto": "El trabajo se repartió en equipos paralelos según cada frente: cuatro cuadrillas en Arquitectura divididas entre el corte de madera abajo y el montaje en altura, mientras Diseño se organizó entre quienes levantaban los niveles de la banca, el grupo encargado de diagramar el texto del poema para el respaldo y la faena de pintado de los cantos interiores y exteriores de los pájaros.",
-          "escena": 3
-        },
-        {
-          "tipo": "voz",
-          "categoria": "VIAJE Y RUTA",
-          "numeroVoz": "05",
-          "texto": "El movimiento diario ocurre entre dos polos dentro del mismo camping: el sector del quincho y el taller azul, donde trabajamos las piezas de los pájaros, y el sendero que sube por el bosque hacia la obra, donde estamos armando el mirador y las pasarelas entre los árboles.",
-          "autor": "Amanda (Diseño)",
-          "escena": 3
-        },
-        {
-          "tipo": "voz",
-          "categoria": "HERRAMIENTAS",
-          "numeroVoz": "06",
-          "texto": "En la obra misma trabajamos sin electricidad y con recursos acotados, a puro pulso con herramientas manuales como serruchos, martillos y clavos.",
-          "autor": "Amanda (Diseño) y Catarína (Arquitectura)",
-          "detalle": "En cambio, para calar los pájaros carpinteros, un vecino que vive en una casa del campamento nos abrió su \"taller azul\" y nos prestó sus herramientas, incluyendo una caladora de pedestal (mid grinder) y una fresadora.",
-          "escena": 4
-        },
-        {
           "tipo": "croquis",
           "imagenNota": "assets/dias/D9CROQUIS2.webp",
           "altNota": "Croquis 2 del día 09.",
           "pieNota": "Croquis · Día 09",
           "escena": 4
-        },
-        {
-          "tipo": "voz",
-          "categoria": "VIDA COTIDIANA",
-          "numeroVoz": "04",
-          "texto": "Tenemos las carpas armadas cerca del baño y del quincho que usamos como cocina, dentro del camping. Aunque en las noches hace bastante frío, nos hemos adaptado súper bien.",
-          "autor": "Ignacia Pérez y Catarina",
-          "detalle": "El grupo de ámbito organizó un amigo secreto muy entretenido y los encargados de restauro se han lucido con la comida, hoy desayunamos pan con huevo revuelto, mermelada o manjar y avena con leche, y almorzamos arroz con fritos de lentejas con cebolla morada, limonada y conservas de durazno y frutilla.",
-          "escena": 5
-        },
-        {
-          "tipo": "voz",
-          "categoria": "ENCUENTROS",
-          "numeroVoz": "07",
-          "texto": "El encuentro con el vecino del campamento que nos facilitó su taller y sus herramientas permitió resolver el calado fino de las matrices de los pájaros.",
-          "autor": "Amanda y Antonella Saa",
-          "detalle": "Al mismo tiempo, las conversaciones en obra con los profesores, como decidir sobre la marcha una cuarta plataforma o definir junto a Chicano cómo integrar el poema de Carlos y las poses de los carpinteros en la banca, fueron abriendo nuevas decisiones de diseño sobre cómo rematar el recorrido del mirador.",
-          "escena": 6
         },
         {
           "tipo": "croquis",
@@ -934,10 +875,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-10",
       "numero": "10",
       "etiqueta": "Día 10",
-      "titulo": "Las últimas piezas de la obra toman su lugar",
+      "titulo": "Una abertura entre las lluvias",
       "fecha": "21 de noviembre de 2026",
-      "subtitulo": "La jornada estuvo dedicada a las terminaciones de la obra en el Sendero de los Carpinteros. En Arquitectura se completó el entablado de la cuarta plataforma y se avanzó en las escaleras que conectan los distintos niveles del recorrido. Paralelamente, Diseño continuó con la construcción de las bancas, la ubicación de las figuras del pájaro carpintero y los trabajos de pintura. Durante la tarde, las labores se concentraron en pintar y limpiar las superficies, afectadas por el barro acumulado tras las lluvias.",
-      "pregunta": "¿Cómo se transformó el trabajo?",
+      "subtitulo": "Después de varias jornadas marcadas por las precipitaciones, una tregua en la lluvia abrió la posibilidad de avanzar en las últimas faenas del Muelle del Carpintero. Los haceres de Arquitectura y Diseño comenzaron a encontrarse al interior del bosque, mientras la obra adquiría continuidad y revelaba nuevas relaciones con la luz, el color y el territorio.",
+      "pregunta": "",
       "imagen": "assets/dias/D10FOTO1.webp",
       "imagenes": [
         {
@@ -964,35 +905,33 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La observación",
-          "subtituloNota": "La obra en sus últimas faenas.",
-          "detalle": "Las faenas se concentraron en completar los elementos principales del recorrido e incorporar las piezas que acompañarán sus espacios de detención. Entre plataformas, escaleras y bancas, la obra avanzó hacia sus terminaciones.",
+
+          "tituloNota": "Construir en los tiempos del lugar",
+          "detalle": [
+            "Arquitectura terminó el piso de la cuarta plataforma y la escalera que conducía a ella, además de avanzar en otras conexiones entre niveles. En el sector de la banca, algunas fundaciones dificultaron la instalación de las tablas. Fue necesario retirar y ajustar piezas, usando serrucho y cincel.",
+            "En ese último nivel continuó también la construcción de la banca. Surgida durante la travesía como parte de la extensión de la obra, abría un lugar donde detenerse al final del ascenso."
+          ],
           "escena": 1
         },
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La obra",
-          "subtituloNota": "Las conexiones entre plataformas.",
-          "detalle": "Se completó el entablado del piso de la cuarta plataforma y la escalera que conduce hasta ella. También se trabajó en el tramo de escalera que conecta la segunda y tercera plataforma, dando continuidad al recorrido por los distintos niveles del bosque.",
-          "escena": 1
+
+          "tituloNota": "Del dibujo a la extensión",
+          "detalle": [
+            "Mediante la abstracción geométrica del pájaro y la relación entre lleno y vacío, lo que comenzó a pensarse como señalética pasó a ser parte de la obra.",
+            "Mientras ocupaban su lugar en el recorrido, la luz del sol alcanzó el rojo de dos carpinteros recién instalados, un momento que quedó registrado en fotografías."
+          ],
+          "escena": 3
         },
         {
           "tipo": "editorial",
-          "categoria": "EL DESARROLLO DE LAS FAENAS",
-          "tituloNota": "La organización",
-          "subtituloNota": "Faenas simultáneas en la obra.",
-          "detalle": "Mientras un grupo trabajaba en la construcción del piso de una banca, otros participantes revisaban la ubicación de las figuras del pájaro carpintero. Paralelamente, se continuó con el armado de la banca del último descanso y la preparación de las superficies para pintar.",
-          "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "EL DESARROLLO DE LAS FAENAS",
-          "tituloNota": "Las herramientas",
-          "subtituloNota": "Marcar, clavar y preparar las superficies.",
-          "detalle": "La construcción del piso de la banca requirió marcar y clavar las maderas que conforman su superficie. Para las faenas de pintura se consideró la limpieza previa mediante un escobillón y agua, retirando los restos de barro acumulados en el lugar.",
-          "escena": 2
+
+          "tituloNota": "El encuentro de los haceres",
+          "detalle": [
+            "Las labores de ambas carreras, desarrolladas hasta entonces principalmente en espacios distintos, comenzaron a converger. Estudiantes de Arquitectura colaboraron con Diseño en la instalación de los carpinteros y en la pintura. Se propuso la primera posición de los pilares junto a la banca, colocándolos perpendicularmente.",
+            "Como la lluvia había cubierto de barro las escaleras, otro grupo con palas retiraron el lodo acumulado ya que no bastaba con construir un lugar en el bosque, también había que cuidar la forma de llegar a él. Tras limpiar el barro, pintaron en negro y blanco. El negro de los bordes inferiores buscaba dar continuidad visual a la obra."
+          ],
+          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -1000,40 +939,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 10.",
           "pieNota": "Croquis · Día 10",
           "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "Figuras del pájaro carpintero",
-          "subtituloNota": "Las figuras comienzan a ocupar el recorrido.",
-          "detalle": "Durante las terminaciones se comenzó a incorporar las representaciones del pájaro carpintero en distintos puntos de la obra. Las piezas, desarrolladas por Diseño a partir de la figura del ave, acompañan las estructuras de madera y los espacios de detención del sendero.",
-          "cita": "¿No será que el cielo de la travesía es la abertura?",
-          "autorCita": "Carlos",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El lugar y la obra",
-          "subtituloNota": "La presencia del pájaro carpintero en el bosque.",
-          "detalle": "El pájaro carpintero forma parte de la fauna que habita el bosque donde se desarrolla la obra. Su presencia, reconocible por el sonido y por su aparición entre los árboles, fue tomada como referencia para la elaboración de las figuras que se incorporan al recorrido.",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "Vida cotidiana",
-          "subtituloNota": "Las comidas de las jornadas.",
-          "detalle": "Durante la mañana, el desayuno consistió en pan con huevo, mermelada o manjar, acompañado de avena con leche. Para el almuerzo se prepararon garbanzos o sopa, con mandarinas de postre y jugo de limón.",
-          "escena": 4
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "El campamento",
-          "subtituloNota": "El trabajo después de las lluvias.",
-          "detalle": "Las precipitaciones habían dejado una importante acumulación de barro en el sector de la obra. Durante la tarde, parte de las faenas se orientó a la limpieza del lugar y a las labores de pintura, atendiendo a las condiciones que presentaban las superficies.",
-          "escena": 4
         }
       ]
     },
@@ -1043,8 +948,8 @@ window.DATOS_TRAVESIA = {
       "etiqueta": "Día 11",
       "titulo": "Los hitos del carpintero ocupan su lugar",
       "fecha": "22 de noviembre de 2026",
-      "subtitulo": "La jornada estuvo dedicada a los remates finales de la obra en el Sendero de los Carpinteros. Arquitectura no realizó nuevas intervenciones en su área, pues sus labores principales ya concluyeron, y Diseño continuó con los ajustes finales. El trabajo se concentró en un banco que lleva en sus extremos hitos alusivos a los carpinteros, donde se montaron las piezas, se nivelaron la estructura y los pilares y se ejecutaron las terminaciones para dar por concluida la obra.",
-      "pregunta": "¿Qué momentos compartieron los talleres?",
+      "subtitulo": "La jornada estuvo dedicada a los remates finales de la obra en el Sendero de los Carpinteros. Diseño continuó con los ajustes finales en un banco con hitos alusivos a los carpinteros en sus extremos.",
+      "pregunta": "",
       "imagen": "assets/dias/dia-11.svg",
       "imagenes": [
         {
@@ -1071,35 +976,21 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La observación",
-          "subtituloNota": "La obra en sus remates finales.",
-          "detalle": "Con las labores principales ya concluidas, la jornada se orientó a los ajustes finales de diseño. El banco, con sus hitos en los extremos, concentró el trabajo del día.",
+
+          "tituloNota": "Remates finales en el Sendero de los Carpinteros",
+          "detalle": [
+            "La jornada estuvo dedicada a los remates finales de la obra en el Sendero de los Carpinteros. Arquitectura no realizó nuevas intervenciones en su área porque sus labores principales ya concluyeron, y Diseño continuó con los ajustes finales. El trabajo se concentró en terminar la banca y modificar la postura perpendicular de los pilares a una posición ortogonal. También se instaló un pilar más junto al primer puente del sendero."
+          ],
           "escena": 1
         },
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La obra",
-          "subtituloNota": "Un banco con memoria del lugar.",
-          "detalle": "El banco incorpora en sus extremos hitos representativos de los carpinteros, en referencia al lugar donde se emplaza. Con su montaje, la obra se acerca a su cierre.",
-          "escena": 1
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "EL DESARROLLO DE LAS FAENAS",
-          "tituloNota": "La organización",
-          "subtituloNota": "Del recorte al montaje.",
-          "detalle": "Mientras Arquitectura ya no intervenía en su área, Diseño dedicó la jornada al montaje de los hitos en el banco y a definir su ubicación definitiva.",
-          "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "EL DESARROLLO DE LAS FAENAS",
-          "tituloNota": "Las herramientas",
-          "subtituloNota": "Nivelar, asegurar y afinar.",
-          "detalle": "Se niveló la estructura y se aseguró la correcta instalación de los pilares que la sostendrán. Para terminar, se hicieron detalles de pintura y cortes específicos en las tablas, que dan un acabado más elaborado al diseño.",
-          "escena": 2
+
+          "tituloNota": "Nivelación, pilares y terminaciones",
+          "detalle": [
+            "Se niveló la estructura y se aseguró la instalación de los pilares que la sostienen, realizando además detalles de pintura y cortes específicos en las tablas para dar un acabado más elaborado a la obra."
+          ],
+          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -1107,30 +998,6 @@ window.DATOS_TRAVESIA = {
           "altNota": "Croquis 1 del día 11.",
           "pieNota": "Croquis · Día 11",
           "escena": 2
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "Los hitos del carpintero",
-          "subtituloNota": "Figuras que pasan de la forma al banco.",
-          "detalle": "Las piezas son abstracciones geométricas del carpintero, hechas a escala 1:1 y recortadas en una faena finalizada hace un par de días. Hoy se montaron en los extremos del banco.",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El lugar y la obra",
-          "subtituloNota": "Un banco que nombra el sendero.",
-          "detalle": "Los hitos remiten al Sendero de los Carpinteros, el lugar donde se emplaza la obra. La forma del ave se abstrae en geometría y queda como señal del sitio.",
-          "escena": 3
-        },
-        {
-          "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "Vida cotidiana",
-          "subtituloNota": "Las comidas de la jornada.",
-          "detalle": "El desayuno fue pan con mantequilla y avena con leche. Para el almuerzo se sirvió un guiso de arroz cremoso con pollo, al estilo risotto, acompañado de ensalada de lechuga.",
-          "escena": 4
         },
         {
           "tipo": "croquis",
@@ -1145,10 +1012,10 @@ window.DATOS_TRAVESIA = {
       "id": "dia-12",
       "numero": "12",
       "etiqueta": "Día 12",
-      "titulo": "La despedida de Chaitén.",
+      "titulo": "La despedida de Chaitén",
       "fecha": "23 de noviembre de 2026",
-      "subtitulo": "La última jornada comenzó con el desarme del campamento. Al mediodía, el grupo volvió a subir por el sendero, esta vez para reunirse en torno a la obra terminada y participar en su bendición. Después de un almuerzo compartido y una tarde en el pueblo, los talleres se encontraron en la naviera para emprender el regreso por mar.",
-      "pregunta": "¿Cómo se vivió la despedida de Chaitén?",
+      "subtitulo": "La mañana comenzó con el desarme del campamento. Al mediodía, los talleres volvieron a subir por el sendero del pájaro carpintero. Después de varios días de trabajo, esta vez subían para recorrer la obra “Muelle del Carpintero” terminada y reunirse en torno a su bendición. Por la noche, el grupo dejaría Chaitén por mar.",
+      "pregunta": "",
       "imagen": "assets/dias/DIA12FOTO1.webp",
       "imagenes": [
         {
@@ -1170,37 +1037,68 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-          "categoria": "LA OBRA Y SU ACONTECER",
-          "tituloNota": "La bendición de la obra",
-          "subtituloNota": "Recorrido final por el sendero.",
-          "detalle": "Durante la última subida hasta la obra, un sacerdote celebró la misa de bendición, el estudiante Cristóbal Guerra acompañó con la guitarra, cantando junto a la estudiante Bárbara. Antes de bajar al campamento, el grupo se quedó un momento para tomarse fotografías junto a la obra.",
+
+          "tituloNota": "El muelle a mitad del sendero",
+          "detalle": [
+            "A mitad de la subida, donde ya había escalones tallados en la tierra y una baranda rústica, una rampa de madera se internaba entre los coigües. Desde allí, las plataformas se sucedían a distintas alturas, unidas por tramos de escalera. En el punto más alto de la obra, una banca ofrecía un lugar para detenerse.",
+            "Desde la banca se entendía algo que había orientado la elección del lugar. En ese tramo de la pendiente, el bosque se abría hacia el cielo. Las dos miradas del poema de Carlos, hacia abajo y hacia arriba, encontraban allí un recorrido concreto: se podía volver la vista sobre el camino recién subido o levantarla hacia las copas. Frente a esa extensión, Arturo Chicano describe la vista desde el muelle como «un mar verde»."
+          ],
           "escena": 1
         },
         {
           "tipo": "editorial",
-          "categoria": "LOS ACONTECIMIENTOS",
-          "tituloNota": "El regreso por mar",
-          "subtituloNota": "El momento de la partida.",
-          "detalle": "Cerca de las seis de la tarde pasaron a recoger las mochilas grandes y los materiales de Restauro y Pañol. Mientras algunos se quedaron cuidando el equipaje, otros aprovecharon las últimas horas en Chaitén para recorrer el pueblo. A las nueve de la noche, el grupo volvió a reunirse en la naviera. Tras la carga del equipaje y el control de identidad, el ferry zarpó a las once de la noche.",
+
+          "tituloNota": "El picoteo en la madera",
+          "detalle": [
+            "Las figuras del carpintero negro acompañaban el ascenso. En el primer puente, una hembra y un macho ocupaban posiciones distintas. Más arriba, junto a la banca, el cambio de ángulo entre dos figuras del macho dejaba ver el movimiento del picoteo: en una postura el ave acercaba la cabeza al tronco y en la otra se retiraba.",
+            "Cada figura de las aves reunía tres capas de madera. En las dos exteriores se recortó el vacío del ave, mientras que la pieza central completaba parte del lomo y la cola. También la lluvia dejó una huella visible. Al correr sobre la pintura fresca, produjo vetas que recordaban las plumas y que el taller decidió conservar.",
+            "La obra finalizó con la instalación de la última tuerca y golilla, al adaptar la postura de los pájaros en los pilares."
+          ],
+          "escena": 1
+        },
+        {
+          "tipo": "editorial",
+
+          "tituloNota": "La bendición de la obra",
+          "detalle": [
+            "La invitación al sacerdote había surgido durante una procesión en Chaitén, cuando algunos estudiantes le contaron lo que estaban construyendo en el bosque. El lunes, con el grupo reunido junto al muelle, el sacerdote celebró la misa de bendición.",
+            "Los profesores dedicaron unas palabras al cierre de la travesía y los estudiantes de intercambio compartieron lo que había significado para ellos trabajar en la obra. Antes de bajar al campamento, el grupo se tomó fotografías junto a las plataformas. Algunos siguieron un poco más arriba, hasta el mirador del columpio, desde donde se veía la costa."
+          ],
           "escena": 2
         },
         {
           "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "El almuerzo de despedida",
-          "subtituloNota": "Una mesa al volver de la obra.",
-          "detalle": "Al bajar del sendero, la anfitriona del camping los esperaba con pollo asado, papas mayo, choripanes y ensaladas. También había preparado una alternativa vegetariana. Después de almorzar y reunir sus pertenencias, los estudiantes de Diseño y Arquitectura pasaron parte de la tarde descansando.",
+
+          "tituloNota": "Una mesa para la despedida",
+          "detalle": [
+            "Al volver del sendero, los dueños del camping los esperaban con comida. Hacia el final del almuerzo, el grupo de Ámbito reunió a estudiantes, profesores y ayudantes para revelar el amigo secreto. Durante la semana, cada cual había dejado pequeños regalos en los sobres de un mural. Frente a la mesa pudieron descubrir de quién venían.",
+            "La tarde dejó tiempo para saltar la cuerda y enseñarles el cachipún gigante a los compañeros de intercambio. Mientras tanto, otros preparaban el viaje de regreso y reunían las últimas pertenencias."
+          ],
           "escena": 3
         },
         {
           "tipo": "editorial",
-          "categoria": "LA VIDA COMPARTIDA",
-          "tituloNota": "Acto final",
-          "subtituloNota": "Descubrir quién dejaba los regalos.",
-          "detalle": "Durante la semana, cada participante había dejado pequeños regalos en el sobre de su amigo secreto. A la hora del almuerzo, el grupo de Ámbito reunió al grupo para revelar quién había estado detrás de cada regalo. En medio de la actividad empezó a llover, pero luego la lluvia paró.",
-          "escena": 4
+
+          "tituloNota": "Embarcar bajo la lluvia",
+          "detalle": [
+            "Cerca de las seis de la tarde, un vehículo recogió las mochilas grandes y los materiales de Restauro y Pañol para llevarlos al muelle.",
+            "A las nueve de la noche, el grupo volvió a reunirse en la naviera. La lluvia había parado al llegar la barcaza, pero volvió con fuerza justo al momento de subir. A las once de la noche, el ferry zarpó de Chaitén."
+          ],
+          "escena": 3
         }
       ]
+    },
+    {
+      "id": "vuelta",
+      "numero": "13",
+      "etiqueta": "VUELTA",
+      "titulo": "VUELTA",
+      "fecha": "",
+      "subtitulo": "",
+      "pregunta": "",
+      "imagenes": [],
+      "comentarios": [],
+      "sinContenido": true
     }
   ],
   "categorias": [
@@ -1501,7 +1399,7 @@ window.DATOS_TRAVESIA = {
   const $=q=>document.querySelector(q);
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const menu=$('#diario-menu-dias'),relato=$('#jornada-relato');
-  // Se reutilizan estos mismos controles dentro de la última fotografía de cada día.
+  // Los controles se mantienen al final de la jornada, fuera de las fotografías y los horizontes.
   const controles = document.querySelector('.jornada-controles');
   const diaAnterior = document.getElementById('dia-atras');
   const diaSiguiente = document.getElementById('dia-adelante');
@@ -1555,10 +1453,19 @@ window.DATOS_TRAVESIA = {
     programarFotos(true);
   }
 
+  // IDA | DÍA 01 ... DÍA 11 | VUELTA. Los datos originales no se renumeran.
+  const esIda=i=>i===0;
+  const esVuelta=i=>i===datos.dias.length-1;
+  function nombreEtapa(i){
+    return esIda(i)?'IDA':esVuelta(i)?'VUELTA':`DÍA ${String(i).padStart(2,'0')}`;
+  }
   datos.dias.forEach((dia,i)=>{
     const btn=document.createElement('button');
-    btn.type='button';btn.innerHTML=`<span>DÍA</span><strong>${esc(dia.numero)}</strong>`;
-    btn.setAttribute('aria-label',`Mostrar ${dia.etiqueta}`);
+    const etapaEspecial=esIda(i)||esVuelta(i);
+    btn.type='button';
+    if(etapaEspecial)btn.classList.add('dia-etapa-especial');
+    btn.innerHTML=`${etapaEspecial?'':'<span>DÍA</span>'}<strong>${esc(etapaEspecial?nombreEtapa(i):String(i).padStart(2,'0'))}</strong>`;
+    btn.setAttribute('aria-label',`Mostrar ${nombreEtapa(i)}`);
     btn.addEventListener('click',()=>mostrar(i,true));menu.append(btn);
   });
   diaAnterior.addEventListener('click',()=>mostrar(activo-1,true));
@@ -1569,6 +1476,7 @@ window.DATOS_TRAVESIA = {
     return{src:item?.src||item?.imagen||defaultSrc,alt:item?.alt||'Imagen provisional para documentar la jornada.',pie:item?.pie||'REGISTRO DE LA JORNADA'};
   }
   function imagenesDia(dia){
+    if(dia.sinContenido)return [];
     const originales=Array.isArray(dia.imagenes)&&dia.imagenes.length?dia.imagenes:[dia.imagen,dia.imagen,dia.imagen,dia.imagen];
     return originales.map(item=>escenaInfo(item,dia.imagen||'assets/dias/D1FOTO1.webp'));
   }
@@ -1582,6 +1490,21 @@ window.DATOS_TRAVESIA = {
     });
     return asignadas;
   }
+  /* No crear horizontes que contengan solo croquis. Sus dibujos se incorporan
+     al registro con apuntes más cercano para conservar todo el material. */
+  function reunirCroquisConApuntes(distribucion){
+    const destinos=distribucion.map((grupo,i)=>
+      grupo.some(({c})=>c.tipo!=='croquis')?i:-1).filter(i=>i>=0);
+    if(!destinos.length)return distribucion;
+    distribucion.forEach((grupo,i)=>{
+      if(!grupo.length||grupo.some(({c})=>c.tipo!=='croquis'))return;
+      const destino=destinos.reduce((mejor,candidato)=>
+        Math.abs(candidato-i)<Math.abs(mejor-i)?candidato:mejor,destinos[0]);
+      distribucion[destino].push(...grupo);
+      distribucion[i]=[];
+    });
+    return distribucion;
+  }
   function tarjeta({c,k},diaNumero,orden){
     // Los croquis quedan en su tira de dibujos, sin ningún control de expansión.
     if(c.tipo==='croquis' && c.imagenNota){
@@ -1592,7 +1515,7 @@ window.DATOS_TRAVESIA = {
     const relatoCompleto=detalles.length?`<div class="voz-relato-completo">${detalles.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`:'';
     if(c.tipo==='editorial'){
       const cita=c.cita?`<blockquote class="voz-editorial-cita">«${esc(c.cita)}»</blockquote>${c.autorCita?`<p class="voz-editorial-atribucion">${esc(c.autorCita)}</p>`:''}`:'';
-      return `<article class="voz-burbuja voz-editorial" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms"><p class="voz-categoria">${esc(c.categoria||'REGISTRO')}</p><h3 class="voz-editorial-titulo">${esc(c.tituloNota||'Registro de la jornada')}</h3>${c.subtituloNota?`<p class="voz-editorial-entradilla">${esc(c.subtituloNota)}</p>`:''}${c.textoVisible?`<p class="voz-editorial-texto">${esc(c.textoVisible)}</p>`:''}${cita}${relatoCompleto}</article>`;
+      return `<article class="voz-burbuja voz-editorial" data-revelar="1" style="--retardo:${Math.min(orden,3)*140}ms">${c.categoria?`<p class="voz-categoria">${esc(c.categoria)}</p>`:''}<h3 class="voz-editorial-titulo">${esc(c.tituloNota||'Registro de la jornada')}</h3>${c.subtituloNota?`<p class="voz-editorial-entradilla">${esc(c.subtituloNota)}</p>`:''}${c.textoVisible?`<p class="voz-editorial-texto">${esc(c.textoVisible)}</p>`:''}${cita}${relatoCompleto}</article>`;
     }
     const color=['','roja','crema','oscura'][k%4];
     const etiqueta=c.categoria||'REGISTRO PENDIENTE';
@@ -1602,25 +1525,26 @@ window.DATOS_TRAVESIA = {
   }
   /* Cada horizonte conserva los registros entre escenas, mientras su activador
      translúcido se superpone al borde inferior de la fotografía anterior. */
-  function crearHorizonte(diaNumero,indice,asignadas,totalFotos){
+  function crearHorizonte(diaNumero,indice,asignadas,totalFotos,etapaVisible){
     if(!asignadas.length)return '';
     const escritos=asignadas.filter(({c})=>c.tipo!=='croquis');
+    if(!escritos.length)return '';
     const dibujos=asignadas.filter(({c})=>c.tipo==='croquis'&&c.imagenNota);
     const id=`horizonte-${diaNumero}-${indice+1}`;
     const numero=String(indice+1).padStart(2,'0');
     const tituloContenido=escritos.length&&dibujos.length?'Apuntes y croquis':escritos.length?'Apuntes de campo':'Croquis de campo';
     const notasHTML=escritos.length?`<section class="horizonte-seccion horizonte-apuntes" aria-label="Apuntes de la jornada"><div class="horizonte-notas-grid integrado-fondo">${escritos.map((nota,i)=>tarjeta(nota,diaNumero,i)).join('')}</div></section>`:'';
-    const croquisHTML=dibujos.length?`<section class="horizonte-seccion horizonte-croquis"><div class="horizonte-seccion-titulo"><h4>Croquis</h4><span>${dibujos.length} ${dibujos.length===1?'dibujo':'dibujos'}</span></div><div class="horizonte-croquis-tira" tabindex="0" aria-label="Croquis del día ${esc(diaNumero)} después de la imagen ${indice+1}">${dibujos.map(({c})=>`<figure class="horizonte-croquis-ficha"><a href="${esc(c.imagenNota)}" target="_blank" rel="noopener noreferrer" title="Abrir croquis completo"><img loading="lazy" src="${esc(c.imagenNota)}" alt="${esc(c.altNota||'Croquis de la jornada')}"></a>${c.pieNota?`<figcaption>${esc(c.pieNota)}</figcaption>`:''}</figure>`).join('')}</div></section>`:'';
+    const croquisHTML=dibujos.length?`<section class="horizonte-seccion horizonte-croquis"><div class="horizonte-croquis-tira" tabindex="0" aria-label="Croquis de ${esc(etapaVisible)} después de la imagen ${indice+1}">${dibujos.map(({c})=>`<figure class="horizonte-croquis-ficha"><a href="${esc(c.imagenNota)}" target="_blank" rel="noopener noreferrer" title="Abrir croquis completo"><img loading="lazy" src="${esc(c.imagenNota)}" alt="${esc(c.altNota||'Croquis de la jornada')}"></a>${c.pieNota?`<figcaption>${esc(c.pieNota)}</figcaption>`:''}</figure>`).join('')}</div></section>`:'';
     return `<div class="horizonte-tramo" data-tramo="${indice+1}">
-      <button type="button" class="horizonte-activador" aria-controls="${id}" aria-expanded="false" aria-label="Abrir registros de la imagen ${indice+1} de la jornada ${diaNumero}">
-        <span class="horizonte-tramo-num">${esc(diaNumero)} / ${numero}</span>
+      <button type="button" class="horizonte-activador" aria-controls="${id}" aria-expanded="false" aria-label="Abrir registros de la imagen ${indice+1} de ${esc(etapaVisible)}">
+        <span class="horizonte-tramo-num">${esc(etapaVisible)} / ${numero}</span>
         <span class="horizonte-tramo-accion"><span class="horizonte-tramo-icono" aria-hidden="true">▤</span><span class="horizonte-tramo-texto">Abrir registros</span><span class="horizonte-tramo-cantidad">${asignadas.length}</span><span class="horizonte-tramo-signo" aria-hidden="true">+</span></span>
         <span class="horizonte-tramo-pista">${indice+1<totalFotos?'Entre fotografías':'Últimos registros'}</span>
       </button>
-      <section class="horizonte-registros" id="${id}" aria-label="${tituloContenido} del día ${diaNumero}, imagen ${numero}" aria-hidden="true" inert>
+      <section class="horizonte-registros" id="${id}" aria-label="${tituloContenido} de ${esc(etapaVisible)}, imagen ${numero}" aria-hidden="true" inert>
         <div class="horizonte-registros-interior">
           <div class="horizonte-registros-papel">
-            <div class="horizonte-registros-encabezado"><p>BITÁCORA / DÍA ${esc(diaNumero)} · REGISTRO ${numero} DE ${String(totalFotos).padStart(2,'0')}</p><h3>${tituloContenido}</h3></div>
+            <div class="horizonte-registros-encabezado"><p>BITÁCORA / ${esc(etapaVisible)} · REGISTRO ${numero} DE ${String(totalFotos).padStart(2,'0')}</p></div>
             <div class="horizonte-registros-cuerpo${escritos.length&&dibujos.length?' tiene-ambos':''}">${notasHTML}${croquisHTML}</div>
             <div class="horizonte-registros-final"><button class="horizonte-cerrar" type="button" data-horizonte="${id}">Cerrar registros <span aria-hidden="true">−</span></button></div>
           </div>
@@ -1657,6 +1581,52 @@ window.DATOS_TRAVESIA = {
     if(ev.target.classList?.contains('horizonte-registros') && ev.propertyName==='grid-template-rows')
       programarFotos(true);
   });
+  /* Acompaña la apertura con un desplazamiento medido y sincronizado.
+     Evita saltos abruptos y no interfiere si la persona decide desplazarse. */
+  let cuadroSeguimiento=0;
+  function detenerSeguimiento(){
+    if(cuadroSeguimiento)cancelAnimationFrame(cuadroSeguimiento);
+    cuadroSeguimiento=0;
+  }
+  for(const tipo of ['wheel','touchstart','pointerdown']){
+    window.addEventListener(tipo,ev=>{
+      // El click inicial en el botón no se interpreta como interrupción.
+      if(tipo==='pointerdown'&&ev.target.closest?.('.horizonte-activador'))return;
+      detenerSeguimiento();
+    },{passive:true});
+  }
+  window.addEventListener('keydown',ev=>{
+    if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(ev.key))detenerSeguimiento();
+  });
+  function seguirHorizonte(panel){
+    detenerSeguimiento();
+    const barraAltura=barraDias.getBoundingClientRect().height;
+    const headerAltura=document.querySelector('.cabecera')?.getBoundingClientRect().height||0;
+    const margen=headerAltura+barraAltura+24;
+    const inicio=window.scrollY;
+    // Fijar el destino evita correcciones bruscas mientras el horizonte cambia de altura.
+    const destino=Math.max(inicio,panel.getBoundingClientRect().top+inicio-margen);
+    // Evitar saltos enormes si el botón está en el borde de la pantalla.
+    const distancia=Math.min(destino-inicio,window.innerHeight*.88);
+    if(distancia<2)return;
+    if(reducido.matches){
+      window.scrollTo({top:inicio+distancia,behavior:'instant'});
+      return;
+    }
+    // Una única trayectoria sincronizada con la expansión: empieza y termina sin tirones.
+    const duracion=1220;
+    let tiempoInicial;
+    function avanzar(tiempo){
+      if(tiempoInicial===undefined)tiempoInicial=tiempo;
+      const t=Math.min(1,(tiempo-tiempoInicial)/duracion);
+      const suavizado=t*t*(3-2*t);
+      // 'instant' impide que el scroll-behavior global acumule animaciones entre fotogramas.
+      window.scrollTo({top:inicio+distancia*suavizado,behavior:'instant'});
+      if(t<1)cuadroSeguimiento=requestAnimationFrame(avanzar);
+      else cuadroSeguimiento=0;
+    }
+    cuadroSeguimiento=requestAnimationFrame(avanzar);
+  }
   relato.addEventListener('click',ev=>{
     const abrir=ev.target.closest('.horizonte-activador');
     if(abrir){
@@ -1664,11 +1634,10 @@ window.DATOS_TRAVESIA = {
       const panel=id?document.getElementById(id):null;
       if(!panel)return;
       const seAbre=abrir.getAttribute('aria-expanded')!=='true';
+      detenerSeguimiento();
       cerrarHorizontes(seAbre?id:undefined);
       establecerHorizonte(panel,seAbre);
-      // No desplazar la página automáticamente al abrir: el movimiento simultáneo
-      // del scroll y de la altura del horizonte provocaba tirones sobre la foto.
-      // La persona puede continuar desplazándose naturalmente para leer el contenido.
+      if(seAbre)seguirHorizonte(panel);
       programarFotos();
       return;
     }
@@ -1677,6 +1646,7 @@ window.DATOS_TRAVESIA = {
       const panel=document.getElementById(cerrar.dataset.horizonte);
       if(!panel)return;
       const tramo=panel.closest('.horizonte-tramo');
+      detenerSeguimiento();
       establecerHorizonte(panel,false);
       const boton=tramo?.querySelector('.horizonte-activador');
       if(boton)boton.focus({preventScroll:true});
@@ -1685,27 +1655,32 @@ window.DATOS_TRAVESIA = {
   });
   function mostrar(i,desplazar){
     if(i<0||i>=datos.dias.length)return;
+    detenerSeguimiento();
     const enfocarTitulo = controles.contains(document.activeElement);
     cerrarHorizontes();
     activo=i;const dia=datos.dias[i];
+    const etapaVisible=nombreEtapa(i);
     [...menu.children].forEach((btn,index)=>{
       btn.setAttribute('aria-pressed',String(i===index));
       if(index===i)btn.setAttribute('aria-current','step');else btn.removeAttribute('aria-current');
     });
-    $('#contador-dias').textContent=`${dia.numero} / ${String(datos.dias.length).padStart(2,'0')}`;
+    $('#contador-dias').textContent=`${String(i+1).padStart(2,'0')} / ${String(datos.dias.length).padStart(2,'0')}`;
     $('#jornada-titulo').textContent=dia.titulo||dia.etiqueta;
-    $('#jornada-resumen').textContent=dia.subtitulo||'Relato por completar.';
-    $('#fecha-dia').textContent=dia.fecha||'FECHA POR COMPLETAR';
+    const resumenJornada=$('#jornada-resumen'); resumenJornada.textContent=dia.subtitulo||''; resumenJornada.hidden=!dia.subtitulo;
+    const fechaElemento=$('#fecha-dia');
+    fechaElemento.textContent=dia.fecha||'';
+    fechaElemento.hidden=!dia.fecha;
     diaAnterior.disabled=i===0;diaSiguiente.disabled=i===datos.dias.length-1;
     const fotos=imagenesDia(dia);
     const notas=Array.isArray(dia.comentarios)?dia.comentarios:[];
-    const distribucion=repartirNotas(notas,fotos.length);
+    const distribucion=reunirCroquisConApuntes(repartirNotas(notas,fotos.length));
     relato.innerHTML=fotos.map((foto,j)=>{
-      return `<section class="escena-diario${distribucion[j].length?' con-registros':''}" aria-label="Imagen ${j+1} de la jornada ${esc(dia.numero)}">
-      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}"><div class="escena-rotulo"><span>CHAITÉN · DÍA ${esc(dia.numero)}</span><span>${esc(foto.pie)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div></div>
-    </section>${crearHorizonte(dia.numero,j,distribucion[j],fotos.length)}`;
+      const esUltimaFoto=j===fotos.length-1;
+      const bajadaFoto=esUltimaFoto?'':`<span>${esc(foto.pie)}</span>`;
+      return `<section class="escena-diario${distribucion[j].length?' con-registros':''}" aria-label="Imagen ${j+1} de ${esc(etapaVisible)}">
+      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}"><div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span>${bajadaFoto}</div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div></div>
+    </section>${crearHorizonte(dia.numero,j,distribucion[j],fotos.length,etapaVisible)}`;
     }).join('');
-    [...relato.querySelectorAll('.escena-diario')].at(-1)?.append(controles);
     if (enfocarTitulo) {
       const titulo = document.getElementById('jornada-titulo');
       titulo.tabIndex = -1;

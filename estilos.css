@@ -45,8 +45,8 @@ figure{margin:0}
 .obra h2 em{color:#dd9279}
 .personas{background:var(--crema)}
 /* Pie común: identidad de la travesía y perfiles de los talleres. */
-.pie{background:var(--crema);border-top:1px solid #cec5b5;padding-block:40px 28px}
-.pie-inferior{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:center;gap:32px;border-top:1px solid #d2c8b9;padding-top:20px;color:var(--tinta-suave)}
+.pie{background:var(--crema);border-top:0;padding-block:32px 28px}
+.pie-inferior{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:center;gap:32px;border-top:0;padding-top:0;color:var(--tinta-suave)}
 .pie-informacion{display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-align:left;min-width:0}
 .pie-logo{width:150px;height:auto;justify-self:end}
 .pie-identidad{font-size:.72rem;font-weight:600;letter-spacing:.07em;line-height:1.65}
@@ -237,7 +237,7 @@ body{animation:none!important;transition:none!important}
 .diario-navegacion{position:sticky;top:var(--header);z-index:90;background:#fcfbf7f2;backdrop-filter:blur(18px);border-block:1px solid #cfc5b7;box-shadow:0 7px 20px #29221912}
 .diario-navegacion-interior{padding-block:9px 11px}
 .diario-navegacion-titulo{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:8px;font-size:.61rem;letter-spacing:.13em;font-weight:700;color:var(--carmin)}
-.diario-menu-dias{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.diario-menu-dias{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}
 .diario-menu-dias button{border:1px solid #d6cec2;min-width:0;height:65px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:9px 11px;background:#f7f4ed;cursor:pointer;transition:background .2s,color .2s,border-color .2s;color:var(--tinta)}
 .diario-menu-dias button:hover{border-color:var(--carmin)}
 .diario-menu-dias button span{font-size:.53rem;font-weight:700;letter-spacing:.12em;color:#81756a}
@@ -1134,23 +1134,7 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   .pagina-antes .controles-libro .boton-enlace { font-size: .8rem; padding: .65rem .7rem; }
 }
 
-/* ===== DIARIO: CAMBIO DE DÍA SOBRE LA ÚLTIMA FOTOGRAFÍA ===== */
-.escena-diario > .jornada-controles {
-  position: absolute;
-  bottom: 4.5rem;
-  left: max(30px, calc((100% - 1260px) / 2));
-  right: max(30px, calc((100% - 1260px) / 2));
-  z-index: 5;
-  justify-content: space-between;
-  pointer-events: none;
-}
-.escena-diario > .jornada-controles button {
-  pointer-events: auto;
-  background: rgba(252, 251, 247, .94);
-}
-.escena-diario > .jornada-controles button:disabled {
-  opacity: .65;
-}
+/* La navegación entre días va después de las fotografías y los horizontes. */
 @media (max-width: 880px) {
   .mapa-travesia-composicion {
     gap: 2.25rem;
@@ -1169,16 +1153,6 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   }
   .pagina-antes .libro-hoja .libro-pagina[hidden] {
     display: none;
-  }
-  .escena-diario > .jornada-controles {
-    left: 16px;
-    right: 16px;
-    bottom: 4rem;
-    gap: 10px;
-  }
-  .escena-diario > .jornada-controles button {
-    font-size: .75rem;
-    padding: 12px 13px;
   }
 }
 
@@ -1244,7 +1218,7 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   display:grid;grid-template-columns:minmax(95px,1fr) auto minmax(95px,1fr);
   align-items:center;gap:14px;width:100%;min-height:76px;
   padding:14px clamp(22px,5.7vw,110px);
-  border:0;border-top:1px solid rgba(255,255,255,.36);
+  border:0;
   color:#29241e;cursor:pointer;
   background:rgba(247,243,236,.60);
   -webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
@@ -1269,7 +1243,7 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   width:100%;margin:0;padding:0;
   opacity:0;visibility:hidden;pointer-events:none;
   background:#eee7db;color:#29241e;
-  background-image:repeating-linear-gradient(0deg,transparent 0,transparent 39px,rgba(134,103,70,.03) 40px);
+  background-image:none;
   /* Transición uniforme: cambia realmente la altura sin animar el scroll de la página. */
   transition:grid-template-rows .92s cubic-bezier(.42,0,.24,1),opacity .32s ease,visibility 0s linear .92s;
 }
@@ -1290,13 +1264,12 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   opacity:1;
   transition:transform .8s cubic-bezier(.42,0,.24,1),opacity .5s ease .18s;
 }
-.horizonte-registros-encabezado{display:flex;align-items:end;justify-content:space-between;gap:25px;padding-bottom:24px;margin-bottom:30px;border-bottom:1px solid #c8b9a5}
-.horizonte-registros-encabezado p{margin:0;order:2;font:700 .64rem/1.6 var(--sans);letter-spacing:.12em;color:#a8321b;text-align:right}
-.horizonte-registros-encabezado h3{margin:0;font:600 clamp(1.7rem,2.5vw,2.75rem)/1.12 var(--sans);letter-spacing:-.03em}
+.horizonte-registros-encabezado{display:flex;align-items:center;justify-content:flex-end;margin-bottom:24px}
+.horizonte-registros-encabezado p{margin:0;font:700 .64rem/1.6 var(--sans);letter-spacing:.12em;color:#a8321b;text-align:right}
 .horizonte-registros-cuerpo{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:start}
 .horizonte-registros-cuerpo.tiene-ambos{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,3vw,52px)}
 .horizonte-seccion{min-width:0}
-.horizonte-seccion-titulo{display:flex;align-items:baseline;justify-content:space-between;gap:15px;border-bottom:1px solid #cbbcaa;padding-bottom:12px;margin-bottom:16px}
+.horizonte-seccion-titulo{display:flex;align-items:baseline;justify-content:space-between;gap:15px;margin-bottom:16px}
 .horizonte-seccion-titulo h4{margin:0;font:600 1.1rem/1.2 var(--sans)}
 .horizonte-seccion-titulo span{font:.7rem/1.4 var(--sans);color:#756b60}
 /* Los apuntes viven sobre el papel del horizonte, sin tarjetas superpuestas. */
@@ -1323,7 +1296,6 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   transition:none; will-change:auto;
 }
 .horizonte-notas-grid.integrado-fondo .voz-burbuja + .voz-burbuja{
-  border-top:1px solid #c8b9a5;
   padding-top:clamp(24px,3vw,38px);
 }
 .horizonte-notas-grid.integrado-fondo .voz-burbuja::after{display:none}
@@ -1341,7 +1313,7 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   max-width:900px; font-size:clamp(1rem,1.2vw,1.15rem); line-height:1.65;
 }
 .horizonte-notas-grid.integrado-fondo .voz-autor{
-  border-top:1px solid #c8b9a5; padding-top:14px; margin-top:18px;
+  padding-top:14px; margin-top:18px;
 }
 .horizonte-notas-grid.integrado-fondo .voz-editorial-cita{color:#8f321f}
 .horizonte-notas-grid.integrado-fondo .voz-desplegar{
@@ -1359,7 +1331,7 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
 .horizonte-croquis-ficha img{max-width:100%;max-height:245px;width:auto;height:auto;object-fit:contain;display:block}
 .horizonte-croquis-ficha figcaption{margin-top:10px;font:.72rem/1.55 var(--sans);color:#665c50}
 .horizonte-croquis-ficha a:focus-visible{outline:2px solid var(--carmin);outline-offset:3px}
-.horizonte-registros-final{margin-top:30px;padding-top:18px;border-top:1px solid #c8b9a5;display:flex;justify-content:flex-end}
+.horizonte-registros-final{margin-top:30px;display:flex;justify-content:flex-end}
 .horizonte-cerrar{display:flex;align-items:center;gap:16px;border:1px solid #b5a693;padding:10px 16px;background:#faf8f3;color:#4b3a32;font:600 .78rem/1.3 var(--sans);cursor:pointer}
 .horizonte-cerrar:hover,.horizonte-cerrar:focus-visible{border-color:var(--carmin);color:var(--carmin)}
 .horizonte-cerrar span{font-size:1.2rem}
@@ -1375,8 +1347,8 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   .horizonte-tramo-pista{display:none}
   .horizonte-tramo-icono{font-size:1rem}
   .horizonte-registros-papel{padding:27px 18px 35px}
-  .horizonte-registros-encabezado{display:block;padding-bottom:18px;margin-bottom:24px}
-  .horizonte-registros-encabezado p{font-size:.6rem;text-align:left;margin-bottom:9px}
+  .horizonte-registros-encabezado{display:flex;justify-content:flex-end;margin-bottom:18px}
+  .horizonte-registros-encabezado p{font-size:.6rem;text-align:right;margin-bottom:0}
   .horizonte-registros-encabezado h3{font-size:1.8rem}
   .horizonte-notas-grid.integrado-fondo{gap:27px}
   .horizonte-croquis-tira{grid-auto-columns:minmax(225px,78vw);gap:12px}
@@ -1399,3 +1371,83 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
 .horizonte-notas-grid.integrado-fondo .voz-imagen-detalle{margin:18px 0 0}
 .horizonte-notas-grid.integrado-fondo .voz-imagen-detalle img{max-width:100%;height:auto;display:block}
 .horizonte-notas-grid.integrado-fondo .voz-imagen-detalle figcaption{margin-top:8px;font:.75rem/1.5 var(--sans);color:#675e54}
+
+/* Footer sin línea divisoria en escritorio y móvil */
+.pie .pie-inferior{border-top:0;padding-top:0}
+
+
+/* ===== CIERRE DE CADA JORNADA =====
+   Los botones quedan debajo del último horizonte, con aire y sin tapar la foto. */
+.pagina-diario .diario-lectura > .jornada-controles{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(12px,3vw,32px);
+  margin-top:clamp(38px,5.5vw,78px);
+  margin-bottom:clamp(52px,7vw,100px);
+  padding:0;
+  z-index:1;
+}
+.pagina-diario .diario-lectura > .jornada-controles button{
+  min-width:clamp(136px,16vw,186px);
+  padding:15px 21px;
+  background:#f7f4ef;
+  color:#4a4039;
+  border:1px solid #cec5b7;
+  transition:border-color .2s ease,background-color .2s ease,color .2s ease;
+}
+.pagina-diario .diario-lectura > .jornada-controles button:hover:not(:disabled){
+  background:#ece7da;
+}
+.pagina-diario .diario-lectura > .jornada-controles button:focus-visible{
+  outline:2px solid var(--carmin);
+  outline-offset:3px;
+}
+@media(max-width:680px){
+  .pagina-diario .diario-lectura > .jornada-controles{
+    flex-wrap:nowrap;
+    gap:10px;
+    margin-top:36px;
+    margin-bottom:64px;
+  }
+  .pagina-diario .diario-lectura > .jornada-controles button{
+    flex:1 1 0;
+    min-width:0;
+    padding:13px 10px;
+    font-size:.76rem;
+  }
+}
+
+/* Navegación: IDA, once días numerados y VUELTA */
+.diario-menu-dias button.dia-etapa-especial strong{font-size:clamp(.81rem,1.25vw,1.15rem);font-weight:700;letter-spacing:.025em;white-space:nowrap}
+@media(max-width:680px){.diario-menu-dias button.dia-etapa-especial{min-width:78px;flex-basis:78px}.diario-menu-dias button.dia-etapa-especial strong{font-size:.9rem}}
+
+/* IDA y VUELTA sin etiqueta superior */
+.diario-menu-dias button.dia-etapa-especial{justify-content:center;align-items:center}
+
+/* IDA y VUELTA: tratamiento secundario, gris suave, sin acento rojo.
+   El seleccionado mantiene una diferencia sutil para indicar la navegación. */
+.diario-menu-dias button.dia-etapa-especial{
+  background:#efeeeb;
+  border-color:#dedad4;
+  color:#7a7772;
+}
+.diario-menu-dias button.dia-etapa-especial strong{
+  color:inherit;
+  font-weight:600;
+}
+.diario-menu-dias button.dia-etapa-especial:hover{
+  background:#e7e5e0;
+  border-color:#ccc7c0;
+  color:#5d5a56;
+}
+.diario-menu-dias button.dia-etapa-especial[aria-pressed="true"]{
+  background:#dcd9d3;
+  border-color:#c8c3bc;
+  color:#4c4945;
+}
+.diario-menu-dias button.dia-etapa-especial:focus-visible{
+  outline:2px solid #827b72;
+  outline-offset:2px;
+}
