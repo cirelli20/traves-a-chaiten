@@ -1501,3 +1501,8 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
 @media (max-width:680px){
   .mapa-boton-icono-suelto{left:-18px;width:15px !important}
 }
+
+
+/* VUELTA: una sola foto sin rótulos y cierre escrito en párrafos. */
+.pagina-diario .jornada-cabecera-lado #jornada-resumen p + p{margin-top:1rem}
+.pagina-diario .escena-vuelta .escena-fondo::after{display:none}

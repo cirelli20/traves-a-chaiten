@@ -273,9 +273,9 @@ window.DATOS_TRAVESIA = {
       "id": "dia-04",
       "numero": "04",
       "etiqueta": "Día 04",
-      "titulo": "Abrirse paso en la extensión",
+      "titulo": "Del observar al hacer",
       "fecha": "15 de noviembre de 2026",
-      "subtitulo": "La cuarta jornada transcurrió entre los recorridos libres por Chaitén y las primeras aproximaciones al lugar de la obra. Mientras algunos estudiantes se dedicaron a recorrer los alrededores, otros continuaron preparando el terreno. La observación y el trabajo fueron dos maneras de comenzar a reconocer el territorio que acogía la travesía.",
+      "subtitulo": "La tercera jornada estuvo marcada por el encuentro entre la observación y las primeras faenas colectivas. Mientras se esperaba la llegada de los materiales, los estudiantes comenzaron a construir mobiliario para la vida compartida y a desarrollar propuestas de señalética para el sendero. Entre el despeje del terreno, las pendientes del bosque y la invitación poética a levantar la mirada, la obra comenzó a descubrir sus posibilidades desde las propias condiciones del lugar.",
       "pregunta": "",
       "imagen": "assets/dias/D4FOTO1.webp",
       "imagenes": [
@@ -1092,13 +1092,19 @@ window.DATOS_TRAVESIA = {
       "id": "vuelta",
       "numero": "13",
       "etiqueta": "VUELTA",
-      "titulo": "VUELTA",
+      "titulo": "Volver con aquello que nos atravesó",
       "fecha": "",
-      "subtitulo": "",
+      "subtitulo": "El regreso marca el término del viaje, pero no de la experiencia que la travesía deja en quienes la habitaron. Atrás queda Chaitén, su bosque y el Muelle del Carpintero, una obra nacida del encuentro entre Arquitectura, Diseño y territorio.\n\nCada jornada, desde los primeros recorridos hasta la construcción y bendición de la obra, permitió descubrir nuevas maneras de observar, construir y vivir colectivamente. Lo aprendido permanece en los croquis, las bitácoras, los recuerdos y las relaciones que surgieron durante el viaje.\n\nSe vuelve al lugar de origen con una mirada distinta, comprendiendo que la travesía no consiste únicamente en llegar a un territorio y dejar una obra en él, sino también en permitir que ese territorio deje una huella en quienes lo recorren.",
       "pregunta": "",
-      "imagenes": [],
-      "comentarios": [],
-      "sinContenido": true
+      "imagen": "assets/portadas/PORTADA10.webp",
+      "imagenes": [
+        {
+          "src": "assets/portadas/PORTADA10.webp",
+          "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
+          "pie": ""
+        }
+      ],
+      "comentarios": []
     }
   ],
   "categorias": [
@@ -1666,7 +1672,14 @@ window.DATOS_TRAVESIA = {
     });
     $('#contador-dias').textContent=`${String(i+1).padStart(2,'0')} / ${String(datos.dias.length).padStart(2,'0')}`;
     $('#jornada-titulo').textContent=dia.titulo||dia.etiqueta;
-    const resumenJornada=$('#jornada-resumen'); resumenJornada.textContent=dia.subtitulo||''; resumenJornada.hidden=!dia.subtitulo;
+    const resumenJornada=$('#jornada-resumen');
+    resumenJornada.replaceChildren();
+    (dia.subtitulo||'').split(/\n\s*\n/).filter(Boolean).forEach(texto=>{
+      const parrafo=document.createElement('p');
+      parrafo.textContent=texto;
+      resumenJornada.append(parrafo);
+    });
+    resumenJornada.hidden=!dia.subtitulo;
     const fechaElemento=$('#fecha-dia');
     fechaElemento.textContent=dia.fecha||'';
     fechaElemento.hidden=!dia.fecha;
@@ -1677,9 +1690,9 @@ window.DATOS_TRAVESIA = {
     relato.innerHTML=fotos.map((foto,j)=>{
       const esUltimaFoto=j===fotos.length-1;
       const bajadaFoto=esUltimaFoto?'':`<span>${esc(foto.pie)}</span>`;
-      return `<section class="escena-diario${distribucion[j].length?' con-registros':''}" aria-label="Imagen ${j+1} de ${esc(etapaVisible)}">
-      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}"><div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span>${bajadaFoto}</div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div></div>
-    </section>${crearHorizonte(dia.numero,j,distribucion[j],fotos.length,etapaVisible)}`;
+      return `<section class="escena-diario${dia.id==='vuelta'?' escena-vuelta':''}${distribucion[j].length?' con-registros':''}" aria-label="Imagen ${j+1} de ${esc(etapaVisible)}">
+      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}">${dia.id==='vuelta'?'':`<div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span>${bajadaFoto}</div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>`}</div>
+    </section>${dia.id==='vuelta'?'':crearHorizonte(dia.numero,j,distribucion[j],fotos.length,etapaVisible)}`;
     }).join('');
     if (enfocarTitulo) {
       const titulo = document.getElementById('jornada-titulo');
