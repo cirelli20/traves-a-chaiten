@@ -1325,10 +1325,10 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
 .horizonte-notas-grid.integrado-fondo .voz-editorial-texto,
 .horizonte-notas-grid.integrado-fondo .voz-detalle p{overflow-wrap:anywhere}
 .horizonte-notas-grid.integrado-fondo .voz-detalle img{width:100%;height:auto;object-fit:contain;max-height:none}
-.horizonte-croquis-tira{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,min(63vw,365px));gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:0 0 14px;scrollbar-width:thin}
-.horizonte-croquis-ficha{min-width:0;margin:0;padding:12px;background:#fafcf8;border:1px solid #cad9ca;scroll-snap-align:start}
-.horizonte-croquis-ficha a{display:flex;align-items:center;justify-content:center;aspect-ratio:5/3;min-height:175px;background:#fff}
-.horizonte-croquis-ficha img{max-width:100%;max-height:245px;width:auto;height:auto;object-fit:contain;display:block}
+.horizonte-croquis-tira{display:grid;grid-template-columns:minmax(0,365px);gap:14px;min-width:0;width:100%;padding:0 0 14px}
+.horizonte-croquis-ficha{min-width:0;margin:0;padding:12px;background:#fafcf8;border:1px solid #cad9ca;width:100%;max-width:100%}
+.horizonte-croquis-ficha a{display:block;position:relative;width:100%;min-width:0;min-height:0;aspect-ratio:5/3;overflow:hidden;background:#fff}
+.horizonte-croquis-ficha img{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain;display:block}
 .horizonte-croquis-ficha figcaption{margin-top:10px;font:.72rem/1.55 var(--sans);color:#5a6d61}
 .horizonte-croquis-ficha a:focus-visible{outline:2px solid var(--carmin);outline-offset:3px}
 .horizonte-registros-final{margin-top:30px;display:flex;justify-content:flex-end}
@@ -1337,7 +1337,6 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
 .horizonte-cerrar span{font-size:1.2rem}
 @media(max-width:980px){
   .horizonte-registros-cuerpo.tiene-ambos{grid-template-columns:minmax(0,1fr)}
-  .horizonte-croquis-tira{grid-auto-columns:minmax(245px,45vw)}
 }
 @media(max-width:700px){
   .horizonte-activador{min-height:68px;grid-template-columns:1fr auto;gap:8px;padding:12px 18px}
@@ -1351,7 +1350,7 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   .horizonte-registros-encabezado p{font-size:.6rem;text-align:right;margin-bottom:0}
   .horizonte-registros-encabezado h3{font-size:1.8rem}
   .horizonte-notas-grid.integrado-fondo{gap:27px}
-  .horizonte-croquis-tira{grid-auto-columns:minmax(225px,78vw);gap:12px}
+  .horizonte-croquis-tira{gap:12px}
 }
 @media(prefers-reduced-motion:reduce){.horizonte-registros,.horizonte-registros-papel,.horizonte-activador{transition:none!important}}
 

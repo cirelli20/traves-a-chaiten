@@ -34,7 +34,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "El recorrido",
           "detalle": [
             "Desde Viña del Mar, el grupo pasó por Casablanca y San Antonio antes de acercarse al lago Rapel, a la altura de Las Cabras. El recorrido siguió por San Fernando hasta Talca, donde hicieron la primera parada. Desde allí continuaron hacia Puerto Montt. Cerca de las diez de la noche se embarcaron para recorrer por mar el tramo que los separaba de Chaitén."
@@ -43,7 +42,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Las bitácoras",
           "detalle": [
             "Para confeccionar las bitácoras, el grupo de ámbito preparó portadas con un diseño del volcán de Chaitén realizado mediante corte láser. Durante el acto, las dispusieron en fila sobre el suelo y se reunieron a su alrededor. Cada participante pintó la suya con pinturas en spray de tonos azules y verdes."
@@ -52,7 +50,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Un nombre a quien buscar",
           "detalle": [
             "Entre las bitácoras había sobres mezclados, cada una con una tarjeta que llevaba el nombre de uno de los participantes de la Travesía. Cada uno escogió un sobre, leyó el nombre y buscó a esa persona entre sus compañeros para entregarle la tarjeta. El acto incluyó la lectura de un fragmento de Amereida. Finalmente, cada cual se llevó su bitácora junto con el soporte que el taller había preparado."
@@ -61,30 +58,16 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D1CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 01.",
-          "pieNota": "Croquis · Día 01",
-          "escena": 3
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D1CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 01.",
-          "pieNota": "Croquis · Día 01",
+          "imagenNota": "assets/dias/D1CROQUIS1.png",
+          "altNota": "Croquis 1 · IDA",
+          "pieNota": "Croquis · IDA",
           "escena": 1
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D1CROQUIS3.webp",
-          "altNota": "Croquis 3 del día 01.",
-          "pieNota": "Croquis · Día 01",
-          "escena": 2
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D1CROQUIS4.webp",
-          "altNota": "Croquis 4 del día 01.",
-          "pieNota": "Croquis · Día 01",
+          "imagenNota": "assets/dias/D1CROQUIS2.png",
+          "altNota": "Croquis 2 · IDA",
+          "pieNota": "Croquis · IDA",
           "escena": 4
         }
       ]
@@ -128,7 +111,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "El traslado y la llegada",
           "detalle": [
             "Tras una parada en Ayacara cerca de las 6 de la mañana, el grupo continuó hasta Chaitén, donde llegó a las 10 am. Lo primero al llegar fue armar las carpas para instalar el campamento y almorzar, dando inicio a la vida compartida en el lugar."
@@ -137,7 +119,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "De lo imaginado a lo encontrado",
           "detalle": [
             "Durante la tarde se realizó una salida libre de observación por Chaitén. Sin un itinerario establecido, los participantes pudieron recorrer, detenerse y reconocer el territorio desde sus propias miradas.",
@@ -147,7 +128,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Una abertura entre los árboles",
           "detalle": [
             "Durante el recorrido se reconoció un espacio intermedio entre el campamento y el mirador ubicado en la parte alta del cerro. Allí, la disposición de los árboles y una abertura del bosque conducían la mirada hacia el cielo, encontrando una correspondencia con las palabras de Carlos Covarrubias.",
@@ -159,7 +139,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Las condiciones de la extensión",
           "detalle": [
             "La intención inicial de intervenir en la parte más alta del sendero debió reconsiderarse ante las condiciones del territorio. La distancia, la inclinación del terreno y el esfuerzo que implicaría trasladar diariamente las herramientas y las maderas hicieron necesario replantear el lugar de construcción.",
@@ -169,7 +148,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Abrir lugar entre varios",
           "detalle": [
             "Durante la tarde, un grupo de estudiantes ascendió por el sendero para realizar las primeras labores de despeje. La presencia de troncos caídos, arbustos y vegetación dificultaba los desplazamientos y la disposición de las futuras estructuras.",
@@ -179,16 +157,23 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D2CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 02.",
-          "pieNota": "Croquis · Día 02",
-          "escena": 2
+          "imagenNota": "assets/dias/D2CROQUIS1.png",
+          "altNota": "Croquis 1 · Día 01",
+          "pieNota": "Croquis · Día 01",
+          "escena": 1
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D2CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 02.",
-          "pieNota": "Croquis · Día 02",
+          "imagenNota": "assets/dias/D2CROQUIS2.png",
+          "altNota": "Croquis 2 · Día 01",
+          "pieNota": "Croquis · Día 01",
+          "escena": 3
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D2CROQUIS3.png",
+          "altNota": "Croquis 3 · Día 01",
+          "pieNota": "Croquis · Día 01",
           "escena": 5
         }
       ]
@@ -227,7 +212,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Observar y mirar hacia arriba",
           "detalle": [
             "Tras el almuerzo, los participantes salieron a recorrer libremente el entorno, vinculando la observación con las palabras de Carlos acerca de levantar la mirada hacia lo alto y reconocer el cielo de la travesía como abertura.",
@@ -237,7 +221,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Primeros pasos en la obra y el taller",
           "detalle": [
             "Ante la espera de los materiales solicitados a la ferretería, las primeras faenas se destinaron a la construcción de mesas y bancas para los almuerzos compartidos. Paralelamente, desde Diseño comenzaron a plantearse las primeras propuestas de señalética que acompañarían el sendero.",
@@ -248,24 +231,17 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D3CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 03.",
-          "pieNota": "Croquis · Día 03",
+          "imagenNota": "assets/dias/D3CROQUIS1.png",
+          "altNota": "Croquis 1 · Día 02",
+          "pieNota": "Croquis · Día 02",
           "escena": 2
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D3CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 03.",
-          "pieNota": "Croquis · Día 03",
-          "escena": 4
-        },
-        {
-          "tipo": "croquis",
           "imagenNota": "assets/dias/D3CROQUIS3.webp",
-          "altNota": "Croquis 3 del día 03.",
-          "pieNota": "Croquis · Día 03",
-          "escena": 1
+          "altNota": "Croquis 3 · Día 02",
+          "pieNota": "Croquis · Día 02",
+          "escena": 3
         }
       ]
     },
@@ -318,7 +294,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Un tiempo para detenerse",
           "detalle": [
             "Antes de que las jornadas se concentraran en la construcción de la obra, el domingo abrió un tiempo para recorrer libremente Chaitén. Sin una faena constructiva determinada, los estudiantes pudieron detenerse en distintos aspectos del entorno y comenzar a construir una mirada propia sobre el lugar que habitarían durante los días siguientes."
@@ -327,7 +302,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Abrirse paso entre los árboles",
           "detalle": [
             "Al regresar al campamento, un grupo reducido de estudiantes se dirigió hacia el sendero para continuar el despeje iniciado durante la jornada anterior. Entre troncos caídos, arbustos y desniveles, la preparación del terreno exigió reconocer las particularidades del bosque y las dificultades que presentaba para el desplazamiento.",
@@ -337,7 +311,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Del dibujo a la extensión",
           "detalle": [
             "Mientras avanzaba el despeje del terreno, los profesores comenzaron el trazado de la obra. Aquello que hasta entonces había formado parte de dibujos y conversaciones comenzó a situarse entre los árboles, encontrándose con las dimensiones y condiciones reales del bosque.",
@@ -348,9 +321,23 @@ window.DATOS_TRAVESIA = {
         {
           "tipo": "croquis",
           "imagenNota": "assets/dias/D4CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 04.",
-          "pieNota": "Croquis · Día 04",
-          "escena": 2
+          "altNota": "Croquis 1 · Día 03",
+          "pieNota": "Croquis · Día 03",
+          "escena": 1
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D4CROQUIS2.jpeg",
+          "altNota": "Croquis 2 · Día 03",
+          "pieNota": "Croquis · Día 03",
+          "escena": 4
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D4CROQUIS3.webp",
+          "altNota": "Croquis 3 · Día 03",
+          "pieNota": "Croquis · Día 03",
+          "escena": 7
         }
       ]
     },
@@ -393,7 +380,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Comenzar con lo que se tiene",
           "detalle": [
             "Mientras se esperaba la madera definitiva, estudiantes de Diseño comenzaron a trabajar con retazos de madera que encontraron disponibles en el lugar. Entre dibujos, medidas y primeros cortes, se analiza la figura del pájaro carpintero, buscando recuperar sus proporciones a escala real y trabajando desde el vacío y el lleno. Se proponen las primeras maquetas de lo que sería parte de los pilares finales."
@@ -402,7 +388,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Una pieza entre muchas manos",
           "detalle": [
             "Mientras continuaba el trazado y la preparación del terreno, un grupo de estudiantes se dedicó al corte y ensamblaje de los listones que conformarían una de las grandes vigas de la estructura en la obra.",
@@ -412,7 +397,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Sostener entre muchos",
           "detalle": [
             "El peso y las dimensiones de la viga hicieron necesario reunir a estudiantes de Arquitectura y Diseño para trasladarla cerro arriba. El ascenso por el sendero estuvo acompañado de pausas, tropiezos y cambios en la manera de sostener la pieza, ajustando los movimientos a las pendientes y estrecheces del camino.",
@@ -423,7 +407,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Lo que el lugar enseña",
           "detalle": [
             "La dificultad del traslado llevó a reconsiderar la manera de preparar las siguientes vigas. A diferencia de la primera, estas comenzaron a trabajarse por separado, de modo que sus piezas pudieran ser trasladadas por menos personas.",
@@ -434,22 +417,22 @@ window.DATOS_TRAVESIA = {
         {
           "tipo": "croquis",
           "imagenNota": "assets/dias/D5CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 05.",
-          "pieNota": "Croquis · Día 05",
+          "altNota": "Croquis 1 · Día 04",
+          "pieNota": "Croquis · Día 04",
           "escena": 1
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D5CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 05.",
-          "pieNota": "Croquis · Día 05",
-          "escena": 3
+          "imagenNota": "assets/dias/D5CROQUIS2.png",
+          "altNota": "Croquis 2 · Día 04",
+          "pieNota": "Croquis · Día 04",
+          "escena": 4
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D5CROQUIS3.webp",
-          "altNota": "Croquis 3 del día 05.",
-          "pieNota": "Croquis · Día 05",
+          "imagenNota": "assets/dias/D5CROQUIS3.jpeg",
+          "altNota": "Croquis 3 · Día 04",
+          "pieNota": "Croquis · Día 04",
           "escena": 5
         }
       ]
@@ -483,7 +466,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "La obra comienza a levantarse",
           "detalle": [
             "Tras un trazado iniciado el domingo y las primeras faenas del lunes, el martes la madera ya estaba en el lugar y el trabajo se volcó cerro arriba. Entre los árboles continuó el montaje de las primeras vigas, que darían forma a un camino de dos pasarelas. La obra empezaba a dejar de ser un trazo para volverse recorrido."
@@ -492,7 +474,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Un lugar para mirar hacia arriba",
           "detalle": [
             "El sitio había sido elegido a media altura del sendero, donde la pendiente invitaba a detenerse y el bosque se despejaba hacia el cielo. Allí resonaban las dos miradas del poema de Carlos, hacia arriba y hacia abajo. Era, además, el lugar del carpintero negro, que daba nombre al sendero."
@@ -501,7 +482,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Dibujar para comprender",
           "detalle": [
             "En Diseño, la jornada fue de pruebas. Las primeras maquetas, hechas con madera encontrada, habían abierto la pregunta por la medida del ave sorprendentemente grande. Se dibujó al carpintero macho en distintas posturas, se geometrizó su figura y se llevó a escala real, como base para las demás matrices. La hembra surgió de ese mismo cuerpo, adelgazado para distinguirla.",
@@ -511,7 +491,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Un hacer repartido",
           "detalle": [
             "Para avanzar, la faena se dividió en tres grupos: abstracción formal, maqueta y pintura. En el despiece y el maquetado, la madera fue el material con que se pusieron a prueba escalas y gestos, antes de construir las piezas definitivas."
@@ -520,16 +499,23 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D6CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 06.",
-          "pieNota": "Croquis · Día 06",
-          "escena": 2
+          "imagenNota": "assets/dias/D6CROQUIS1.png",
+          "altNota": "Croquis 1 · Día 05",
+          "pieNota": "Croquis · Día 05",
+          "escena": 1
         },
         {
           "tipo": "croquis",
           "imagenNota": "assets/dias/D6CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 06.",
-          "pieNota": "Croquis · Día 06",
+          "altNota": "Croquis 2 · Día 05",
+          "pieNota": "Croquis · Día 05",
+          "escena": 2
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D6CROQUIS3.png",
+          "altNota": "Croquis 3 · Día 05",
+          "pieNota": "Croquis · Día 05",
           "escena": 3
         }
       ]
@@ -573,7 +559,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Del corte al sendero",
           "detalle": [
             "En la parte baja del campamento, junto al comedor, el grupo de corte preparaba los listones con la sierra circular. Cada pieza debía recorrer el sendero hasta el lugar de la obra, a media altura del cerro.",
@@ -584,7 +569,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Del dibujo a la tabla",
           "detalle": [
             "En Diseño, las tablas ya estaban cortadas a la medida y listas para recibir las plantillas del carpintero negro. Los estudiantes traspasaron a la madera los contornos que habían geometrizado a escala real. Esas líneas guiaban el corte tanto de la silueta del ave como del vacío que permitía reconocerla entre los listones.",
@@ -594,7 +578,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Hasta donde permitió la lluvia",
           "detalle": [
             "En los tramos superiores, el grupo despejó el terreno para el cuarto módulo y ajustó las fundaciones del tercero a causa de las lluvias. El barro volvía resbaladizos los pasos entre una plataforma y otra, especialmente donde había que afirmarse en la pendiente para trabajar. Cuando el terreno dejó de ofrecer un apoyo seguro, los profesores decidieron suspender las faenas en el cerro por el resto del día."
@@ -604,22 +587,15 @@ window.DATOS_TRAVESIA = {
         {
           "tipo": "croquis",
           "imagenNota": "assets/dias/D7CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 07.",
-          "pieNota": "Croquis · Día 07",
-          "escena": 2
+          "altNota": "Croquis 1 · Día 06",
+          "pieNota": "Croquis · Día 06",
+          "escena": 1
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D7CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 07.",
-          "pieNota": "Croquis · Día 07",
-          "escena": 4
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D7CROQUIS3.webp",
-          "altNota": "Croquis 3 del día 07.",
-          "pieNota": "Croquis · Día 07",
+          "imagenNota": "assets/dias/D7CROQUIS2.png",
+          "altNota": "Croquis 2 · Día 06",
+          "pieNota": "Croquis · Día 06",
           "escena": 5
         }
       ]
@@ -658,7 +634,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Subir bajo la lluvia",
           "detalle": [
             "Por la mañana, después del desayuno, subieron a la obra con ropa para la lluvia. El barro dificultaba los desplazamientos y hacía fácil resbalar. En la parte alta, la lluvia se sentía con más fuerza que abajo, en el comedor.",
@@ -668,7 +643,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "La jornada bajo otro encuentro",
           "detalle": [
             "Aunque en la parte alta no se pudo avanzar mucho, Diseño continuó el trabajo en los pájaros carpinteros.",
@@ -678,101 +652,17 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 08.",
-          "pieNota": "Croquis · Día 08",
+          "imagenNota": "assets/dias/D8CROQUIS1.png",
+          "altNota": "Croquis 1 · Día 07",
+          "pieNota": "Croquis · Día 07",
           "escena": 1
         },
         {
           "tipo": "croquis",
           "imagenNota": "assets/dias/D8CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 2
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS3.webp",
-          "altNota": "Croquis 3 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 3
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS4.webp",
-          "altNota": "Croquis 4 del día 08.",
-          "pieNota": "Croquis · Día 08",
+          "altNota": "Croquis 2 · Día 07",
+          "pieNota": "Croquis · Día 07",
           "escena": 4
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS5.webp",
-          "altNota": "Croquis 5 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 1
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS6.webp",
-          "altNota": "Croquis 6 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 2
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS7.webp",
-          "altNota": "Croquis 7 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 3
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS8.webp",
-          "altNota": "Croquis 8 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 4
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS9.webp",
-          "altNota": "Croquis 9 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 1
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS10.webp",
-          "altNota": "Croquis 10 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 2
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS11.webp",
-          "altNota": "Croquis 11 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 3
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS12.webp",
-          "altNota": "Croquis 12 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 4
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS13.webp",
-          "altNota": "Croquis 13 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 1
-        },
-        {
-          "tipo": "croquis",
-          "imagenNota": "assets/dias/D8CROQUIS14.webp",
-          "altNota": "Croquis 14 del día 08.",
-          "pieNota": "Croquis · Día 08",
-          "escena": 2
         }
       ]
     },
@@ -820,7 +710,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Volvió el sol y la obra creció",
           "detalle": [
             "Tras los días de lluvia, que obligaron a cambiar el ritmo de las faenas, por fin salió el sol. Quedaban pocos días y se anunciaba más lluvia, por lo que había que apresurar las faenas de la obra. Entre el campamento y el bosque, los grupos se desplegaron para levantar las estructuras y comenzar a dar forma a los detalles finales.",
@@ -830,7 +719,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Los pilares toman color",
           "detalle": [
             "Un vecino del camping ofreció su taller como espacio de trabajo junto con sus herramientas, la caladora de pedestal permitió dar contorno fino a las matrices. También prestó una fresadora, que aún no se había usado. Los carpinteros, en pose normal, erguida y picoteando, y una hembra, se ensamblaron en listones en forma de “T” destinados a enterrarse. Otro grupo trabajaba al macho y la hembra en un solo ensamble.",
@@ -840,7 +728,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Rematar el recorrido",
           "detalle": [
             "Arriba, Diseño levantaba con Arturo Chicano los niveles de una banca larga. La idea era que los pilares de los pájaros quedaran acompañando la banca y que el eje creciera hasta rematar en lo alto. Con desfases de 1,60 m y cuñas reposadoras, la banca recibiría a los carpinteros y, en su respaldo, el poema de Carlos.",
@@ -850,23 +737,30 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D9CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 09.",
-          "pieNota": "Croquis · Día 09",
+          "imagenNota": "assets/dias/D9CROQUIS1.png",
+          "altNota": "Croquis 1 · Día 08",
+          "pieNota": "Croquis · Día 08",
+          "escena": 1
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D9CROQUIS2.png",
+          "altNota": "Croquis 2 · Día 08",
+          "pieNota": "Croquis · Día 08",
           "escena": 2
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D9CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 09.",
-          "pieNota": "Croquis · Día 09",
-          "escena": 4
+          "imagenNota": "assets/dias/D9CROQUIS3.png",
+          "altNota": "Croquis 3 · Día 08",
+          "pieNota": "Croquis · Día 08",
+          "escena": 3
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D9CROQUIS3.webp",
-          "altNota": "Croquis 3 del día 09.",
-          "pieNota": "Croquis · Día 09",
+          "imagenNota": "assets/dias/D9CROQUIS4.png",
+          "altNota": "Croquis 4 · Día 08",
+          "pieNota": "Croquis · Día 08",
           "escena": 6
         }
       ]
@@ -905,7 +799,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Construir en los tiempos del lugar",
           "detalle": [
             "Arquitectura terminó el piso de la cuarta plataforma y la escalera que conducía a ella, además de avanzar en otras conexiones entre niveles. En el sector de la banca, algunas fundaciones dificultaron la instalación de las tablas. Fue necesario retirar y ajustar piezas, usando serrucho y cincel.",
@@ -915,7 +808,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Del dibujo a la extensión",
           "detalle": [
             "Mediante la abstracción geométrica del pájaro y la relación entre lleno y vacío, lo que comenzó a pensarse como señalética pasó a ser parte de la obra.",
@@ -925,7 +817,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "El encuentro de los haceres",
           "detalle": [
             "Las labores de ambas carreras, desarrolladas hasta entonces principalmente en espacios distintos, comenzaron a converger. Estudiantes de Arquitectura colaboraron con Diseño en la instalación de los carpinteros y en la pintura. Se propuso la primera posición de los pilares junto a la banca, colocándolos perpendicularmente.",
@@ -935,10 +826,24 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D10CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 10.",
-          "pieNota": "Croquis · Día 10",
-          "escena": 2
+          "imagenNota": "assets/dias/D10CROQUIS1.jpeg",
+          "altNota": "Croquis 1 · Día 09",
+          "pieNota": "Croquis · Día 09",
+          "escena": 1
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D11CROQUIS1.webp",
+          "altNota": "Croquis 2 · Día 09",
+          "pieNota": "Croquis · Día 09",
+          "escena": 3
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D11CROQUIS2.webp",
+          "altNota": "Croquis 3 · Día 09",
+          "pieNota": "Croquis · Día 09",
+          "escena": 4
         }
       ]
     },
@@ -976,7 +881,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "Remates finales en el Sendero de los Carpinteros",
           "detalle": [
             "La jornada estuvo dedicada a los remates finales de la obra en el Sendero de los Carpinteros. Arquitectura no realizó nuevas intervenciones en su área porque sus labores principales ya concluyeron, y Diseño continuó con los ajustes finales. El trabajo se concentró en terminar la banca y modificar la postura perpendicular de los pilares a una posición ortogonal. También se instaló un pilar más junto al primer puente del sendero."
@@ -985,7 +889,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Nivelación, pilares y terminaciones",
           "detalle": [
             "Se niveló la estructura y se aseguró la instalación de los pilares que la sostienen, realizando además detalles de pintura y cortes específicos en las tablas para dar un acabado más elaborado a la obra."
@@ -994,16 +897,16 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D11CROQUIS1.webp",
-          "altNota": "Croquis 1 del día 11.",
-          "pieNota": "Croquis · Día 11",
-          "escena": 2
+          "imagenNota": "assets/dias/D11CROQUIS3.webp",
+          "altNota": "Croquis 1 · Día 10",
+          "pieNota": "Croquis · Día 10",
+          "escena": 1
         },
         {
           "tipo": "croquis",
-          "imagenNota": "assets/dias/D11CROQUIS2.webp",
-          "altNota": "Croquis 2 del día 11.",
-          "pieNota": "Croquis · Día 11",
+          "imagenNota": "assets/dias/D11CROQUIS4.webp",
+          "altNota": "Croquis 2 · Día 10",
+          "pieNota": "Croquis · Día 10",
           "escena": 4
         }
       ]
@@ -1037,7 +940,6 @@ window.DATOS_TRAVESIA = {
       "comentarios": [
         {
           "tipo": "editorial",
-
           "tituloNota": "El muelle a mitad del sendero",
           "detalle": [
             "A mitad de la subida, donde ya había escalones tallados en la tierra y una baranda rústica, una rampa de madera se internaba entre los coigües. Desde allí, las plataformas se sucedían a distintas alturas, unidas por tramos de escalera. En el punto más alto de la obra, una banca ofrecía un lugar para detenerse.",
@@ -1047,7 +949,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "El picoteo en la madera",
           "detalle": [
             "Las figuras del carpintero negro acompañaban el ascenso. En el primer puente, una hembra y un macho ocupaban posiciones distintas. Más arriba, junto a la banca, el cambio de ángulo entre dos figuras del macho dejaba ver el movimiento del picoteo: en una postura el ave acercaba la cabeza al tronco y en la otra se retiraba.",
@@ -1058,7 +959,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "La bendición de la obra",
           "detalle": [
             "La invitación al sacerdote había surgido durante una procesión en Chaitén, cuando algunos estudiantes le contaron lo que estaban construyendo en el bosque. El lunes, con el grupo reunido junto al muelle, el sacerdote celebró la misa de bendición.",
@@ -1068,7 +968,6 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Una mesa para la despedida",
           "detalle": [
             "Al volver del sendero, los dueños del camping los esperaban con comida. Hacia el final del almuerzo, el grupo de Ámbito reunió a estudiantes, profesores y ayudantes para revelar el amigo secreto. Durante la semana, cada cual había dejado pequeños regalos en los sobres de un mural. Frente a la mesa pudieron descubrir de quién venían.",
@@ -1078,13 +977,19 @@ window.DATOS_TRAVESIA = {
         },
         {
           "tipo": "editorial",
-
           "tituloNota": "Embarcar bajo la lluvia",
           "detalle": [
             "Cerca de las seis de la tarde, un vehículo recogió las mochilas grandes y los materiales de Restauro y Pañol para llevarlos al muelle.",
             "A las nueve de la noche, el grupo volvió a reunirse en la naviera. La lluvia había parado al llegar la barcaza, pero volvió con fuerza justo al momento de subir. A las once de la noche, el ferry zarpó de Chaitén."
           ],
           "escena": 3
+        },
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D12CROQUIS1.png",
+          "altNota": "Croquis 1 · Día 11",
+          "pieNota": "Croquis · Día 11",
+          "escena": 1
         }
       ]
     },
@@ -1104,7 +1009,15 @@ window.DATOS_TRAVESIA = {
           "pie": ""
         }
       ],
-      "comentarios": []
+      "comentarios": [
+        {
+          "tipo": "croquis",
+          "imagenNota": "assets/dias/D13CROQUIS1.png",
+          "altNota": "Croquis 1 · VUELTA",
+          "pieNota": "Croquis · VUELTA",
+          "escena": 1
+        }
+      ]
     }
   ],
   "categorias": [
@@ -1496,21 +1409,6 @@ window.DATOS_TRAVESIA = {
     });
     return asignadas;
   }
-  /* No crear horizontes que contengan solo croquis. Sus dibujos se incorporan
-     al registro con apuntes más cercano para conservar todo el material. */
-  function reunirCroquisConApuntes(distribucion){
-    const destinos=distribucion.map((grupo,i)=>
-      grupo.some(({c})=>c.tipo!=='croquis')?i:-1).filter(i=>i>=0);
-    if(!destinos.length)return distribucion;
-    distribucion.forEach((grupo,i)=>{
-      if(!grupo.length||grupo.some(({c})=>c.tipo!=='croquis'))return;
-      const destino=destinos.reduce((mejor,candidato)=>
-        Math.abs(candidato-i)<Math.abs(mejor-i)?candidato:mejor,destinos[0]);
-      distribucion[destino].push(...grupo);
-      distribucion[i]=[];
-    });
-    return distribucion;
-  }
   function tarjeta({c,k},diaNumero,orden){
     // Los croquis quedan en su tira de dibujos, sin ningún control de expansión.
     if(c.tipo==='croquis' && c.imagenNota){
@@ -1534,8 +1432,8 @@ window.DATOS_TRAVESIA = {
   function crearHorizonte(diaNumero,indice,asignadas,totalFotos,etapaVisible){
     if(!asignadas.length)return '';
     const escritos=asignadas.filter(({c})=>c.tipo!=='croquis');
-    if(!escritos.length)return '';
     const dibujos=asignadas.filter(({c})=>c.tipo==='croquis'&&c.imagenNota);
+    if(!escritos.length&&!dibujos.length)return '';
     const id=`horizonte-${diaNumero}-${indice+1}`;
     const numero=String(indice+1).padStart(2,'0');
     const tituloContenido=escritos.length&&dibujos.length?'Apuntes y croquis':escritos.length?'Apuntes de campo':'Croquis de campo';
@@ -1686,13 +1584,13 @@ window.DATOS_TRAVESIA = {
     diaAnterior.disabled=i===0;diaSiguiente.disabled=i===datos.dias.length-1;
     const fotos=imagenesDia(dia);
     const notas=Array.isArray(dia.comentarios)?dia.comentarios:[];
-    const distribucion=reunirCroquisConApuntes(repartirNotas(notas,fotos.length));
+    const distribucion=repartirNotas(notas,fotos.length);
     relato.innerHTML=fotos.map((foto,j)=>{
       const esUltimaFoto=j===fotos.length-1;
       const bajadaFoto=esUltimaFoto?'':`<span>${esc(foto.pie)}</span>`;
       return `<section class="escena-diario${dia.id==='vuelta'?' escena-vuelta':''}${distribucion[j].length?' con-registros':''}" aria-label="Imagen ${j+1} de ${esc(etapaVisible)}">
       <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}">${dia.id==='vuelta'?'':`<div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span>${bajadaFoto}</div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>`}</div>
-    </section>${dia.id==='vuelta'?'':crearHorizonte(dia.numero,j,distribucion[j],fotos.length,etapaVisible)}`;
+    </section>${crearHorizonte(dia.numero,j,distribucion[j],fotos.length,etapaVisible)}`;
     }).join('');
     if (enfocarTitulo) {
       const titulo = document.getElementById('jornada-titulo');
