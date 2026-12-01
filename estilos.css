@@ -402,7 +402,7 @@ body{animation:none!important;transition:none!important}
 .pagina-home .cabecera.visible-tras-portada{transform:translateY(0)}
 .pagina-home .portada-original{position:relative;display:grid;place-items:center;isolation:isolate;width:100%;min-height:100svh;background:var(--campo);overflow:hidden}
 .pagina-home .portada-original .diapositivas{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.6}
-.pagina-home .portada-original .diapositivas img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.pagina-home .portada-original .diapositivas img,.pagina-home .portada-original .diapositivas video{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .pagina-home .portada-original .portada-centro{width:min(100% - 30px,1140px);padding:4rem 0 7rem;text-align:center}
 .pagina-home .portada-original .identidad{display:flex;justify-content:center;align-items:baseline;gap:.5rem;flex-wrap:wrap;font-size:clamp(.9rem,1.7vw,1.13rem);line-height:1.4;color:var(--tinta);margin:0 0 .95rem}
 .pagina-home .portada-original .identidad strong{font-size:1.14em;font-weight:700}
@@ -753,7 +753,8 @@ body{font-family:var(--sans);font-size:1.0625rem;line-height:1.61}
   mix-blend-mode: multiply;
 }
 /* Ancho completo, proporción original y recorte vertical centrado si hace falta. */
-.pagina-home .portada-original .diapositivas img {
+.pagina-home .portada-original .diapositivas img,
+.pagina-home .portada-original .diapositivas video {
   position: absolute;
   top: 50%;
   left: 0;

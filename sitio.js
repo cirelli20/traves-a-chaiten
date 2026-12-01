@@ -1706,3 +1706,19 @@ window.DATOS_TRAVESIA = {
 
 
 /* Los accesos del mapa son enlaces siempre visibles; no requieren JavaScript. */
+
+
+/* ===== VIDEO DE PORTADA ===== */
+/* Reemplaza al GIF (que los celulares no logran animar por su peso).
+   Si el navegador bloquea el autoplay (p. ej. modo ahorro de batería en iOS),
+   se reintenta al primer toque o desplazamiento. */
+(function iniciarVideoPortada(){
+  const video=document.querySelector('.pagina-home .portada-original .diapositivas video');
+  if(!video)return;
+  video.muted=true;video.defaultMuted=true;video.playsInline=true;
+  const intentar=()=>{const p=video.play();if(p&&p.catch)p.catch(()=>{});};
+  intentar();
+  const reintento=()=>{if(video.paused)intentar();};
+  ['touchstart','pointerdown','scroll','click'].forEach(ev=>window.addEventListener(ev,reintento,{once:true,passive:true}));
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)reintento();});
+})();
