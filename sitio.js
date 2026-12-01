@@ -1706,28 +1706,3 @@ window.DATOS_TRAVESIA = {
 
 
 /* Los accesos del mapa son enlaces siempre visibles; no requieren JavaScript. */
-
-
-/* ===== VIDEO DE PORTADA ===== */
-/* MP4 H.264 sin pista de audio. Si el navegador bloquea la reproducción
-   automática, se reintenta en una interacción real y al volver a la página. */
-(function iniciarVideoPortada(){
-  const video = document.querySelector('.pagina-home .portada-original .diapositivas video');
-  if (!video) return;
-  video.defaultMuted = true;
-  video.muted = true;
-  video.playsInline = true;
-  video.loop = true;
-  const intentar = () => {
-    if (document.hidden || !video.paused) return;
-    const reproduccion = video.play();
-    if (reproduccion && reproduccion.catch) reproduccion.catch(() => {});
-  };
-  video.addEventListener('canplay', intentar);
-  window.addEventListener('pageshow', intentar);
-  document.addEventListener('visibilitychange', intentar);
-  ['touchend', 'pointerup', 'click', 'keydown'].forEach(evento => {
-    window.addEventListener(evento, intentar, {passive: true});
-  });
-  intentar();
-})();
