@@ -1602,3 +1602,23 @@ html:has(.pagina-home) { scroll-padding-top: var(--header); }
     transition: none;
   }
 }
+
+/* Portada móvil: video ligero en el mismo plano gráfico del GIF original. */
+.pagina-home .portada-original .diapositivas .portada-video-movil {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  transform: translateY(-50%);
+  pointer-events: none;
+  opacity: 0;
+}
+@media (max-width: 700px), (max-width: 1000px) and (pointer: coarse) {
+  .pagina-home .portada-original .diapositivas .portada-video-movil { display: block; }
+  .pagina-home .portada-original .diapositivas.video-en-reproduccion .portada-video-movil { opacity: 1; }
+  .pagina-home .portada-original .diapositivas.video-en-reproduccion picture { visibility: hidden; }
+}

@@ -1706,3 +1706,63 @@ window.DATOS_TRAVESIA = {
 
 
 /* Los accesos del mapa son enlaces siempre visibles; no requieren JavaScript. */
+
+
+/* Portada: MP4 en teléfonos y GIF original en escritorio. Si el navegador
+   bloquea autoplay (p. ej. modo de bajo consumo), se muestra un GIF ligero. */
+(function iniciarAnimacionPortadaMovil(){
+  const fondo=document.querySelector('.pagina-home .portada-original .diapositivas');
+  if(!fondo)return;
+  const video=fondo.querySelector('.portada-video-movil');
+  const fuente=fondo.querySelector('.portada-fuente-movil');
+  if(!video || !fuente)return;
+  const movil=matchMedia('(max-width: 700px), (max-width: 1000px) and (pointer: coarse)');
+  const reducido=matchMedia('(prefers-reduced-motion: reduce)');
+  const poster='assets/obra-portada-movil.jpg';
+  const gif='assets/obra-portada-movil.gif';
+  const mp4='assets/videos/obra-portada-movil.mp4';
+  let intento=0;
+  function respaldo(){
+    if(!movil.matches || reducido.matches)return;
+    fondo.classList.remove('video-en-reproduccion');
+    fuente.srcset=gif;
+  }
+  function actualizar(){
+    const ticket=++intento;
+    if(!movil.matches || reducido.matches){
+      video.pause();
+      fondo.classList.remove('video-en-reproduccion');
+      fuente.srcset=poster;
+      return;
+    }
+    video.muted=true;
+    video.defaultMuted=true;
+    video.playsInline=true;
+    video.loop=true;
+    video.autoplay=true;
+    if(!video.getAttribute('src'))video.src=mp4;
+    const promesa=video.play();
+    if(promesa && typeof promesa.catch==='function')promesa.catch(()=>{
+      if(ticket===intento)respaldo();
+    });
+  }
+  video.addEventListener('playing',()=>{
+    if(movil.matches && !reducido.matches){
+      fondo.classList.add('video-en-reproduccion');
+      fuente.srcset=poster;
+    }
+  });
+  video.addEventListener('pause',()=>{
+    if(!document.hidden)respaldo();
+  });
+  video.addEventListener('error',respaldo);
+  document.addEventListener('visibilitychange',()=>{
+    if(!document.hidden && movil.matches && !reducido.matches)actualizar();
+  });
+  window.addEventListener('pageshow',actualizar);
+  for(const consulta of [movil,reducido]){
+    if(consulta.addEventListener)consulta.addEventListener('change',actualizar);
+    else if(consulta.addListener)consulta.addListener(actualizar);
+  }
+  actualizar();
+})();
