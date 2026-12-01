@@ -1558,3 +1558,47 @@ html:has(.pagina-home) { scroll-padding-top: var(--header); }
   .pagina-diario .jornada-cabecera.con-video-vuelta { grid-template-columns: minmax(0, 1fr); }
   .video-vuelta { max-width: 480px; justify-self: start; margin-top: .6rem; }
 }
+
+/* ===== LECTURA EN TELÉFONO: CUADERNO COMPLETO Y BITÁCORA COMPACTA ===== */
+@media (max-width: 650px) {
+  /* El cuerpo de texto conserva su altura natural; el marco se ajusta desde JS.
+     Las flechas y folios siguen teniendo su franja de papel reservada. */
+  .pagina-antes .libro-marco .libro-pagina:not(.pagina-croquis) > .libro-cuerpo {
+    flex: 1 0 auto;
+    overflow: visible;
+    overscroll-behavior: auto;
+    scrollbar-width: none;
+  }
+}
+@media (max-width: 700px) {
+  /* En móvil la foto ocupa exactamente su proporción, sin recorrido sticky,
+     recorte ni espacio artificial por encima o debajo. */
+  .pagina-diario .escena-diario { min-height: 0; }
+  .pagina-diario .escena-fondo { position: relative; top: auto; height: auto; }
+  .pagina-diario .escena-fondo img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: none;
+  }
+  /* Se conserva la banda sobre la fotografía, sin desenfoque animado. */
+  .pagina-diario .horizonte-activador {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: rgba(226,237,226,.92);
+    transition: background .18s ease;
+  }
+  .pagina-diario .horizonte-registros {
+    transition: grid-template-rows .32s cubic-bezier(.25,.8,.25,1), opacity .18s ease, visibility 0s linear .32s;
+  }
+  .pagina-diario .horizonte-tramo.esta-abierto .horizonte-registros {
+    transition: grid-template-rows .36s cubic-bezier(.25,.8,.25,1), opacity .22s ease, visibility 0s;
+  }
+  .pagina-diario .horizonte-registros-papel,
+  .pagina-diario .horizonte-tramo.esta-abierto .horizonte-registros-papel {
+    transform: none;
+    opacity: 1;
+    transition: none;
+  }
+}

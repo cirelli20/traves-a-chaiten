@@ -1148,12 +1148,13 @@ window.DATOS_TRAVESIA = {
     window.setTimeout(escribirLetra, 1000);
   }
 
-  function ajustarAltura(pagina = paginas.find(p => !p.hidden && p.classList.contains('pagina-obra'))) {
+  function ajustarAltura(pagina = paginas.find(p => !p.hidden && (movil.matches || p.classList.contains('pagina-obra'))), conservar = false) {
+    const alturaAnterior = conservar ? libro.getBoundingClientRect().height : 0;
     libro.style.removeProperty('--alto-cuaderno');
     if (!pagina) return;
     const cuerpo = pagina.querySelector('.libro-cuerpo');
     const estilo = getComputedStyle(pagina);
-    const necesario = Math.ceil(cuerpo.scrollHeight + parseFloat(estilo.paddingTop) + parseFloat(estilo.paddingBottom) + 2);
+    const necesario = Math.max(alturaAnterior, Math.ceil(cuerpo.scrollHeight + parseFloat(estilo.paddingTop) + parseFloat(estilo.paddingBottom) + 2));
     const base = libro.getBoundingClientRect().height;
     if (necesario > base) libro.style.setProperty('--alto-cuaderno', `${necesario}px`);
   }
@@ -1246,8 +1247,8 @@ window.DATOS_TRAVESIA = {
         copia.querySelector('.libro-cuerpo').scrollTop = original.querySelector('.libro-cuerpo').scrollTop;
       });
     }
-    const ultimaPagina = fondo.querySelector('.pagina-obra') || animacion.querySelector('.pagina-obra');
-    if (ultimaPagina) ajustarAltura(ultimaPagina);
+    const ultimaPagina = movil.matches ? fondo.querySelector('.libro-pagina') : fondo.querySelector('.pagina-obra') || animacion.querySelector('.pagina-obra');
+    if (ultimaPagina) ajustarAltura(ultimaPagina, movil.matches);
     botones.forEach(boton => { boton.disabled = true; });
     animacion.addEventListener('animationend', event => {
       if (event.target === animacion) terminarAnimacion();
@@ -1287,6 +1288,7 @@ window.DATOS_TRAVESIA = {
   reducido.addEventListener('change', () => { if (animacion) terminarAnimacion(); });
   window.addEventListener('resize', () => { if (!animacion) ajustarAltura(); }, { passive: true });
   document.fonts?.ready.then(() => { if (!animacion) ajustarAltura(); });
+  libro.addEventListener('load', event => { if (movil.matches && !animacion && event.target.tagName === 'IMG') ajustarAltura(); }, true);
   document.addEventListener('visibilitychange', () => { if (document.hidden && animacion) terminarAnimacion(); });
   actualizar();
   escribirAyudaInicial();
@@ -1315,18 +1317,20 @@ window.DATOS_TRAVESIA = {
   // Recorrido fotográfico: la foto mantiene su proporción, sin zoom ni corte lateral.
   // El scroll atraviesa toda su altura; si sobra espacio, la foto se desplaza suavemente.
   const barraDias=$('#navegacion-dias');
+  const fotosMovil=matchMedia('(max-width: 700px)');
   let escenas=[],cuadroPendiente=0,medirPendiente=false;
   function actualizarFotos(){
     cuadroPendiente=0;
     if(medirPendiente){
       medirPendiente=false;
       document.body.style.setProperty('--diario-barra',`${Math.ceil(barraDias.getBoundingClientRect().height)}px`);
-      escenas.forEach(({escena,fondo,img})=>{
+      if (!fotosMovil.matches) escenas.forEach(({escena,fondo,img})=>{
         const alto=img.naturalWidth?fondo.clientWidth*img.naturalHeight/img.naturalWidth:0;
         // Las imágenes altas reciben suficiente espacio de lectura para recorrerlas.
         escena.style.setProperty('--recorrido-foto',`${Math.ceil(alto+window.innerHeight*.65)}px`);
       });
     }
+    if(fotosMovil.matches)return;
     escenas.forEach(({escena,fondo,img})=>{
       if(!img.naturalWidth)return;
       const alto=fondo.clientWidth*img.naturalHeight/img.naturalWidth;
@@ -1345,17 +1349,19 @@ window.DATOS_TRAVESIA = {
     medirPendiente=medirPendiente||medir;
     if(!cuadroPendiente)cuadroPendiente=requestAnimationFrame(actualizarFotos);
   }
-  window.addEventListener('scroll',()=>programarFotos(),{passive:true});
+  window.addEventListener('scroll',()=>{if(!fotosMovil.matches)programarFotos();},{passive:true});
   window.addEventListener('resize',()=>programarFotos(true),{passive:true});
-  relato.addEventListener('load',e=>{if(e.target.tagName==='IMG')programarFotos(true)},true);
+  relato.addEventListener('load',e=>{if(!fotosMovil.matches&&e.target.tagName==='IMG')programarFotos(true)},true);
   const obsFotos='ResizeObserver' in window?new ResizeObserver(()=>programarFotos(true)):null;
   function prepararFotos(){
     obsFotos?.disconnect();
     escenas=[...relato.querySelectorAll('.escena-diario')].map(escena=>({escena,fondo:escena.querySelector('.escena-fondo'),img:escena.querySelector('.escena-fondo img')}));
     obsFotos?.observe(barraDias);
-    escenas.forEach(({escena})=>obsFotos?.observe(escena));
+    if(!fotosMovil.matches)escenas.forEach(({escena})=>obsFotos?.observe(escena));
     programarFotos(true);
   }
+
+  fotosMovil.addEventListener('change',()=>{detenerSeguimiento();prepararFotos();});
 
   // IDA | DÍA 01 ... DÍA 11 | VUELTA. Los datos originales no se renumeran.
   const esIda=i=>i===0;
@@ -1374,6 +1380,12 @@ window.DATOS_TRAVESIA = {
   diaAnterior.addEventListener('click',()=>mostrar(activo-1,true));
   diaSiguiente.addEventListener('click',()=>mostrar(activo+1,true));
 
+  // Dimensiones originales: reservan el espacio correcto antes de cargar cada foto.
+  const dimensionesFotos={"assets/dias/D10FOTO1.webp":[2400,1600],"assets/dias/D10FOTO2.2.webp":[2400,1600],"assets/dias/D10FOTO2.webp":[2400,1600],"assets/dias/D10FOTO3.webp":[2400,1600],"assets/dias/D10FOTO4.webp":[2400,1600],"assets/dias/D11FOTO2.webp":[807,535],"assets/dias/D11FOTO3.webp":[807,535],"assets/dias/D11FOTO4.webp":[807,535],"assets/dias/D11FOTO5.webp":[807,535],"assets/dias/D1FOTO1.webp":[2400,1600],"assets/dias/D1FOTO2.webp":[2400,1600],"assets/dias/D1FOTO4.webp":[2400,1600],"assets/dias/D2FOTO1.webp":[4000,2050],"assets/dias/D2FOTO2.webp":[2400,1599],"assets/dias/D2FOTO3.webp":[2400,1599],"assets/dias/D2FOTO4.webp":[2400,1600],"assets/dias/D2FOTO5.webp":[2400,1600],"assets/dias/D2FOTO6.webp":[2400,1600],"assets/dias/D3FOTO1.webp":[2400,1600],"assets/dias/D3FOTO3.webp":[2400,1600],"assets/dias/D3FOTO4.webp":[2400,1600],"assets/dias/D4FOTO1.webp":[2400,1600],"assets/dias/D4FOTO2.webp":[2400,1600],"assets/dias/D4FOTO3.webp":[2400,1600],"assets/dias/D4FOTO4.webp":[2400,1600],"assets/dias/D4FOTO6.webp":[2400,1600],"assets/dias/D4FOTO7.webp":[2400,1600],"assets/dias/D5FOTO1.webp":[2400,1600],"assets/dias/D5FOTO2.webp":[2400,1600],"assets/dias/D5FOTO3.webp":[1200,699],"assets/dias/D5FOTO4.webp":[2400,1600],"assets/dias/D5FOTO5.webp":[2400,1600],"assets/dias/D6FOTO1.webp":[2400,1600],"assets/dias/D6FOTO2.png":[1200,699],"assets/dias/D6FOTO3.webp":[2400,1600],"assets/dias/D6FOTO4.webp":[807,535],"assets/dias/D7FOTO1.webp":[2400,1600],"assets/dias/D7FOTO3.webp":[2400,1600],"assets/dias/D7FOTO4.webp":[2400,1600],"assets/dias/D7FOTO5.webp":[2400,1600],"assets/dias/D8FOTO1.1.webp":[807,535],"assets/dias/D8FOTO1.webp":[2400,1600],"assets/dias/D8FOTO2.webp":[2400,1600],"assets/dias/D8FOTO3.webp":[2400,1600],"assets/dias/D8FOTO4.webp":[2400,1600],"assets/dias/D9FOTO1.webp":[2400,1600],"assets/dias/D9FOTO2.webp":[2400,1600],"assets/dias/D9FOTO3.webp":[2400,1600],"assets/dias/D9FOTO4.webp":[2400,1600],"assets/dias/D9FOTO5.webp":[2400,1600],"assets/dias/D9FOTO6.webp":[2400,1600],"assets/dias/DIA12FOTO1.webp":[2400,1600],"assets/dias/DIA12FOTO2.webp":[2400,1600],"assets/dias/DIA12FOTO3.webp":[2400,1600],"assets/portadas/PORTADA10.webp":[2560,1440],"assets/portadas/VUELTA1.jpeg":[1280,960],"assets/portadas/VUELTA2.jpeg":[1280,960]};
+  function dimensionesFoto(src){
+    const d=dimensionesFotos[src];
+    return d?` width="${d[0]}" height="${d[1]}"`:'';
+  }
   function escenaInfo(item,defaultSrc){
     if(typeof item==='string')return{src:item,alt:'Fotografía de la jornada'};
     return{src:item?.src||item?.imagen||defaultSrc,alt:item?.alt||'Fotografía de la jornada'};
@@ -1516,7 +1528,7 @@ window.DATOS_TRAVESIA = {
       detenerSeguimiento();
       cerrarHorizontes(seAbre?id:undefined);
       establecerHorizonte(panel,seAbre);
-      if(seAbre)seguirHorizonte(panel);
+      if(seAbre&&!fotosMovil.matches)seguirHorizonte(panel);
       programarFotos();
       return;
     }
@@ -1596,7 +1608,7 @@ window.DATOS_TRAVESIA = {
         registro = crearHorizonte({diaNumero: dia.numero, indice: j, asignadas, numeroRegistro, totalRegistros, etapaVisible});
       }
       return `<section class="escena-diario${dia.id==='vuelta'?' escena-vuelta':''}${registro?' con-registros':''}" aria-label="Imagen ${j+1} de ${esc(etapaVisible)}">
-      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}">${dia.id==='vuelta'?'':`<div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>`}</div>
+      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}"${dimensionesFoto(foto.src)} loading="${j===0?'eager':'lazy'}">${dia.id==='vuelta'?'':`<div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>`}</div>
     </section>${registro}`;
     }).join('');
     if (enfocarTitulo) {
