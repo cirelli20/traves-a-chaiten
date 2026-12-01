@@ -21,11 +21,6 @@ window.DATOS_TRAVESIA = {
           "pie": "LOS ACONTECIMIENTOS · 2/3"
         },
         {
-          "src": "assets/dias/D1FOTO3.webp",
-          "alt": "Registro del desplazamiento hacia el sur.",
-          "pie": "LOS ACONTECIMIENTOS · 2/3"
-        },
-        {
           "src": "assets/dias/D1FOTO4.webp",
           "alt": "Registro de la navegación nocturna hacia Chaitén.",
           "pie": "LA VIDA COMPARTIDA · 3/3"
@@ -80,30 +75,30 @@ window.DATOS_TRAVESIA = {
       "fecha": "13 de noviembre de 2026",
       "subtitulo": "La llegada a Chaitén permitió confrontar aquello que se había imaginado antes de partir con las condiciones del territorio. El reconocimiento del bosque, sus pendientes y sus aberturas comenzó a orientar las primeras decisiones respecto al emplazamiento y la construcción de la obra.",
       "pregunta": "",
-      "imagen": "assets/dias/D2FOTO1.webp",
+      "imagen": "assets/dias/D2FOTO5.webp",
       "imagenes": [
         {
-          "src": "assets/dias/D2FOTO1.webp",
+          "src": "assets/dias/D2FOTO5.webp",
           "alt": "Registro de la pausa en Ayacara durante la segunda jornada.",
           "pie": "PAUSA EN AYACARA"
         },
         {
-          "src": "assets/dias/D2FOTO2.webp",
+          "src": "assets/dias/D2FOTO3.webp",
           "alt": "Registro de la navegación y llegada a Chaitén.",
           "pie": "LLEGADA A CHAITÉN"
         },
         {
-          "src": "assets/dias/D2FOTO3.webp",
+          "src": "assets/dias/D2FOTO4.webp",
           "alt": "Registro de la instalación del campamento.",
           "pie": "INSTALACIÓN DEL CAMPAMENTO"
         },
         {
-          "src": "assets/dias/D2FOTO4.webp",
+          "src": "assets/dias/D2FOTO2.webp",
           "alt": "Registro de la organización de los espacios compartidos.",
           "pie": "ORGANIZACIÓN DE LOS ESPACIOS"
         },
         {
-          "src": "assets/dias/D2FOTO5.webp",
+          "src": "assets/dias/D2FOTO6.webp",
           "alt": "Registro de la primera observación libre en Chaitén.",
           "pie": "PRIMERA OBSERVACIÓN LIBRE"
         }
@@ -1308,7 +1303,7 @@ window.DATOS_TRAVESIA = {
 })();
 
 /* ===== DIARIO ===== */
-/* Bitácora de doce jornadas.
+/* Bitácora de jornadas de trabajo, con fotografías, comentarios y notas.
  * Una escena por fotografía, varios comentarios por escena, y algunas notas ampliables.
  * Todo se edita en DATOS_TRAVESIA al comienzo de este archivo; ningún texto de ejemplo es un testimonio real. */
 (() => {
