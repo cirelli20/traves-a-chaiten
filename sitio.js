@@ -1709,16 +1709,25 @@ window.DATOS_TRAVESIA = {
 
 
 /* ===== VIDEO DE PORTADA ===== */
-/* Reemplaza al GIF (que los celulares no logran animar por su peso).
-   Si el navegador bloquea el autoplay (p. ej. modo ahorro de batería en iOS),
-   se reintenta al primer toque o desplazamiento. */
+/* MP4 H.264 sin pista de audio. Si el navegador bloquea la reproducción
+   automática, se reintenta en una interacción real y al volver a la página. */
 (function iniciarVideoPortada(){
-  const video=document.querySelector('.pagina-home .portada-original .diapositivas video');
-  if(!video)return;
-  video.muted=true;video.defaultMuted=true;video.playsInline=true;
-  const intentar=()=>{const p=video.play();if(p&&p.catch)p.catch(()=>{});};
+  const video = document.querySelector('.pagina-home .portada-original .diapositivas video');
+  if (!video) return;
+  video.defaultMuted = true;
+  video.muted = true;
+  video.playsInline = true;
+  video.loop = true;
+  const intentar = () => {
+    if (document.hidden || !video.paused) return;
+    const reproduccion = video.play();
+    if (reproduccion && reproduccion.catch) reproduccion.catch(() => {});
+  };
+  video.addEventListener('canplay', intentar);
+  window.addEventListener('pageshow', intentar);
+  document.addEventListener('visibilitychange', intentar);
+  ['touchend', 'pointerup', 'click', 'keydown'].forEach(evento => {
+    window.addEventListener(evento, intentar, {passive: true});
+  });
   intentar();
-  const reintento=()=>{if(video.paused)intentar();};
-  ['touchstart','pointerdown','scroll','click'].forEach(ev=>window.addEventListener(ev,reintento,{once:true,passive:true}));
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)reintento();});
 })();
