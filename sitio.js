@@ -183,14 +183,14 @@ window.DATOS_TRAVESIA = {
       "pregunta": "",
       "imagen": "assets/dias/D3FOTO1.webp",
       "imagenes": [
-        {
-          "src": "assets/dias/D3FOTO1.webp",
+         {
+          "src": "assets/dias/D2FOTO1.webp",
           "alt": "Fotografía de registro de la jornada 03, primera escena.",
           "pie": "LA OBRA Y SU ACONTECER · 1/3"
         },
         {
-          "src": "assets/dias/D3FOTO2.webp",
-          "alt": "Fotografía de registro de la jornada 03, segunda escena.",
+          "src": "assets/dias/D3FOTO1.webp",
+          "alt": "Fotografía de registro de la jornada 03, primera escena.",
           "pie": "LA OBRA Y SU ACONTECER · 1/3"
         },
         {
@@ -251,39 +251,34 @@ window.DATOS_TRAVESIA = {
       "imagen": "assets/dias/D4FOTO1.webp",
       "imagenes": [
         {
-          "src": "assets/dias/D4FOTO1.webp",
+          "src": "assets/dias/D4FOTO7.webp",
           "alt": "Fotografía de registro de la jornada 04, primera escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/2"
+          "pie": "LA OBRA Y SU ACONTECER · 1/6"
         },
         {
           "src": "assets/dias/D4FOTO2.webp",
           "alt": "Fotografía de registro de la jornada 04, segunda escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/2"
+          "pie": "LA OBRA Y SU ACONTECER · 2/6"
         },
         {
-          "src": "assets/dias/D4FOTO3.webp",
+          "src": "assets/dias/D4FOTO6.webp",
           "alt": "Fotografía de registro de la jornada 04, tercera escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/2"
+          "pie": "LA OBRA Y SU ACONTECER · 3/6"
         },
         {
           "src": "assets/dias/D4FOTO4.webp",
           "alt": "Fotografía de registro de la jornada 04, cuarta escena.",
-          "pie": "LOS ACONTECIMIENTOS · 2/2"
-        },
+          "pie": "LOS ACONTECIMIENTOS · 4/6"
+        },    
         {
-          "src": "assets/dias/D4FOTO5.webp",
-          "alt": "Fotografía de registro de la jornada 04, quinta escena.",
-          "pie": "LOS ACONTECIMIENTOS · 2/2"
-        },
-        {
-          "src": "assets/dias/D4FOTO6.webp",
+          "src": "assets/dias/D4FOTO3.webp",
           "alt": "Fotografía de registro de la jornada 04, sexta escena.",
-          "pie": "LOS ACONTECIMIENTOS · 2/2"
+          "pie": "LOS ACONTECIMIENTOS · 5/6"
         },
         {
-          "src": "assets/dias/D4FOTO7.webp",
+          "src": "assets/dias/D4FOTO1.webp",
           "alt": "Fotografía de registro de la jornada 04, séptima escena.",
-          "pie": "LOS ACONTECIMIENTOS · 2/2"
+          "pie": "LOS ACONTECIMIENTOS · 6/6"
         }
       ],
       "comentarios": [
@@ -344,15 +339,15 @@ window.DATOS_TRAVESIA = {
       "fecha": "16 de noviembre de 2026",
       "subtitulo": "Tras las primeras jornadas de reconocimiento y despeje, el lunes comenzó con la compra de materiales y la distribución de las faenas. Mientras algunos trabajaban en el campamento y otros continuaban preparando el terreno, las primeras piezas comenzaron a tomar forma. Las condiciones del lugar y la disponibilidad de materiales dieron paso a un hacer que requirió del encuentro y la colaboración entre estudiantes de ambas disciplinas.",
       "pregunta": "",
-      "imagen": "assets/dias/D5FOTO1.webp",
+      "imagen": "assets/dias/D5FOTO2.webp",
       "imagenes": [
         {
-          "src": "assets/dias/D5FOTO1.webp",
+          "src": "assets/dias/D5FOTO2.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
           "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         },
         {
-          "src": "assets/dias/D5FOTO2.webp",
+          "src": "assets/dias/D5FOTO1.webp",
           "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
           "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
         },
@@ -440,20 +435,25 @@ window.DATOS_TRAVESIA = {
       "fecha": "17 de noviembre de 2026",
       "subtitulo": "",
       "pregunta": "",
-      "imagen": "assets/dias/D6FOTO1.webp",
+      "imagen": "assets/dias/D6FOTO2.webp",
       "imagenes": [
         {
-          "src": "assets/dias/D6FOTO1.webp",
+          "src": "assets/dias/D6FOTO2.png",
           "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
           "pie": "PRUEBAS DE ABSTRACCIÓN"
         },
         {
-          "src": "assets/dias/D6FOTO2.png",
+          "src": "assets/dias/D6FOTO3.webp",
           "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
           "pie": "LA FORMA: LLENO Y VACÍO"
         },
         {
-          "src": "assets/dias/D6FOTO3.webp",
+          "src": "assets/dias/D6FOTO4.webp",
+          "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
+          "pie": "MAQUETA Y POSES"
+        },
+        {
+          "src": "assets/dias/D6FOTO1.webp",
           "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
           "pie": "MAQUETA Y POSES"
         }
@@ -529,12 +529,7 @@ window.DATOS_TRAVESIA = {
           "src": "assets/dias/D7FOTO1.webp",
           "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
           "pie": "CORTE Y PREFABRICACIÓN"
-        },
-        {
-          "src": "assets/dias/D7FOTO2.webp",
-          "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
-          "pie": "SUBIDA DE MATERIALES"
-        },
+        },        
         {
           "src": "assets/dias/D7FOTO3.webp",
           "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
@@ -603,8 +598,13 @@ window.DATOS_TRAVESIA = {
       "fecha": "19 de noviembre de 2026",
       "subtitulo": "La fuerte lluvia marcó la jornada. Durante la mañana se intentó avanzar en la obra, pero el barro y el riesgo de caídas llevaron a suspender la faena. La tarde dio paso a la convivencia en el campamento.",
       "pregunta": "",
-      "imagen": "assets/dias/D8FOTO1.webp",
+      "imagen": "assets/dias/D8FOTO1.1.webp",
       "imagenes": [
+        {
+          "src": "assets/dias/D8FOTO1.1.webp",
+          "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
+          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
+        },
         {
           "src": "assets/dias/D8FOTO1.webp",
           "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
@@ -781,6 +781,11 @@ window.DATOS_TRAVESIA = {
           "pie": "EL DESARROLLO DE LAS FAENAS · 2/4"
         },
         {
+          "src": "assets/dias/D10FOTO2.2.webp",
+          "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
+          "pie": "EL DESARROLLO DE LAS FAENAS · 2/4"
+        },
+        {
           "src": "assets/dias/D10FOTO3.webp",
           "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
           "pie": "LOS ACONTECIMIENTOS · 3/4"
@@ -850,25 +855,25 @@ window.DATOS_TRAVESIA = {
       "fecha": "22 de noviembre de 2026",
       "subtitulo": "La jornada estuvo dedicada a los remates finales de la obra en el Sendero de los Carpinteros. Diseño continuó con los ajustes finales en un banco con hitos alusivos a los carpinteros en sus extremos.",
       "pregunta": "",
-      "imagen": "assets/dias/dia-11.svg",
+      "imagen": "assets/dias/D11FOTO1.webp",
       "imagenes": [
         {
-          "src": "assets/dias/dia-11.svg",
+          "src": "assets/dias/D11FOTO2.webp",
           "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
           "pie": "LA OBRA Y SU ACONTECER · 1/4"
         },
         {
-          "src": "assets/dias/dia-11.svg",
+          "src": "assets/dias/D11FOTO3.webp",
           "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
           "pie": "EL DESARROLLO DE LAS FAENAS · 2/4"
         },
         {
-          "src": "assets/dias/dia-11.svg",
+          "src": "assets/dias/D11FOTO4.webp",
           "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
           "pie": "LOS ACONTECIMIENTOS · 3/4"
         },
         {
-          "src": "assets/dias/dia-11.svg",
+          "src": "assets/dias/D11FOTO5.webp",
           "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
           "pie": "LA VIDA COMPARTIDA · 4/4"
         }
@@ -996,8 +1001,18 @@ window.DATOS_TRAVESIA = {
       "fecha": "",
       "subtitulo": "El regreso marca el término del viaje, pero no de la experiencia que la travesía deja en quienes la habitaron. Atrás queda Chaitén, su bosque y el Muelle del Carpintero, una obra nacida del encuentro entre Arquitectura, Diseño y territorio.\n\nCada jornada, desde los primeros recorridos hasta la construcción y bendición de la obra, permitió descubrir nuevas maneras de observar, construir y vivir colectivamente. Lo aprendido permanece en los croquis, las bitácoras, los recuerdos y las relaciones que surgieron durante el viaje.\n\nSe vuelve al lugar de origen con una mirada distinta, comprendiendo que la travesía no consiste únicamente en llegar a un territorio y dejar una obra en él, sino también en permitir que ese territorio deje una huella en quienes lo recorren.",
       "pregunta": "",
-      "imagen": "assets/portadas/PORTADA10.webp",
+      "imagen": "assets/portadas/VUELTA1.jpeg",
       "imagenes": [
+        {
+          "src": "assets/portadas/VUELTA1.jpeg",
+          "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
+          "pie": ""
+        },
+        {
+          "src": "assets/portadas/VUELTA2.jpeg",
+          "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
+          "pie": ""
+        },
         {
           "src": "assets/portadas/PORTADA10.webp",
           "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
