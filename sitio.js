@@ -12,18 +12,15 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D1FOTO1.webp",
-          "alt": "Registro de las primeras acciones de la travesía.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/3"
+          "alt": "Fotografía 01 de IDA"
         },
         {
           "src": "assets/dias/D1FOTO2.webp",
-          "alt": "Registro del viaje durante la primera jornada.",
-          "pie": "LOS ACONTECIMIENTOS · 2/3"
+          "alt": "Fotografía 02 de IDA"
         },
         {
           "src": "assets/dias/D1FOTO4.webp",
-          "alt": "Registro de la navegación nocturna hacia Chaitén.",
-          "pie": "LA VIDA COMPARTIDA · 3/3"
+          "alt": "Fotografía 03 de IDA"
         }
       ],
       "comentarios": [
@@ -79,28 +76,23 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D2FOTO5.webp",
-          "alt": "Registro de la pausa en Ayacara durante la segunda jornada.",
-          "pie": "PAUSA EN AYACARA"
+          "alt": "Fotografía 01 de DÍA 01"
         },
         {
           "src": "assets/dias/D2FOTO3.webp",
-          "alt": "Registro de la navegación y llegada a Chaitén.",
-          "pie": "LLEGADA A CHAITÉN"
+          "alt": "Fotografía 02 de DÍA 01"
         },
         {
           "src": "assets/dias/D2FOTO4.webp",
-          "alt": "Registro de la instalación del campamento.",
-          "pie": "INSTALACIÓN DEL CAMPAMENTO"
+          "alt": "Fotografía 03 de DÍA 01"
         },
         {
           "src": "assets/dias/D2FOTO2.webp",
-          "alt": "Registro de la organización de los espacios compartidos.",
-          "pie": "ORGANIZACIÓN DE LOS ESPACIOS"
+          "alt": "Fotografía 04 de DÍA 01"
         },
         {
           "src": "assets/dias/D2FOTO6.webp",
-          "alt": "Registro de la primera observación libre en Chaitén.",
-          "pie": "PRIMERA OBSERVACIÓN LIBRE"
+          "alt": "Fotografía 05 de DÍA 01"
         }
       ],
       "comentarios": [
@@ -185,23 +177,19 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
          {
           "src": "assets/dias/D2FOTO1.webp",
-          "alt": "Fotografía de registro de la jornada 03, primera escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/3"
+          "alt": "Fotografía 01 de DÍA 02"
         },
         {
           "src": "assets/dias/D3FOTO1.webp",
-          "alt": "Fotografía de registro de la jornada 03, primera escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/3"
+          "alt": "Fotografía 02 de DÍA 02"
         },
         {
           "src": "assets/dias/D3FOTO3.webp",
-          "alt": "Fotografía de registro de la jornada 03, tercera escena.",
-          "pie": "LOS ACONTECIMIENTOS · 2/3"
+          "alt": "Fotografía 03 de DÍA 02"
         },
         {
           "src": "assets/dias/D3FOTO4.webp",
-          "alt": "Fotografía de registro de la jornada 03, cuarta escena.",
-          "pie": "LA VIDA COMPARTIDA · 3/3"
+          "alt": "Fotografía 04 de DÍA 02"
         }
       ],
       "comentarios": [
@@ -252,33 +240,27 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D4FOTO7.webp",
-          "alt": "Fotografía de registro de la jornada 04, primera escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/6"
+          "alt": "Fotografía 01 de DÍA 03"
         },
         {
           "src": "assets/dias/D4FOTO2.webp",
-          "alt": "Fotografía de registro de la jornada 04, segunda escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 2/6"
+          "alt": "Fotografía 02 de DÍA 03"
         },
         {
           "src": "assets/dias/D4FOTO6.webp",
-          "alt": "Fotografía de registro de la jornada 04, tercera escena.",
-          "pie": "LA OBRA Y SU ACONTECER · 3/6"
+          "alt": "Fotografía 03 de DÍA 03"
         },
         {
           "src": "assets/dias/D4FOTO4.webp",
-          "alt": "Fotografía de registro de la jornada 04, cuarta escena.",
-          "pie": "LOS ACONTECIMIENTOS · 4/6"
+          "alt": "Fotografía 04 de DÍA 03"
         },    
         {
           "src": "assets/dias/D4FOTO3.webp",
-          "alt": "Fotografía de registro de la jornada 04, sexta escena.",
-          "pie": "LOS ACONTECIMIENTOS · 5/6"
+          "alt": "Fotografía 05 de DÍA 03"
         },
         {
           "src": "assets/dias/D4FOTO1.webp",
-          "alt": "Fotografía de registro de la jornada 04, séptima escena.",
-          "pie": "LOS ACONTECIMIENTOS · 6/6"
+          "alt": "Fotografía 06 de DÍA 03"
         }
       ],
       "comentarios": [
@@ -343,28 +325,23 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D5FOTO2.webp",
-          "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
+          "alt": "Fotografía 01 de DÍA 04"
         },
         {
           "src": "assets/dias/D5FOTO1.webp",
-          "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
+          "alt": "Fotografía 02 de DÍA 04"
         },
         {
           "src": "assets/dias/D5FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
+          "alt": "Fotografía 03 de DÍA 04"
         },
         {
           "src": "assets/dias/D5FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
+          "alt": "Fotografía 04 de DÍA 04"
         },
         {
           "src": "assets/dias/D5FOTO5.webp",
-          "alt": "Ilustración provisional de la jornada 05; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 05"
+          "alt": "Fotografía 05 de DÍA 04"
         }
       ],
       "comentarios": [
@@ -439,23 +416,19 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D6FOTO2.png",
-          "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
-          "pie": "PRUEBAS DE ABSTRACCIÓN"
+          "alt": "Fotografía 01 de DÍA 05"
         },
         {
           "src": "assets/dias/D6FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
-          "pie": "LA FORMA: LLENO Y VACÍO"
+          "alt": "Fotografía 02 de DÍA 05"
         },
         {
           "src": "assets/dias/D6FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
-          "pie": "MAQUETA Y POSES"
+          "alt": "Fotografía 03 de DÍA 05"
         },
         {
           "src": "assets/dias/D6FOTO1.webp",
-          "alt": "Ilustración provisional de la jornada 06; sustituir por una fotografía real.",
-          "pie": "MAQUETA Y POSES"
+          "alt": "Fotografía 04 de DÍA 05"
         }
       ],
       "comentarios": [
@@ -527,23 +500,19 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D7FOTO1.webp",
-          "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
-          "pie": "CORTE Y PREFABRICACIÓN"
+          "alt": "Fotografía 01 de DÍA 06"
         },        
         {
           "src": "assets/dias/D7FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
-          "pie": "PRIMERA PLATAFORMA"
+          "alt": "Fotografía 02 de DÍA 06"
         },
         {
           "src": "assets/dias/D7FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
-          "pie": "FUNDACIONES"
+          "alt": "Fotografía 03 de DÍA 06"
         },
         {
           "src": "assets/dias/D7FOTO5.webp",
-          "alt": "Ilustración provisional de la jornada 07; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO"
+          "alt": "Fotografía 04 de DÍA 06"
         }
       ],
       "comentarios": [
@@ -602,28 +571,23 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D8FOTO1.1.webp",
-          "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
+          "alt": "Fotografía 01 de DÍA 07"
         },
         {
           "src": "assets/dias/D8FOTO1.webp",
-          "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
+          "alt": "Fotografía 02 de DÍA 07"
         },
         {
           "src": "assets/dias/D8FOTO2.webp",
-          "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
+          "alt": "Fotografía 03 de DÍA 07"
         },
         {
           "src": "assets/dias/D8FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
+          "alt": "Fotografía 04 de DÍA 07"
         },
         {
           "src": "assets/dias/D8FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 08; sustituir por una fotografía real.",
-          "pie": "REGISTRO FOTOGRÁFICO · DÍA 08"
+          "alt": "Fotografía 05 de DÍA 07"
         }
       ],
       "comentarios": [
@@ -673,33 +637,27 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D9FOTO1.webp",
-          "alt": "Ilustración provisional de la jornada 09; sustituir por una fotografía real.",
-          "pie": "EL TRABAJO DESPUÉS DE LAS LLUVIAS"
+          "alt": "Fotografía 01 de DÍA 08"
         },
         {
           "src": "assets/dias/D9FOTO2.webp",
-          "alt": "Ilustración provisional de la jornada 09; sustituir por una fotografía real.",
-          "pie": "PLATAFORMAS Y ESCALERAS"
+          "alt": "Fotografía 02 de DÍA 08"
         },
         {
           "src": "assets/dias/D9FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 09; sustituir por una fotografía real.",
-          "pie": "FAENAS EN PARALELO"
+          "alt": "Fotografía 03 de DÍA 08"
         },
         {
           "src": "assets/dias/D9FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 09; sustituir por una fotografía real.",
-          "pie": "HERRAMIENTAS Y TALLER AZUL"
+          "alt": "Fotografía 04 de DÍA 08"
         },
         {
           "src": "assets/dias/D9FOTO5.webp",
-          "alt": "Ilustración provisional de la jornada 09; sustituir por una fotografía real.",
-          "pie": "VIDA EN EL CAMPAMENTO"
+          "alt": "Fotografía 05 de DÍA 08"
         },
         {
           "src": "assets/dias/D9FOTO6.webp",
-          "alt": "Ilustración provisional de la jornada 09; sustituir por una fotografía real.",
-          "pie": "ENCUENTROS Y DECISIONES"
+          "alt": "Fotografía 06 de DÍA 08"
         }
       ],
       "comentarios": [
@@ -772,28 +730,23 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D10FOTO1.webp",
-          "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/4"
+          "alt": "Fotografía 01 de DÍA 09"
         },
         {
           "src": "assets/dias/D10FOTO2.webp",
-          "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
-          "pie": "EL DESARROLLO DE LAS FAENAS · 2/4"
+          "alt": "Fotografía 02 de DÍA 09"
         },
         {
           "src": "assets/dias/D10FOTO2.2.webp",
-          "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
-          "pie": "EL DESARROLLO DE LAS FAENAS · 2/4"
+          "alt": "Fotografía 03 de DÍA 09"
         },
         {
           "src": "assets/dias/D10FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
-          "pie": "LOS ACONTECIMIENTOS · 3/4"
+          "alt": "Fotografía 04 de DÍA 09"
         },
         {
           "src": "assets/dias/D10FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 10; sustituir por una fotografía real.",
-          "pie": "LA VIDA COMPARTIDA · 4/4"
+          "alt": "Fotografía 05 de DÍA 09"
         }
       ],
       "comentarios": [
@@ -859,23 +812,19 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/D11FOTO2.webp",
-          "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/4"
+          "alt": "Fotografía 01 de DÍA 10"
         },
         {
           "src": "assets/dias/D11FOTO3.webp",
-          "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
-          "pie": "EL DESARROLLO DE LAS FAENAS · 2/4"
+          "alt": "Fotografía 02 de DÍA 10"
         },
         {
           "src": "assets/dias/D11FOTO4.webp",
-          "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
-          "pie": "LOS ACONTECIMIENTOS · 3/4"
+          "alt": "Fotografía 03 de DÍA 10"
         },
         {
           "src": "assets/dias/D11FOTO5.webp",
-          "alt": "Ilustración provisional de la jornada 11; sustituir por una fotografía real.",
-          "pie": "LA VIDA COMPARTIDA · 4/4"
+          "alt": "Fotografía 04 de DÍA 10"
         }
       ],
       "comentarios": [
@@ -923,18 +872,15 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/dias/DIA12FOTO1.webp",
-          "alt": "Fondo provisional del Día 12, pendiente de fotografías de la bendición de la obra.",
-          "pie": "LA OBRA Y SU ACONTECER · 1/3"
+          "alt": "Fotografía 01 de DÍA 11"
         },
         {
           "src": "assets/dias/DIA12FOTO2.webp",
-          "alt": "Fondo provisional del Día 12, pendiente de fotografías del regreso por mar.",
-          "pie": "LOS ACONTECIMIENTOS · 2/3"
+          "alt": "Fotografía 02 de DÍA 11"
         },
         {
           "src": "assets/dias/DIA12FOTO3.webp",
-          "alt": "Fondo provisional del Día 12, pendiente de fotografías de la vida compartida.",
-          "pie": "LA VIDA COMPARTIDA · 3/3"
+          "alt": "Fotografía 03 de DÍA 11"
         }
       ],
       "comentarios": [
@@ -1007,18 +953,15 @@ window.DATOS_TRAVESIA = {
       "imagenes": [
         {
           "src": "assets/portadas/VUELTA1.jpeg",
-          "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
-          "pie": ""
+          "alt": "Fotografía 01 de VUELTA"
         },
         {
           "src": "assets/portadas/VUELTA2.jpeg",
-          "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
-          "pie": ""
+          "alt": "Fotografía 02 de VUELTA"
         },
         {
           "src": "assets/portadas/PORTADA10.webp",
-          "alt": "Fotografía del muelle con equipaje reunido durante la travesía",
-          "pie": ""
+          "alt": "Fotografía 03 de VUELTA"
         }
       ],
       "comentarios": [
@@ -1432,8 +1375,8 @@ window.DATOS_TRAVESIA = {
   diaSiguiente.addEventListener('click',()=>mostrar(activo+1,true));
 
   function escenaInfo(item,defaultSrc){
-    if(typeof item==='string')return{src:item,alt:'Imagen de la jornada; sustituir por registro real.',pie:'REGISTRO POR INCORPORAR'};
-    return{src:item?.src||item?.imagen||defaultSrc,alt:item?.alt||'Imagen provisional para documentar la jornada.',pie:item?.pie||'REGISTRO DE LA JORNADA'};
+    if(typeof item==='string')return{src:item,alt:'Fotografía de la jornada'};
+    return{src:item?.src||item?.imagen||defaultSrc,alt:item?.alt||'Fotografía de la jornada'};
   }
   function imagenesDia(dia){
     if(dia.sinContenido)return [];
@@ -1652,10 +1595,8 @@ window.DATOS_TRAVESIA = {
         numeroRegistro += 1;
         registro = crearHorizonte({diaNumero: dia.numero, indice: j, asignadas, numeroRegistro, totalRegistros, etapaVisible});
       }
-      const esUltimaFoto=j===fotos.length-1;
-      const bajadaFoto=esUltimaFoto?'':`<span>${esc(foto.pie)}</span>`;
       return `<section class="escena-diario${dia.id==='vuelta'?' escena-vuelta':''}${registro?' con-registros':''}" aria-label="Imagen ${j+1} de ${esc(etapaVisible)}">
-      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}">${dia.id==='vuelta'?'':`<div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span>${bajadaFoto}</div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>`}</div>
+      <div class="escena-fondo"><img src="${esc(foto.src)}" alt="${esc(foto.alt)}" loading="${j===0?'eager':'lazy'}">${dia.id==='vuelta'?'':`<div class="escena-rotulo"><span>CHAITÉN · ${esc(etapaVisible)}</span></div><div class="escena-contadores"><span>BITÁCORA VISUAL</span><span>${String(j+1).padStart(2,'0')} / ${String(fotos.length).padStart(2,'0')}</span></div>`}</div>
     </section>${registro}`;
     }).join('');
     if (enfocarTitulo) {
