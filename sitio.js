@@ -995,6 +995,8 @@ window.DATOS_TRAVESIA = {
     },
     {
       "id": "vuelta",
+      "video": "assets/videos/vuelta.mp4",
+      "posterVideo": "assets/videos/vuelta-portada.jpg",
       "numero": "13",
       "etiqueta": "VUELTA",
       "titulo": "Volver con aquello que nos atravesó",
@@ -1625,6 +1627,28 @@ window.DATOS_TRAVESIA = {
       resumenJornada.append(parrafo);
     });
     resumenJornada.hidden=!dia.subtitulo;
+    const cabecera = resumenJornada.closest('.jornada-cabecera');
+    const videoAnterior = cabecera.querySelector('video.video-vuelta');
+    if (videoAnterior) {
+      videoAnterior.pause();
+      videoAnterior.remove();
+    }
+    cabecera.classList.toggle('con-video-vuelta', Boolean(dia.video));
+    if (dia.video) {
+      const video = document.createElement('video');
+      video.className = 'video-vuelta';
+      video.controls = true;
+      video.playsInline = true;
+      video.defaultMuted = true;
+      video.muted = true;
+      video.autoplay = true;
+      video.poster = dia.posterVideo;
+      video.width = 1024;
+      video.height = 576;
+      video.setAttribute('aria-label', 'Video de la vuelta de la travesía');
+      video.src = dia.video;
+      cabecera.append(video);
+    }
     const fechaElemento=$('#fecha-dia');
     fechaElemento.textContent=dia.fecha||'';
     fechaElemento.hidden=!dia.fecha;

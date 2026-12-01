@@ -1541,3 +1541,23 @@ html:has(.pagina-home) { scroll-padding-top: var(--header); }
 /* VUELTA: una sola foto sin rótulos y cierre escrito en párrafos. */
 .pagina-diario .jornada-cabecera-lado #jornada-resumen p + p{margin-top:1rem}
 .pagina-diario .escena-vuelta .escena-fondo::after{display:none}
+
+/* Video junto al escrito de la vuelta. */
+.pagina-diario .jornada-cabecera.con-video-vuelta {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  column-gap: clamp(16px, 1.6vw, 24px);
+  align-items: start;
+}
+.con-video-vuelta > :first-child { grid-column: 1 / -1; }
+.video-vuelta {
+  display: block;
+  width: 100%;
+  justify-self: end;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+@media (max-width: 760px) {
+  .pagina-diario .jornada-cabecera.con-video-vuelta { grid-template-columns: minmax(0, 1fr); }
+  .video-vuelta { max-width: 480px; justify-self: start; margin-top: .6rem; }
+}
