@@ -177,9 +177,9 @@ window.DATOS_TRAVESIA = {
       "id": "dia-03",
       "numero": "03",
       "etiqueta": "Día 03",
-      "titulo": "Día 03",
+      "titulo": "Del observar al hacer",
       "fecha": "14 de noviembre de 2026",
-      "subtitulo": "",
+      "subtitulo": "La tercera jornada estuvo marcada por el encuentro entre la observación y las primeras faenas colectivas. Mientras se esperaba la llegada de los materiales, los estudiantes comenzaron a construir mobiliario para la vida compartida y a desarrollar propuestas de señalética para el sendero. Entre el despeje del terreno, las pendientes del bosque y la invitación poética a levantar la mirada, la obra comenzó a descubrir sus posibilidades desde las propias condiciones del lugar.",
       "pregunta": "",
       "imagen": "assets/dias/D3FOTO1.webp",
       "imagenes": [
