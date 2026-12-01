@@ -433,7 +433,7 @@ window.DATOS_TRAVESIA = {
       "etiqueta": "Día 06",
       "titulo": "Primeras abstracciones y poses del carpintero negro",
       "fecha": "17 de noviembre de 2026",
-      "subtitulo": "",
+      "subtitulo": "Mientras en el bosque avanzaba el montaje de las primeras vigas, en el campamento los estudiantes de Diseño profundizaron en la observación del carpintero negro. A través del dibujo, la abstracción geométrica y las primeras maquetas en madera, se exploraron distintas maneras de recoger la figura y los movimientos del ave. La obra comenzó a adquirir forma desde los distintos haceres de ambos talleres.",
       "pregunta": "",
       "imagen": "assets/dias/D6FOTO2.webp",
       "imagenes": [
@@ -667,7 +667,7 @@ window.DATOS_TRAVESIA = {
       "etiqueta": "Día 09",
       "titulo": "Apretar el ritmo entre plataformas, bancas y carpinteros",
       "fecha": "20 de noviembre de 2026",
-      "subtitulo": "",
+      "subtitulo": "El regreso del sol permitió retomar las faenas interrumpidas por las lluvias. Ante la proximidad del término de la travesía, los grupos de trabajo se distribuyeron entre el campamento y el bosque para avanzar en la construcción de las plataformas, las escaleras y la banca. Paralelamente, los carpinteros comenzaron a adquirir color y a ocupar sus primeros lugares, dando continuidad al recorrido que reúne los haceres de Arquitectura y Diseño.",
       "pregunta": "",
       "imagen": "assets/dias/D9FOTO1.webp",
       "imagenes": [
