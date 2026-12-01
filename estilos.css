@@ -1506,12 +1506,9 @@ html:has(.pagina-home) { scroll-padding-top: var(--header); }
 }
 /* La tinta conserva los trazos y la transparencia de los botones dibujados. */
 .mapa-boton-svg img { filter: url("#tinta-secundaria"); }
-/* Las etapas de traslado se distinguen en reposo. Al leer, todas usan los mismos tres estados. */
+/* Las etapas de traslado se distinguen en reposo. Al leer, todas usan los mismos estados. */
 .diario-menu-dias button.dia-etapa-especial { background:#eeeeeb; border-color:#d8d9d5; color:#747b76; }
 .diario-menu-dias button.dia-etapa-especial:hover { border-color:var(--carmin); }
-.diario-menu-dias button.dia-visitado[aria-pressed="false"] { background:#f2eff6; border-color:#d6c6d8; color:#352734; }
-.diario-menu-dias button.dia-visitado span { color:#765973; }
-.diario-menu-dias button.dia-visitado:hover { border-color:#9c7996; }
 .diario-menu-dias button[aria-pressed="true"],
 .diario-menu-dias button.dia-etapa-especial[aria-pressed="true"] { background:var(--carmin); border-color:var(--carmin); color:white; }
 .diario-menu-dias button:focus-visible { outline:2px solid var(--carmin-oscuro); outline-offset:-3px; }

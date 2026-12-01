@@ -1369,14 +1369,6 @@ window.DATOS_TRAVESIA = {
   let observer;
   const reducido=matchMedia('(prefers-reduced-motion: reduce)');
 
-  // Los días se recuerdan en esta pestaña, incluso al volver desde el cuaderno.
-  const claveVisitadas = 'travesia-chaiten-2026:jornadas-visitadas';
-  const visitadas = new Set();
-  try {
-    const guardadas = JSON.parse(sessionStorage.getItem(claveVisitadas) || '[]');
-    if (Array.isArray(guardadas)) guardadas.forEach(id => visitadas.add(id));
-  } catch { /* Con el almacenamiento bloqueado, funciona en memoria. */ }
-
   // Recorrido fotográfico: la foto mantiene su proporción, sin zoom ni corte lateral.
   // El scroll atraviesa toda su altura; si sobra espacio, la foto se desplaza suavemente.
   const barraDias=$('#navegacion-dias');
@@ -1604,16 +1596,10 @@ window.DATOS_TRAVESIA = {
     cerrarHorizontes();
     activo=i;const dia=datos.dias[i];
     const etapaVisible=nombreEtapa(i);
-    if (!visitadas.has(dia.id)) {
-      visitadas.add(dia.id);
-      try { sessionStorage.setItem(claveVisitadas, JSON.stringify([...visitadas])); } catch { /* Solo memoria. */ }
-    }
     [...menu.children].forEach((btn, index) => {
       const seleccionada = index === i;
-      const visitada = !seleccionada && visitadas.has(datos.dias[index].id);
-      btn.classList.toggle('dia-visitado', visitada);
       btn.setAttribute('aria-pressed', String(seleccionada));
-      btn.setAttribute('aria-label', `Mostrar ${nombreEtapa(index)}${visitada ? ', ya visitado' : ''}`);
+      btn.setAttribute('aria-label', `Mostrar ${nombreEtapa(index)}`);
       if (seleccionada) btn.setAttribute('aria-current', 'step');
       else btn.removeAttribute('aria-current');
     });
