@@ -244,9 +244,9 @@ window.DATOS_TRAVESIA = {
       "id": "dia-04",
       "numero": "04",
       "etiqueta": "Día 04",
-      "titulo": "Del observar al hacer",
+      "titulo": " Abrirse paso en la extensión",
       "fecha": "15 de noviembre de 2026",
-      "subtitulo": "La tercera jornada estuvo marcada por el encuentro entre la observación y las primeras faenas colectivas. Mientras se esperaba la llegada de los materiales, los estudiantes comenzaron a construir mobiliario para la vida compartida y a desarrollar propuestas de señalética para el sendero. Entre el despeje del terreno, las pendientes del bosque y la invitación poética a levantar la mirada, la obra comenzó a descubrir sus posibilidades desde las propias condiciones del lugar.",
+      "subtitulo": "La cuarta jornada transcurrió entre los recorridos libres por Chaitén y las primeras aproximaciones al lugar de la obra. Mientras algunos estudiantes se dedicaron a recorrer los alrededores, otros continuaron preparando el terreno. La observación y el trabajo fueron dos maneras de comenzar a reconocer el territorio que acogía la travesía.",
       "pregunta": "",
       "imagen": "assets/dias/D4FOTO1.webp",
       "imagenes": [
